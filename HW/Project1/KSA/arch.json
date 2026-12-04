@@ -1,0 +1,6 @@
+{
+  "name": "KSA",
+  "top": "KSA16",
+  "width": 16,
+  "source_files": ["Kogge-Stone Adder/KSA8.v"]
+}

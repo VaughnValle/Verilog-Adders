@@ -1,0 +1,6 @@
+{
+  "name": "CSkipA",
+  "top": "CSkipA16",
+  "width": 16,
+  "source_files": ["Carry Skip Adder/CSkipA8.v"]
+}

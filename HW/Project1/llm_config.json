@@ -1,0 +1,10 @@
+{
+  "base_url": "https://ai-gateway.apps.cloud.rt.nyu.edu/v1",
+  "model": "@vertexai/anthropic.claude-sonnet-5-5",
+  "portkey_config": null,
+  "portkey_provider": null,
+  "temperature": null,
+  "max_tokens": 8000,
+  "seed": 1234,
+  "_note": "temperature is null because claude-sonnet-5-5 on the NYU gateway rejects it (HTTP 400); model default sampling is used. Requires NYU VPN/campus network."
+}

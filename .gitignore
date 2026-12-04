@@ -9,3 +9,12 @@
 *.out
 *.snm
 *.toc
+
+# Credentials — never commit
+HW/portkey_api.txt
+*.key
+.env
+# Simulation build outputs
+HW/Project1/**/build/
+__pycache__/
+logs_llm_check/
