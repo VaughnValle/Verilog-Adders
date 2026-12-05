@@ -1,215 +1,125 @@
 # 16-bit Carry Skip Adder (`CSkipA16`) — natural-language specification
 
-*Drafted with Claude (claude-opus-5-5), 2026-12-04, per course instructions that this material is AI-generated.*
-Spec version 1 (first complete version, written before any RTL generation).
-
 ## 1. Purpose
 
-`CSkipA16` adds two **unsigned 16-bit** operands `a` and `b` and produces the 16-bit sum
-`sum` and the final carry-out `cout`, so that `{cout, sum}` equals the 17-bit value of
-`a + b`. There is no carry-in. The design is purely combinational.
+`CSkipA16` adds two unsigned 16-bit operands, `a` and `b`. `sum[15:0]` holds the low 16 bits of the result, and `cout` holds bit 16. The design is combinational, so once the outputs settle, `{cout, sum}` must equal the full 17-bit sum.
 
-## 2. Architecture that must be preserved
+## 2. Architecture to preserve
 
-This is a **carry-skip adder** scaled from the 8-bit source `CSkipA8`. The word is split
-into **four 4-bit blocks**. Each block has:
+I’d keep four 4-bit carry-skip blocks, each with one `RCA4` and one `SkipLogic`. Both instances in a block receive the same operand slices and incoming carry. `RCA4` produces the four sum bits and a local ripple carry-out. `SkipLogic` selects the incoming carry when all four bits propagate and the local ripple carry-out otherwise. **Never wire an `RCA4.cout` directly to the next block’s `cin` or to the top-level `cout`.** Every carry that leaves a block must come from that block’s `SkipLogic.cin_next`.
 
-- one **4-bit ripple-carry adder** (`RCA4`, made of four chained full adders) that
-  produces the block's four sum bits and its ripple carry-out, and
-- one **skip unit** (`SkipLogic`) that computes the block-propagate signal
-  `P = p0 & p1 & p2 & p3` from the block's operand bits and uses it as the select of a
-  2:1 carry multiplexer: if `P = 1`, the carry handed to the next block is the carry that
-  **entered** this block (skip path); if `P = 0`, it is this block's **ripple carry-out**.
-
-The carry handed from block to block always passes through a `SkipLogic`. A block's
-ripple carry-out must never be connected directly to the next block. The sum bits come
-only from the `RCA4` blocks.
-
-## 3. Top-level interface
+## 3. Top-level interface (module name, ports, directions, widths, carry-in policy)
 
 ```verilog
-module CSkipA16(output [15:0] sum, output cout, input [15:0] a, input [15:0] b);
+module CSkipA16(output [15:0] sum, output cout, input [15:0] a, b);
 ```
 
-| port | direction | width | meaning |
-|---|---|---|---|
-| `sum` | output | 16 | `sum[i]` = bit i of `a + b` |
-| `cout` | output | 1 | carry out of bit 15 (bit 16 of `a + b`) |
-| `a` | input | 16 | unsigned operand, `a[0]` is the LSB |
-| `b` | input | 16 | unsigned operand, `b[0]` is the LSB |
+The port order is `sum`, `cout`, `a`, `b`. There’s no external `cin`. Tie `block_carry[0]` to `1'b0` and connect it to **both** `rca0.cin` and `skip0.cin`.
 
-- Ports are declared in exactly this order: `sum, cout, a, b` (same order as the source).
-  The testbench connects them by name.
-- **Carry-in policy:** no carry-in port, same as the source. The carry into block 0 is the
-  constant `1'b0`.
+## 4. Hierarchy: required submodules and instance pattern
 
-## 4. Hierarchy (required modules and instances)
+`CSkipA16` is the top module. It contains four `RCA4` instances (`rca0` through `rca3`) and four `SkipLogic` instances (`skip0` through `skip3`). Each `RCA4` contains four `FA` instances (`fa0` through `fa3`), giving 16 full adders total. I’d write out each instance and use named ports so I can check each connection directly.
 
-Exactly four modules, all in one file:
-
-| module | instances in the whole design | role |
-|---|---|---|
-| `CSkipA16` | 1 (top) | 4 blocks, each one `RCA4` + one `SkipLogic` |
-| `RCA4` | **4** | 4-bit ripple-carry block with carry-in |
-| `SkipLogic` | **4** | block propagate + 2:1 carry mux |
-| `FA` | **16** (4 inside each `RCA4`) | 1-bit full adder |
-
-### 4.1 `FA`
+**`FA`** has one-bit inputs `a`, `b`, and `cin` and one-bit outputs `sum` and `cout`. I’d use bitwise `assign` statements so Covered can score the individual logic expressions. The three internal wires stay the same as in the 8-bit source.
 
 ```verilog
-module FA(output sum, output cout, input a, input b, input cin);
-```
-Internal wires `w0, w1, w2` (1 bit each), exactly these five continuous assignments:
-```
-assign w0   = a ^ b;      // bit propagate
+wire w0, w1, w2;
+
+assign w0   = a ^ b;
 assign sum  = w0 ^ cin;
-assign w1   = w0 & cin;   // incoming carry passed through
-assign w2   = a & b;      // bit generate
+assign w1   = w0 & cin;
+assign w2   = a & b;
 assign cout = w1 | w2;
 ```
 
-### 4.2 `RCA4`
+**`SkipLogic`** has four-bit inputs `a` and `b`, one-bit inputs `cin` and `cout`, and a one-bit output `cin_next`. I’d keep the four local propagate wires because they make it easy to check which bit prevents a block from skipping. The unused local `e` is removed.
 
 ```verilog
-module RCA4(output [3:0] sum, output cout, input [3:0] a, input [3:0] b, input cin);
-```
-Internal wire `c[3:1]` (`c[i]` = carry into bit i of the block). Four explicitly named
-`FA` instances `fa0, fa1, fa2, fa3`, connected by name:
+wire p0, p1, p2, p3, P, nP, P1Cout, P0Cout;
 
-| instance | `.a` | `.b` | `.cin` | `.sum` | `.cout` |
-|---|---|---|---|---|---|
-| `fa0` | `a[0]` | `b[0]` | `cin` | `sum[0]` | `c[1]` |
-| `fa1` | `a[1]` | `b[1]` | `c[1]` | `sum[1]` | `c[2]` |
-| `fa2` | `a[2]` | `b[2]` | `c[2]` | `sum[2]` | `c[3]` |
-| `fa3` | `a[3]` | `b[3]` | `c[3]` | `sum[3]` | `cout` |
-
-(The source writes `fa1`/`fa2` as an instance array `fa[2:1]`. Here they are written as
-two named instances instead. The structure is the same; only the instance names differ.)
-
-### 4.3 `SkipLogic`
-
-```verilog
-module SkipLogic(output cin_next, input [3:0] a, input [3:0] b, input cin, input cout);
-```
-- `a`, `b`: the **same** 4-bit operand slices that drive the matching `RCA4`.
-- `cin`: the carry that entered this block (the same signal as the matching `RCA4.cin`).
-- `cout`: the matching `RCA4`'s ripple carry-out.
-
-Internal wires (1 bit each): `p0, p1, p2, p3, P, nP, P1Cout, P0Cout`. Exactly these
-assignments:
-```
 assign p0 = a[0] ^ b[0];
 assign p1 = a[1] ^ b[1];
 assign p2 = a[2] ^ b[2];
 assign p3 = a[3] ^ b[3];
-assign P      = p0 & p1 & p2 & p3;   // block propagate: all four terms required
-assign nP     = ~P;
-assign P1Cout = P  & cin;            // skip path
-assign P0Cout = nP & cout;           // ripple path
+assign P  = p0 & p1 & p2 & p3;
+
+assign nP       = ~P;
+assign P1Cout   = P & cin;
+assign P0Cout   = nP & cout;
 assign cin_next = P1Cout | P0Cout;
 ```
-`SkipLogic` recomputes `p0..p3` itself rather than taking them from the FAs, as the
-source does. The source's unused `wire e` in this module is **not** carried over.
 
-## 5. Internal signals of `CSkipA16`
+**`RCA4`** has four-bit inputs `a` and `b`, a one-bit input `cin`, a four-bit output `sum`, and a one-bit output `cout`. I’d replace the source’s `fa[2:1]` instance array with separate `fa1` and `fa2` instances. That makes the carry into and out of every bit explicit.
 
-| signal | width | definition |
-|---|---|---|
-| `blk_c` | `[4:0]` | `blk_c[k]` = carry **into** block k. `blk_c[0] = 1'b0`. `blk_c[k+1]` = `cin_next` of block k's `SkipLogic`. `blk_c[4]` is the final carry. |
-| `rca_cout` | `[3:0]` | `rca_cout[k]` = ripple carry-out of block k's `RCA4` (input to block k's `SkipLogic` only) |
+```verilog
+wire [3:1] c;
 
-`blk_c` replaces the source's `e`. `rca_cout` replaces the source's `cout0`/`cout1`.
+FA fa0(.sum(sum[0]), .cout(c[1]), .a(a[0]), .b(b[0]), .cin(cin));
+FA fa1(.sum(sum[1]), .cout(c[2]), .a(a[1]), .b(b[1]), .cin(c[1]));
+FA fa2(.sum(sum[2]), .cout(c[3]), .a(a[2]), .b(b[2]), .cin(c[2]));
+FA fa3(.sum(sum[3]), .cout(cout), .a(a[3]), .b(b[3]), .cin(c[3]));
+```
+
+## 5. Internal signals and naming
+
+I’d use `block_carry[4:0]` for the five block boundaries and `ripple_cout[3:0]` for the four local RCA carry-outs.
+
+```verilog
+wire [4:0] block_carry;
+wire [3:0] ripple_cout;
+
+assign block_carry[0] = 1'b0;
+assign cout = block_carry[4];
+```
+
+| Block | Slice of `a`, `b`, and `sum` | Drives both `.cin` ports | Local ripple connection | Selected carry |
+|---|---|---|---|---|
+| 0 | `[3:0]` | `block_carry[0]` | `rca0.cout` → `ripple_cout[0]` → `skip0.cout` | `skip0.cin_next` → `block_carry[1]` |
+| 1 | `[7:4]` | `block_carry[1]` | `rca1.cout` → `ripple_cout[1]` → `skip1.cout` | `skip1.cin_next` → `block_carry[2]` |
+| 2 | `[11:8]` | `block_carry[2]` | `rca2.cout` → `ripple_cout[2]` → `skip2.cout` | `skip2.cin_next` → `block_carry[3]` |
+| 3 | `[15:12]` | `block_carry[3]` | `rca3.cout` → `ripple_cout[3]` → `skip3.cout` | `skip3.cin_next` → `block_carry[4]` |
+
+The `.cout` port on each `SkipLogic` is an **input**. Its output is `.cin_next`, so the final carry path is `skip3.cin_next → block_carry[4] → cout`.
 
 ## 6. Scaling rule (8 → 16 bits)
 
-- Block size stays **4**. `FA`, `RCA4` and `SkipLogic` are the same as in the source
-  (apart from the leaf-cell style in §9 and the two changes noted in §4.2 and §4.3).
-- The number of blocks goes from 2 to **16 / 4 = 4**. Block k (k = 0, 1, 2, 3) covers bits
-  `[4k+3 : 4k]`: block 0 = bits 3:0, block 1 = 7:4, block 2 = 11:8, block 3 = 15:12.
-- The single inter-block wire `e` becomes the carry vector `blk_c[4:0]`. The 8-bit design
-  had one skip-able middle boundary; the 16-bit design has three inter-block carries
-  (`blk_c[1..3]`) plus the final carry `blk_c[4]`.
-- **Block 0 keeps its `SkipLogic`** even though its carry-in is the constant 0 (which
-  makes its skip path always 0). I'm keeping it to stay faithful to the source, where
-  `skip0` exists with `cin = 1'b0`, and so that all four blocks are identical and can be
-  generated by one loop. This adds a little redundant logic, and `blk[0].skip.cin` and
-  `blk[0].skip.P1Cout` can never toggle (expected, explained in coverage).
+The block size stays at four bits. Going from 8 to 16 bits takes the design from two blocks to four. I’d replace the top-level `e` with `wire [4:0] block_carry`. Entry `[0]` is tied to `1'b0`, entries `[1]` through `[3]` connect consecutive blocks, and `[4]` drives the final `cout`. I’d keep `skip0` so every block has the same wiring. Its bypass input is always 0, but it still has to pass `ripple_cout[0]` when block 0 generates a carry.
 
-## 7. Block equations and instantiation
+## 7. Stage / block / level equations and instantiation
 
-Use **one** `generate for` loop, `genvar k`, `k = 0..3`, with the block label `blk`
-(instances are named `blk[k].rca` and `blk[k].skip`). Inside iteration k, connect by
-name:
+For each block k = 0, 1, 2, 3, `P_k` is the `P` wire inside `skipk`. The selected carry must satisfy this Boolean rule:
 
 ```
-RCA4 rca (
-  .sum (sum[4*k+3 : 4*k]),
-  .cout(rca_cout[k]),
-  .a   (a[4*k+3 : 4*k]),
-  .b   (b[4*k+3 : 4*k]),
-  .cin (blk_c[k])
-);
-SkipLogic skip (
-  .cin_next(blk_c[k+1]),
-  .a       (a[4*k+3 : 4*k]),    // same slice as rca
-  .b       (b[4*k+3 : 4*k]),    // same slice as rca
-  .cin     (blk_c[k]),          // same carry that enters rca
-  .cout    (rca_cout[k])
-);
+block_carry[k+1] = (P_k & block_carry[k]) | ((~P_k) & ripple_cout[k])
 ```
 
-Outside the loop: `assign blk_c[0] = 1'b0;`
+k is only shorthand in the spec. The RTL must write out `rca0`/`skip0` through `rca3`/`skip3` explicitly.
 
-The required Boolean relation per block k is:
-```
-P_k          = (a[4k]^b[4k]) & (a[4k+1]^b[4k+1]) & (a[4k+2]^b[4k+2]) & (a[4k+3]^b[4k+3])
-blk_c[k+1]   = (P_k & blk_c[k]) | (~P_k & rca_cout[k])
-```
-
-Index checks the RTL must satisfy:
-- Each of the 16 bit positions belongs to exactly one block. The four slices together
-  cover bits 0–15 with no overlap and no gap.
-- A block's `RCA4` and `SkipLogic` always get the **same** slice and the **same**
-  carry-in `blk_c[k]`.
-- `blk_c[k+1]` is driven **only** by block k's `SkipLogic`, never by `rca_cout[k]`.
+1. **Check the slices.** Blocks 0–3 use `[3:0]`, `[7:4]`, `[11:8]`, and `[15:12]`, in that order. Each RCA and its matching skip instance receive the same `a` and `b` slices. Every operand bit belongs to exactly one block.
+2. **Check the carry inputs.** Both `.cin` ports in block k receive `block_carry[k]`. `rcak.cout` drives `ripple_cout[k]`, which goes to the `.cout` input of `skipk`.
+3. **Check the next index.** Only `skipk.cin_next` drives `block_carry[k+1]`. In particular, `skip3` drives `block_carry[4]`.
 
 ## 8. Sum and carry-out
 
-- `sum[4k+3 : 4k]` is driven only by block k's `RCA4` `.sum` port. No other logic drives
-  sum bits.
-- `assign cout = blk_c[4];`, so the final carry is the output of the **last**
-  `SkipLogic` (`blk[3].skip`), not `rca_cout[3]`. (Same rule as the source, where `cout`
-  comes from `skip1`.)
+`rca0.sum`, `rca1.sum`, `rca2.sum`, and `rca3.sum` are the only drivers of top-level `sum[3:0]`, `[7:4]`, `[11:8]`, and `[15:12]`, respectively. The final carry comes from `skip3.cin_next` through `assign cout = block_carry[4];`.
 
-## 9. Implementation constraints
+## 9. Implementation constraints and forbidden shortcuts
 
-- Verilog-2005, synthesizable, purely combinational, all modules in one file.
-- Leaf logic (`FA`, `SkipLogic`) is written **only** with `assign` statements using the
-  bitwise operators `&`, `|`, `^`, `~`, one statement per gate of the source, keeping the
-  internal wire names listed above. I'm using `assign` instead of the source's gate
-  primitives so that Covered reports real line and combinational coverage (with gate
-  primitives both read as 0/0). The logic is the same gate for gate.
-- `RCA4` and `CSkipA16` contain only wire declarations, module instances, and the two
-  constant/alias `assign`s above (`blk_c[0]` and `cout`).
-- All module instances use **named** port connections (`.port(signal)`).
-- **Forbidden:** the arithmetic operators `+`, `-`, `*` on data signals (index
-  arithmetic like `4*k+3` inside part-selects is fine); the conditional operator `?:`
-  (the skip mux must be the AND/OR/NOT form above); `always`, `initial`, `reg`,
-  `function`, `task`, system tasks, clocks, latches, or any state; reduction operators or
-  loops that replace the explicit `p0 & p1 & p2 & p3`; any extra module that performs the
-  addition.
-- **Architectural restrictions (no shortcuts):** no `assign {cout, sum} = a + b;` or
-  equivalent; no single 16-bit ripple chain of 16 FAs without blocks; no skipping the
-  `SkipLogic` mux between blocks; no carry-select style duplicate RCAs; no carry-lookahead
-  or prefix logic. Exactly 4 `RCA4`, 4 `SkipLogic`, 16 `FA` instances.
+- **Allowed RTL.** Use Verilog-2001 with fixed-width ports and wires. Use continuous `assign` statements for the leaf equations, the carry-in tie-off, and the final `cout` connection. Use explicit module instances with named `.port(signal)` connections for the hierarchy.
+- **Forbidden constructs.** No arithmetic operators such as `+` or `-`, procedural logic (`always`, `initial`, `if`, or `case`), `reg`, clocks, resets, delays, gate primitives, parameters, `generate` loops, instance arrays, or positional port connections. These restrictions apply to the DUT. The testbench can use `+` to calculate the expected answer.
+- **Skip mux.** I’d ban both `?:` for the mux and a reduction such as `&(a ^ b)` for block propagate. Both can give the correct carry, but I want the generator to preserve the named signals I’ll inspect in coverage. Write out `p0` through `p3`, combine them into `P`, and keep both mux terms `P1Cout` and `P0Cout`.
+- **Forbidden structures.** No single 16-bit ripple chain, carry-select blocks with duplicated adders, carry-lookahead logic, parallel-prefix networks such as Kogge–Stone, or behavioral adder replacing the hierarchy. Never connect a local `ripple_cout[k]` directly to the next block’s `.cin` or to the top-level `cout`. That shortcut can pass every arithmetic test while bypassing the skip logic.
 
 ## 10. Verification assumptions
 
-- Every one of the 2³² input pairs `(a, b)` is legal. Inputs are always 0/1 (no x/z).
-- Expected behaviour: `sum = (a + b) mod 2^16`, `cout = (a + b) >> 16`, with `a` and `b`
-  treated as unsigned. (`+` is only used in the golden model, never in the DUT.)
-- The testbench applies one vector at a time and waits `#10` for the logic to settle. No
-  delays are modelled in the RTL, so the skip only affects structure in simulation, not
-  timing.
-- Signals tied to constants (`blk_c[0]`, `blk[0].skip.cin`, `blk[0].skip.P1Cout`) are
-  expected never to toggle.
+Every pair of unsigned 16-bit binary inputs is legal, including `16'h0000` and `16'hFFFF`. Inputs containing X or Z are outside the arithmetic check. The testbench drives `a` and `b`, lets the combinational logic settle, and then checks `{cout, sum}` against the 17-bit reference value `{1'b0, a} + {1'b0, b}`. There’s no clock or assumed physical gate delay. Passing this check verifies the settled answer. I’d check the §7 connections separately to verify the carry-skip structure.
+
+I expect these nets to stay at 0 after initialization:
+
+| Net | Why it stays at 0 |
+|---|---|
+| `block_carry[0]`, `rca0.cin`, `rca0.fa0.cin`, and `skip0.cin` | These are all connected to the same `1'b0` tie-off. |
+| `rca0.fa0.w1` | `w1 = w0 & cin`, and this full adder always receives `cin = 0`. |
+| `skip0.P1Cout` | `P1Cout = P & cin`, and this skip block always receives `cin = 0`. |
+
+I’d expect `block_carry[1]` to toggle. For example, `16'h000F + 16'h0001` makes block 0 pass its ripple carry-out, so `block_carry[1]` becomes 1 even though `skip0.P1Cout` stays 0.

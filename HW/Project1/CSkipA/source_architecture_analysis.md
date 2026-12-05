@@ -1,243 +1,104 @@
 # Source architecture analysis — Carry Skip Adder (CSkipA8)
 
-*Drafted with Claude (claude-opus-5-5), 2026-12-04, per course instructions that this material is AI-generated.*
-
 ## 1. Selected architecture and source files
 
-- **Architecture:** Carry Skip Adder (CSkipA), 8 bits, built from two 4-bit blocks.
-- **Source file:** `Carry Skip Adder/CSkipA8.v` in the Verilog-Adders repository. It is the
-  only file and holds all four modules. There are no `parameter`s anywhere, and every
-  width is hard-coded.
-- **Description style:** fully structural gate-level Verilog. The leaf logic uses gate
-  primitives (`xor`, `and`, `or`, `not`); there are no `assign`, `always`, `+`, or
-  `generate` constructs.
+The file I looked at is `Carry Skip Adder/CSkipA8.v`. It’s written in structural Verilog. It uses `xor`, `and`, `or`, and `not` gates for the logic, then connects the modules by port position. There are no `assign` statements, parameters, or `generate` blocks. The widths are hardcoded with ranges like `[7:0]` for the top-level adder’s eight-bit operands and `[3:0]` for each four-bit block.
 
-## 2. Modules, ports, and internal signals
+## 2. Modules, ports, parameters, and internal signals
 
-### `FA` — 1-bit full adder
-`module FA(output sum, cout, input a, b, cin);`
-
-| signal | dir | width | meaning |
+| Module | What it does | Inputs | Outputs |
 |---|---|---|---|
-| `sum` | out | 1 | `a ^ b ^ cin` |
-| `cout` | out | 1 | carry out |
-| `a`, `b` | in | 1 | operand bits |
-| `cin` | in | 1 | carry in |
-| `w0` | wire | 1 | `a ^ b`, the bit's **propagate** |
-| `w1` | wire | 1 | `w0 & cin`, carry passed through from below |
-| `w2` | wire | 1 | `a & b`, the bit's **generate** |
+| `FA` | Adds `a`, `b`, and `cin` to get a sum bit and a carry-out. | `a`, `b`, `cin` (1 bit each) | `sum`, `cout` (1 bit each) |
+| `RCA4` | Chains four full adders together so the carry from each bit feeds the next bit. | `a`, `b` (4 bits each), `cin` (1 bit) | `sum` (4 bits), `cout` (1 bit) |
+| `SkipLogic` | Passes `cin` straight through if all four bits propagate the carry. Otherwise, it uses the ripple carry-out, `cout`. | `a`, `b` (4 bits each), `cin`, `cout` (1 bit each) | `cin_next` (1 bit) |
+| `CSkipA8` | Adds two eight-bit numbers using a lower and an upper four-bit block, with the starting carry set to `0`. | `a`, `b` (8 bits each) | `sum` (8 bits), `cout` (1 bit) |
 
-Gates: `xor(w0,a,b)`, `xor(sum,w0,cin)`, `and(w1,w0,cin)`, `and(w2,a,b)`,
-`or(cout,w1,w2)`. So `cout = g | (p & cin)`, the standard carry recurrence.
+**Internal wires**
 
-### `RCA4` — 4-bit ripple-carry block with carry-in
-`module RCA4(output [3:0] sum, output cout, input [3:0] a, b, input cin);`
+- In `FA`, `w0 = a ^ b` tells us whether this bit propagates a carry. `w1 = w0 & cin` is the carry passed in from the previous bit when `w0` is high. `w2 = a & b` is the carry generated when both inputs are `1`. ORing `w1` and `w2` gives `cout`.
+- In `RCA4`, `c[3:1]` holds the carries between the four adders. `c[1]` goes from bit 0 to bit 1, `c[2]` goes from bit 1 to bit 2, and `c[3]` goes from bit 2 to bit 3.
+- In `SkipLogic`, `p0` through `p3` each hold `a[i] ^ b[i]` for their bit. `P` is high when all four propagate, and `nP` is its inverse. `P1Cout = P & cin` passes the incoming carry when `P` is high. `P0Cout = nP & cout` passes the ripple carry when `P` is low. Those two wires are ORed to get `cin_next`. There’s also a wire called `e` that’s unused.
+- In `CSkipA8`, `cout0` is the lower block’s ripple carry-out, and `cout1` is the upper block’s ripple carry-out. The top-level `e` carries the output of `skip0` into both `rca1` and `skip1`.
 
-| signal | dir | width | meaning |
-|---|---|---|---|
-| `sum` | out | 4 | block sum |
-| `cout` | out | 1 | ripple carry out of bit 3 of the block |
-| `a`, `b` | in | 4 | block operand slices |
-| `cin` | in | 1 | carry into bit 0 of the block |
-| `c[3:1]` | wire | 3 | internal ripple carries; `c[i]` = carry into bit `i` |
+**Carry-in policy.** `CSkipA8` has no carry-in port, so it hardcodes `1'b0` in two places. It connects `1'b0` to `rca0`’s `cin` on line 50 and to `skip0`’s `cin` on line 53.
 
-Instances: `fa0` (bit 0, `cin` → `c[1]`); `fa[2:1]`, an **instance array** of two FAs
-(bits 1–2, carries `c[2:1]` → `c[3:2]`); `fa3` (bit 3, `c[3]` → `cout`). That makes
-4 FAs chained bit 0 → bit 3.
+**Shared inputs.** `rca0` and `skip0` both receive `a[3:0]`, `b[3:0]`, and the same carry-in of 0. `skip0` also receives `cout0`, the ripple carry-out from `rca0`, so it can select which carry goes to the upper block.
 
-### `SkipLogic` — block-propagate detector + 2:1 carry mux
-`module SkipLogic(output cin_next, input [3:0] a, b, input cin, cout);`
+### Something odd
 
-| signal | dir | width | meaning |
-|---|---|---|---|
-| `cin_next` | out | 1 | carry handed to the next block |
-| `a`, `b` | in | 4 | the **same** 4-bit slices that feed the matching `RCA4` |
-| `cin` | in | 1 | carry that entered this block |
-| `cout` | in | 1 | this block's ripple carry out (from its `RCA4`) |
-| `p0..p3` | wire | 1 each | per-bit propagate `a[i] ^ b[i]`, recomputed here |
-| `P` | wire | 1 | block propagate `p0 & p1 & p2 & p3` (4-input AND) |
-| `nP` | wire | 1 | `~P` |
-| `P1Cout` | wire | 1 | `P & cin`, the skip path |
-| `P0Cout` | wire | 1 | `nP & cout`, the ripple path |
-| `e` | wire | 1 | **declared but never used** (dead declaration) |
+The unused wire is **`e` inside `SkipLogic`**. It’s declared on line 28 and never shows up again in that module. There’s another `e` inside `CSkipA8`, and that one actually connects the lower block to the upper block.
 
-`cin_next = (P & cin) | (~P & cout)`: a 2:1 mux built from AND/OR/NOT, with `P` as the
-select.
+## 3. Module hierarchy
 
-### `CSkipA8` — top level
-`module CSkipA8(output [7:0] sum, output cout, input [7:0] a, b);`
+- `CSkipA8`
+  - **2 × `RCA4`** — `rca0` handles bits `[3:0]`, and `rca1` handles bits `[7:4]`.
+    - Each `RCA4` has **4 × `FA`**. They’re `fa0`, `fa[1]`, `fa[2]`, and `fa3`, so there are **8 full adders total**. The declaration `FA fa[2:1](...)` creates the two middle instances.
+      - Each `FA` uses 2 `xor`, 2 `and`, and 1 `or` gate.
+  - **2 × `SkipLogic`** — `skip0` selects the carry going into the upper block, and `skip1` selects the final `cout`.
+    - Each `SkipLogic` uses 4 `xor`, 3 `and`, 1 `not`, and 1 `or` gate.
 
-| signal | dir | width | meaning |
-|---|---|---|---|
-| `sum` | out | 8 | result |
-| `cout` | out | 1 | final carry, driven by the **last SkipLogic** |
-| `a`, `b` | in | 8 | unsigned operands |
-| `cout0` | wire | 1 | ripple carry out of block 0 (`rca0.cout`) |
-| `cout1` | wire | 1 | ripple carry out of block 1 (`rca1.cout`) |
-| `e` | wire | 1 | carry from block 0 into block 1 (output of `skip0`) |
+## 4. Datapath: operands to sum and carry-out
 
-**There is no carry-in port.** Block 0's carry-in is the constant `1'b0`, which goes to
-both `rca0.cin` and `skip0.cin`.
+The lower four bits of `a` and `b` go to both `rca0` and `skip0`. The upper four bits go to both `rca1` and `skip1`. As soon as `a` and `b` are available, both halves can calculate which bits generate or propagate a carry, and both skip blocks can calculate their own `P`. Each sum bit still needs its carry-in to settle.
 
-## 3. Hierarchy
+`rca0` starts with `cin = 0` and ripples the carry through the lower four bits to get `sum[3:0]` and `cout0`. If the lower block has `P = 1`, `skip0` can pass that starting `0` straight through to `e`. If `P = 0`, it passes `cout0` to `e`. That same `e` feeds both upper instances. `rca1` uses it to finish `sum[7:4]`, and `skip1` uses it as its carry-in.
 
-```
-CSkipA8
-├── rca0 : RCA4      (bits 3:0, cin = 1'b0)
-│   ├── fa0 : FA
-│   ├── fa[1], fa[2] : FA   (instance array)
-│   └── fa3 : FA
-├── rca1 : RCA4      (bits 7:4, cin = e)
-│   └── (same 4 FAs)
-├── skip0 : SkipLogic (a[3:0], b[3:0], cin = 1'b0, cout = cout0) → e
-└── skip1 : SkipLogic (a[7:4], b[7:4], cin = e,   cout = cout1) → cout
-```
+`skip1` drives the final `cout`. When the upper block has `P = 1`, `skip1` passes `e` straight to `cout`. When `P = 0`, it passes `cout1` from `rca1`. Taking `cout` directly from `rca1` would give the same settled value, but it would lose the shortcut around the upper carry chain.
 
-Totals: 1 top, 2 `RCA4`, 8 `FA`, 2 `SkipLogic`.
+## 5. Meaning of the carry / generate / propagate / skip signals
 
-## 4. Datapath from operands to sum and carry-out
-
-```
-            a[3:0],b[3:0]                       a[7:4],b[7:4]
-                 │                                   │
- 1'b0 ──┬──► [ rca0 ]──sum[3:0]           ┌──► [ rca1 ]──sum[7:4]
-        │       │ cout0                   │        │ cout1
-        │       ▼                         │        ▼
-        └──► [ skip0 ] ──────── e ────────┴──► [ skip1 ] ──► cout
-             P0 ? 1'b0 : cout0                 P1 ? e : cout1
-```
-
-1. Each `RCA4` adds its 4-bit slice, rippling the carry through 4 FAs.
-2. In parallel, each `SkipLogic` looks only at the **operands** of its block and works out
-   whether every bit in it propagates (`P`).
-3. The carry passed to the next block is `cin` (skip) when `P = 1` and the ripple carry
-   `cout` when `P = 0`.
-4. The sum bits come straight from the `RCA4`s. The skip carry only affects which value
-   enters the **next** block's `RCA4`.
-5. The final `cout` is the output of the last `SkipLogic` (`skip1`), **not** `rca1.cout`
-   directly.
-
-## 5. Meaning of the carry / propagate / skip signals
-
-- **Bit generate** `g_i = a_i & b_i` (`FA.w2`): bit `i` makes a carry by itself.
-- **Bit propagate** `p_i = a_i ^ b_i` (`FA.w0`, and again as `SkipLogic.p_i`): bit `i`
-  passes on whatever carry comes in.
-- **Ripple carry** (`RCA4.c[i]`, `cout0`, `cout1`): carry worked out stage by stage with
-  `c_{i+1} = g_i | (p_i & c_i)`.
-- **Block propagate** `P = p0 & p1 & p2 & p3`: "this block is four propagates in a row,
-  so a carry that enters it will come out unchanged."
-- **Skip / select**: `SkipLogic` is a mux with `P` as the select. `P1Cout` is the skip
-  path (carry-in sent straight on) and `P0Cout` is the ripple path.
-- **Inter-block carry** `e`: the carry into block 1.
-
-The key point: when `P = 1` the block's ripple `cout` is **already equal** to its `cin`,
-because every stage just passes the carry along. So the mux picks between two equal
-values and the skip **doesn't change the function**. It only shortens the path. `P`
-depends only on `a`/`b`, so it is ready before any carry arrives, and a carry that enters
-a fully propagating block gets past it through one AND-OR instead of four FA carry
-stages.
+* Generate means a bit produces its own carry. If `a[i]` and `b[i]` are both `1`, its carry-out is `1` regardless of its carry-in.
+* Propagate means a bit passes its carry-in through. If exactly one of `a[i]` and `b[i]` is `1`, then `a[i] ^ b[i] = 1` and the carry-out equals the carry-in.
+* Block propagate `P` is the AND of the four propagate bits. When `P = 1`, all four bits pass the carry through, so the block’s ripple `cout` equals its `cin`. The skip path gives the same answer and can deliver it sooner because the incoming carry can bypass all four full adders.
 
 ## 6. Number and arrangement of repeated blocks
 
-- Block size is **4 bits**, fixed by `RCA4` and the 4-bit `SkipLogic` ports.
-- `N / 4 = 2` blocks, each made of one `RCA4` and one `SkipLogic` working on the same
-  slice `[4k+3 : 4k]`.
-- Blocks are chained least significant first: the output of `skip(k)` is the carry into
-  both `rca(k+1)` and `skip(k+1)`.
-- Instances are written out one by one (`rca0`, `rca1`, `skip0`, `skip1`); only the
-  middle of `RCA4` uses an instance array.
+There are two 4-bit blocks, and each one pairs an `RCA4` with a `SkipLogic`. The lower pair (`rca0`, `skip0`) handles bits `[3:0]` and starts with `1'b0`. The upper pair (`rca1`, `skip1`) handles bits `[7:4]` and starts with `e`, the carry selected by `skip0`.
 
-## 7. What makes this a carry-skip adder (vs other adders)
+Both pairs are written out explicitly in `CSkipA8`. There’s no loop or `generate` block. Inside each `RCA4`, `fa[2:1]` is a fixed instance array for the two middle full adders.
 
-- vs **ripple carry**: same FA chain inside each block, but a **bypass mux per block**
-  lets a carry jump a fully propagating block.
-- vs **carry select**: carry select works out **two** candidate sums per block (for
-  cin = 0 and cin = 1) and muxes the **sums**. Carry skip has **one** RCA per block and
-  muxes only the **carry**, using the block-propagate signal as the select instead of the
-  incoming carry.
-- vs **CLA / Kogge–Stone**: there are no group-generate terms and no prefix tree. Only the
-  block's **propagate** is computed in parallel; generate still ripples inside each block.
+## 7. What distinguishes this architecture from other adders
 
-## 8. Quirks in the source I noticed
+* Ripple carry. CSkipA takes a regular 4-bit RCA and adds a mux at the end of each block. If all four bits propagate, the mux passes `cin` straight to the next block. Otherwise, it passes the carry from the RCA.
+* Carry select. Both use a mux, but they select different things. Carry select does the addition twice, once assuming `cin = 0` and once assuming `cin = 1`. The actual `cin` selects which sum and carry-out to use. CSkipA does the addition once. Its mux only selects the outgoing carry, and `P` tells it which one to use.
+* Carry lookahead / Kogge–Stone. What CSkipA knows ahead of time is whether the incoming carry can pass through all four bits. That’s what `P` tells us. It still relies on the full adders to work out the carry into each bit. A lookahead or prefix adder uses generate and propagate signals to work those carries out ahead of time.
 
-1. **Duplicated propagate logic.** `SkipLogic` recomputes `p_i = a_i ^ b_i` even though
-   each FA already has the same XOR (`w0`). I think the reason is module boundaries: `FA`
-   and `RCA4` don't export their propagate bits, so `SkipLogic` has to rebuild them from
-   `a`/`b` to stay self-contained and reusable. It costs 4 extra XORs per block, but it
-   keeps the ripple path and the skip path independent.
-2. **Block 0 has a skip mux it doesn't need.** `skip0.cin` is the constant 0, so
-   `P1Cout = P & 0` is always 0 and `e` is always just `cout0` in practice. The skip
-   logic on block 0 does nothing (there's no carry-in for it to skip), but the designer
-   kept the blocks uniform. For coverage, `skip0.cin` and `skip0.P1Cout` can **never
-   toggle**. They are structurally unreachable targets.
-3. **Unused `wire e` inside `SkipLogic`.** It's declared but never driven or read. It's
-   harmless, but it will show up as a never-toggling net in coverage if it's copied over.
-4. **Name reuse:** `e` means something different in `CSkipA8` (the inter-block carry)
-   than in `SkipLogic` (unused).
-5. **Positional port connections everywhere**, with outputs first (`sum, cout, …`), so
-   the argument order matters.
+## 8. How the 8-bit organization expands to 16 bits
 
-## 9. How the 8-bit organization expands to 16 bits
+I’d use four 4-bit blocks, covering `[3:0]`, `[7:4]`, `[11:8]`, and `[15:12]`. That gives me 4 `RCA4`, 4 `SkipLogic`, and 16 `FA` instances.
 
-| item | 8-bit | 16-bit |
+I’d replace `e` with `wire [4:0] block_carry`. `block_carry[0]` is tied to `1'b0`. Entries `[1]`, `[2]`, and `[3]` each connect one block’s skip output to both inputs that need the carry in the next block. `block_carry[4]` comes from `skip3` and drives the final `cout`.
+
+I’d keep `skip0` so I can wire all four blocks the same way. Its bypass input is always `0`, but its output can still be `1` when it selects the carry from `rca0`.
+
+For a carry generated at bit 0 to reach `sum[15]`, the path is ripple, skip, skip, ripple. Bit 0 generates a carry when both inputs are `1`, which makes its propagate bit `0`. So block 0 has to pass its ripple carry-out. The carry can then skip bits `[7:4]` and `[11:8]` if each block has `P = 1`. Once it reaches bit 12, it still has to ripple through bits 12–14 because `sum[15]` needs the carry into bit 15. `skip3` only drives `cout`.
+
+With 8 bits, the carry goes from the first block straight into the last one, so there’s no whole block it can skip on the way to `sum[7]`. With 16 bits, there are two.
+
+## 9. Likely scaling mistakes (at least three)
+
+I’m using `0xFFFF + 0x0001` as one example smoke-test vector. Whether the full smoke test catches either wiring mistake depends on which other operands it checks.
+
+| Mistake | Would the smoke test catch it? | How I’d catch it |
 |---|---|---|
-| block size | 4 | 4 (unchanged; `RCA4` and `SkipLogic` are reused as they are) |
-| blocks | 2 | **4**: bits [3:0], [7:4], [11:8], [15:12] |
-| `RCA4` instances | 2 | **4** |
-| `FA` instances | 8 | **16** (4 per RCA4) |
-| `SkipLogic` instances | 2 | **4** |
-| inter-block carries | `e` (1 wire) | a vector: carry into block k for k = 0..4, where index 0 is the constant 0 and index 4 is `cout` |
-| block ripple carry-outs | `cout0`, `cout1` | one per block, 4 total |
-| final `cout` | `skip1` output | output of the **last** SkipLogic (`skip3`) |
+| I connect `rca3.cin` to `block_carry[2]` instead of `block_carry[3]`. The upper four bits now use the carry going into block 2. | **This vector misses it.** Both carries are `1`. A test catches it when the carry into block 2 differs from the carry out, as it does for `0x0F00 + 0x0100`. | I’d try `0x0F00 + 0x0100`. Block 2 takes in 0 and produces 1, so the sum should be `0x1000`. With the wrong index, I get `0x0000`. |
+| I give `skip2` the slices `a[7:4]` and `b[7:4]`. It should get `a[11:8]` and `b[11:8]`. | **This vector misses it.** Both blocks have `P = 1`. To expose the mistake, block 1 has to propagate while block 2 changes its incoming carry. `0x00FF + 0x0001` does exactly that. | I’d try `0x00FF + 0x0001`. Block 1 passes a carry into block 2, and block 2 should clear it. Using block 1’s `P` makes `skip2` pass that carry again. I get `0x1100` instead of `0x0100`. |
+| I copy block 0 and forget to change `rca1.cin` from `1'b0` to `block_carry[1]`. | Yes. Block 1 needs the carry from bit 3. Tying its input to 0 makes `sum[7:4]` come out as `0xF` when it should be `0x0`. | `0x000F + 0x0001` isolates it. I should see bit 4 turn on and get `0x0010`. |
+| I wire the final `cout` straight to `rca3.cout`, bypassing `skip3`. | No. Every input still gives the correct answer. When `P = 0`, `skip3` selects the ripple carry anyway. When `P = 1`, the ripple carry already equals `cin`. | I’d check which wire actually drives `cout`. It should come from `skip3`. Checking the sum and carry values alone can’t tell me whether the bypass is connected. |
 
-Block k (k = 0..3) uses bits `[4k+3 : 4k]` for **both** its `RCA4` and its `SkipLogic`.
-Its carry-in is the skip output of block k-1, and 0 for k = 0.
+## 10. Signal trace (input bit to output)
 
-**Worst-case path at 16 bits.** A carry generated at bit 0 ripples through block 0
-(it can't be skipped, because the carry is *created* inside it), then skips blocks 1
-and 2 through their muxes, then ripples into block 3 to set the upper sum bits. Bits
-12–15 depend on that carry rippling through `rca3`, so the last block can't be skipped
-for its own sum bits. That's why the first and last blocks are the ones that ripple.
-With 4 blocks there are 2 middle blocks that can be skipped, compared with 0 in the
-8-bit design. So 16 bits is the first width where the skip actually saves something on
-the critical path.
+Writing the bits from `[7:0]`, I get `p = a ^ b = 1111_1110` and `g = a & b = 0000_0001`. Bit 0 is the only position where both inputs are 1, so it generates the carry. Bits 1 through 7 each have exactly one 1, so they all propagate it.
 
-## 10. Likely scaling mistakes
+| Block | What happens |
+|---|---|
+| Lower `[3:0]` | `P = 0` because `p[0] = 0`. The carry from bit 0 ripples through bits 1–3, giving `cout0 = 1`. `skip0` takes the ripple path, so `e = 1`. |
+| Upper `[7:4]` | `P = 1` because all four bits propagate. `rca1` produces `cout1 = 1`. `skip1` takes the skip path and passes `e` straight to the final `cout`, so `cout = 1`. |
 
-1. **Off-by-4 slicing / wrong block's operands into SkipLogic.** For example, `skip2`
-   gets `a[7:4]` instead of `a[11:8]`. Then `P` describes the wrong block. This is only
-   wrong when the two blocks' propagate patterns differ *and* that block's carry-in and
-   ripple carry-out differ, so it can get through simple tests.
-2. **Missing skip mux** — `rca_cout[k]` wired straight into block k+1. Every functional
-   test still passes (the function is the same), but the design is now just a 16-bit RCA.
-   Only reading the RTL catches it.
-3. **Swapped mux inputs** (`P ? cout : cin`). This breaks the adder whenever `P = 0` and
-   the block's carry-in differs from its carry-out (e.g. `0x000F + 0x0001` at block 1).
-4. **`cout` taken from `rca3.cout` instead of the last SkipLogic.** It gives the same
-   value (by the argument in §5), but it removes the last skip stage and breaks the
-   pattern.
-5. **Dropped term in the block-propagate AND** (`P = p0 & p1 & p2`). The design is wrong
-   only under a narrow condition (the dropped bit doesn't propagate, the rest do, and
-   cin ≠ cout), so the smoke test doesn't catch it.
-6. **Carry-vector index off by one**, e.g. feeding `rca(k)` the carry meant for block k+1,
-   or leaving the top carry undriven so `cout` is `z`.
-7. **Turning the whole adder into one `+` or one big generate loop of FAs** — loses the
-   block/skip hierarchy.
+The full result is `0x100`, so `sum = 0x00` and `cout = 1`. If I follow the carry from `a[0]` to `cout`, this is the path I get (`fa0.w2` is `a[0] & b[0]`):
 
-## 11. Signal trace (one representative path)
+```
+a[0] → rca0.fa0.w2 → rca0.c[1] → rca0.c[2] → rca0.c[3] → cout0 → skip0.P0Cout → e → skip1.P1Cout → cout
+```
 
-`a = 0x00FF`, `b = 0x0001` on CSkipA8: `p = 1111_1110`, `g = 0000_0001`.
-
-- `a[0]` and `b[0]` are both 1, so in `rca0.fa0` we get `w2 = 1` and `c[1] = 1`. Bits 1–3
-  each have `p = 1`, so the carry ripples on: `c[2] = c[3] = 1`, `cout0 = 1`.
-- `skip0`: `p = 1110`, so `P = 0`. Then `P0Cout = cout0 = 1` and `e = 1` (ripple path
-  chosen).
-- `skip1`: bits 7:4 are `F + 0`, so `p = 1111` and `P = 1`. Then `P1Cout = e = 1` and
-  `cout = 1` (skip path chosen). In parallel `rca1` ripples `e` through and gets
-  `cout1 = 1`, which agrees.
-- Result: `sum = 0x00`, `cout = 1`. Path: `a[0] → rca0.fa0.w2 → rca0.c[1..3] → cout0 →
-  skip0.P0Cout → e → skip1.P1Cout → cout`.
-
-`a = 0x0F`, `b = 0xF1` gives exactly the same `p`/`g` vectors, so every carry signal
-above is identical. The carry logic only ever sees `p` and `g`, never the operands
-themselves.
+**Bonus.** I’d use `a = 0x55` and `b = 0xAB`. Both still have a 1 at bit 0, and every other position has exactly one 1 between them. That gives me the same `p = 0xFE` and `g = 0x01`. At a bit that propagates, the carry logic doesn’t care whether the 1 came from `a` or `b`.

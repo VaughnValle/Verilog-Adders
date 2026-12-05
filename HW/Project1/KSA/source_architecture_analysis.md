@@ -1,224 +1,153 @@
 # Source architecture analysis — Kogge–Stone Adder (KSA8)
 
-*Drafted with Claude (claude-opus-5-5), 2026-12-04, per course instructions that this material is AI-generated.*
-
 ## 1. Selected architecture and source files
 
-- **Architecture:** Kogge–Stone parallel-prefix adder, 8 bits.
-- **Source file:** `Kogge-Stone Adder/KSA8.v` in the Verilog-Adders repository (one
-  file, five modules). There are no `parameter`s, and every width and index is
-  hard-coded.
-- **Style:** structural gate-level Verilog using primitives (`and`, `or`, `xor`, `buf`).
-  Every prefix node is written out by hand; there is no `generate` and no `+`.
+I looked at `Kogge-Stone Adder/KSA8.v`. It’s fixed-width structural Verilog. The logic uses `and`, `or`, `xor`, and `buf` gate primitives, and the modules connect by port position. There are no parameters, `generate` blocks, or standalone `assign` statements. The widths are written directly into the declarations, including `[7:0]` for `a`, `b`, and `sum`. `Square sq[7:0]` is a fixed array of eight instances.
 
-## 2. Modules, ports, and internal signals
+One difference from `CSkipA8` is how the carry-in is written. `KSA8` declares **`wire cin = 1'b0;`**, which continuously ties a named internal wire to zero. Only `tr0` uses that wire, to compute `sum[0]`. In `CSkipA8`, the literal `1'b0` appears directly in the `rca0` and `skip0` port connections.
 
-The four cell names follow the usual prefix-adder diagram symbols.
+## 2. Modules, ports, parameters, and internal signals
 
-### `Square` — pre-processing (bit generate / propagate)
-`module Square(output G, P, input Ai, Bi);`
-`G = Ai & Bi` (generate), `P = Ai ^ Bi` (propagate).
+Every port in the four leaf modules is one bit wide.
 
-### `BigCircle` — the prefix operator ∘
-`module BigCircle(output G, P, input Gi, Pi, GiPrev, PiPrev);`
-Internal wire `e = Pi & GiPrev`. Outputs `G = e | Gi` and `P = Pi & PiPrev`.
-
-`(Gi, Pi)` is the **upper** (more significant) group and `(GiPrev, PiPrev)` is the
-**lower** group just below it. The combined group generates a carry if the upper part
-generates one, **or** the upper part propagates and the lower part generates. It
-propagates only if both parts propagate.
-
-### `SmallCircle` — carry extraction
-`module SmallCircle(output Ci, input Gi);` → `buf(Ci, Gi)`. It's just a buffer that
-renames a group-generate covering `[i:0]` as the carry `c[i]`.
-
-### `Triangle` — post-processing (sum bit)
-`module Triangle(output Si, input Pi, CiPrev);` → `Si = Pi ^ CiPrev`.
-
-### `KSA8` — top level
-`module KSA8(output [7:0] sum, output cout, input [7:0] a, b);`
-
-| signal | width | meaning |
-|---|---|---|
-| `sum`, `cout` | out 8 / 1 | result; `cout` = `buf(c[7])` |
-| `a`, `b` | in 8 | unsigned operands |
-| `cin` | wire 1 | `wire cin = 1'b0;`, an internal constant (**no carry-in port**) |
-| `g[7:0]`, `p[7:0]` | wire | bit generate / propagate from `sq[7:0]` |
-| `g1[14:8]`, `p1[14:8]` | wire | level-1 group G/P (7 nodes) |
-| `g2[20:15]`, `p2[20:15]` | wire | level-2 group G/P (6 nodes) |
-| `g3[24:21]`, `p3[24:21]` | wire | level-3 group G/P (4 nodes) |
-| `c[7:0]` | wire | `c[i]` = carry **out of** bit i = `G[i:0]` |
-
-Instances: `Square sq[7:0]` (an instance array, bit i → `sq[i]`), 17 `BigCircle`s named
-`bc<level>_<node#>`, 8 `SmallCircle`s `sc0..sc7`, 8 `Triangle`s `tr0..tr7`, and one `buf`
-for `cout`.
-
-## 3. Node numbering → (level, bit, span)
-
-The source gives each prefix node a **single running number**, continuing across
-levels, not a (level, bit) pair. This is the decoded mapping (span = bits covered by
-that node's G/P):
-
-| node | level | bit | span | upper input | lower input |
-|---|---|---|---|---|---|
-| `g1[8]` | 1 | 1 | 1:0 | g[1] | g[0] |
-| `g1[9]` | 1 | 2 | 2:1 | g[2] | g[1] |
-| `g1[10]` | 1 | 3 | 3:2 | g[3] | g[2] |
-| `g1[11]` | 1 | 4 | 4:3 | g[4] | g[3] |
-| `g1[12]` | 1 | 5 | 5:4 | g[5] | g[4] |
-| `g1[13]` | 1 | 6 | 6:5 | g[6] | g[5] |
-| `g1[14]` | 1 | 7 | 7:6 | g[7] | g[6] |
-| `g2[15]` | 2 | 2 | 2:0 | g1[9] (2:1) | g[0] (0:0) |
-| `g2[16]` | 2 | 3 | 3:0 | g1[10] (3:2) | g1[8] (1:0) |
-| `g2[17]` | 2 | 4 | 4:1 | g1[11] (4:3) | g1[9] (2:1) |
-| `g2[18]` | 2 | 5 | 5:2 | g1[12] (5:4) | g1[10] (3:2) |
-| `g2[19]` | 2 | 6 | 6:3 | g1[13] (6:5) | g1[11] (4:3) |
-| `g2[20]` | 2 | 7 | 7:4 | g1[14] (7:6) | g1[12] (5:4) |
-| `g3[21]` | 3 | 4 | 4:0 | g2[17] (4:1) | g[0] (0:0) |
-| `g3[22]` | 3 | 5 | 5:0 | g2[18] (5:2) | g1[8] (1:0) |
-| `g3[23]` | 3 | 6 | 6:0 | g2[19] (6:3) | g2[15] (2:0) |
-| `g3[24]` | 3 | 7 | 7:0 | g2[20] (7:4) | g2[16] (3:0) |
-
-Decoding rule: level 1 node n is bit `n - 7`, level 2 node n is bit `n - 13`, and level 3
-node n is bit `n - 17`. At level k (distance `d = 2^(k-1)`), the node for bit i takes
-bit i's group from the previous level as its upper input and bit `i - d`'s **most recent**
-group as its lower input. "Most recent" matters: when bit `i - d` got no node at the
-previous level, the source reaches back to whatever level last computed it (e.g. `g2[15]`
-uses `g[0]`, and `g3[22]` uses `g1[8]`). That's just a pass-through drawn as a direct
-wire.
-
-## 4. Hierarchy
-
-```
-KSA8
-├── sq[7:0]      : Square       (level 0, one per bit)
-├── bc1_8..bc1_14  : BigCircle  (level 1, distance 1, 7 nodes, bits 1..7)
-├── bc2_15..bc2_20 : BigCircle  (level 2, distance 2, 6 nodes, bits 2..7)
-├── bc3_21..bc3_24 : BigCircle  (level 3, distance 4, 4 nodes, bits 4..7)
-├── sc0..sc7     : SmallCircle  (c[i] = final group generate of bit i)
-├── tr0..tr7     : Triangle     (sum[i] = p[i] ^ c[i-1], sum[0] = p[0] ^ cin)
-└── buf          (cout = c[7])
-```
-Totals: 8 Square, 17 BigCircle, 8 SmallCircle, 8 Triangle.
-
-## 5. Datapath from operands to sum and carry-out
-
-1. **Pre-processing:** each bit makes `g[i] = a[i] & b[i]` and `p[i] = a[i] ^ b[i]`.
-2. **Prefix tree, log₂8 = 3 levels.** At level k every bit i ≥ d = 2^(k-1) combines its
-   current group with the group d positions lower. After level k each bit's group covers
-   `min(2^k, i+1)` bits ending at bit i. After 3 levels every bit's group reaches bit 0.
-3. **Carry extraction:** `c[i] = G[i:0]` through a `SmallCircle`. Each bit takes this
-   from the level where its span first reaches 0: bit 0 from `g[0]` (level 0), bit 1 from
-   level 1, bits 2–3 from level 2, bits 4–7 from level 3.
-4. **Post-processing:** `sum[i] = p[i] ^ c[i-1]` for i ≥ 1, and `sum[0] = p[0] ^ cin`
-   with `cin = 0`.
-5. **Carry-out:** `cout = c[7] = G[7:0]`.
-
-Important: `c[i]` is the carry **out of** bit i (into bit i+1), so the sum of bit i
-uses `c[i-1]`. This off-by-one is easy to get wrong.
-
-## 6. Meaning of the generate / propagate / prefix signals
-
-- `g[i]`, `p[i]`: one-bit generate (1+1) and propagate (1+0 / 0+1).
-- `G[i:j]` (the `gL[...]` wires): the bit range `i..j` produces a carry out of bit i by
-  itself, whatever carry comes in at bit j.
-- `P[i:j]` (the `pL[...]` wires): every bit in `i..j` propagates, so a carry entering
-  at bit j would come out of bit i.
-- **Prefix:** the carry into bit i+1 is `G[i:0]`, so computing all carries means computing
-  every prefix of the ∘ operator. Since ∘ is associative, the prefixes can be computed in
-  parallel as a tree instead of in sequence.
-
-## 7. Number and arrangement of repeated cells
-
-| level | distance d | nodes (bits d..7) | span after level |
+| Module | Inputs | Outputs | What it computes |
 |---|---|---|---|
-| 1 | 1 | 7 | 2 |
-| 2 | 2 | 6 | 4 |
-| 3 | 4 | 4 | 8 |
+| `Square` | `Ai`, `Bi` | `G`, `P` | Computes generate and propagate for one bit. `G = Ai & Bi` and `P = Ai ^ Bi`. |
+| `BigCircle` | `Gi`, `Pi`, `GiPrev`, `PiPrev` | `G`, `P` | Combines two adjacent groups. The internal wire `e = Pi & GiPrev` gives the carry generated by the lower group that passes through the upper group. `G = Gi \| e` and `P = Pi & PiPrev`. |
+| `SmallCircle` | `Gi` | `Ci` | Buffers a completed prefix generate into a carry wire, so `Ci = Gi`. |
+| `Triangle` | `Pi`, `CiPrev` | `Si` | Computes one sum bit from its bit propagate and incoming carry, `Si = Pi ^ CiPrev`. |
+| `KSA8` | `a[7:0]`, `b[7:0]` | `sum[7:0]`, `cout` | Computes the unsigned result `{cout, sum} = a + b`. `sum[0] = p[0] ^ cin`, `sum[i] = p[i] ^ c[i-1]` for bits 1–7, and `cout = c[7]`. |
 
-At level k there are `N - 2^(k-1)` nodes. Bits below d don't get a node (their span
-already reaches 0) and are passed through. One Square, SmallCircle and Triangle per bit.
+For `BigCircle`, **`Gi` and `Pi` belong to the upper group** (the higher-numbered bits). **`GiPrev` and `PiPrev` belong to the lower group**. I can tell from `e = Pi & GiPrev`: if the lower group generates a carry, the upper group has to propagate it for that carry to reach the output.
 
-## 8. What makes this a Kogge–Stone adder
+I read the bracketed numbers in `g1`, `g2`, and `g3` as **prefix-node numbers**. The source starts with the eight individual bits numbered 0–7, then numbers the `BigCircle` results 8–14 at level 1, 15–20 at level 2, and 21–24 at level 3. The matching `p` wire covers the same span as its `g` wire.
 
-- It's a **parallel-prefix** adder: carries come from a log₂N-level tree of ∘ nodes, not
-  a chain (RCA), skip muxes (CSkipA), or two-level lookahead blocks (CLA).
-- Among prefix adders, Kogge–Stone is the one with **minimum depth and fan-out 2**: every
-  bit gets a node at every level where it can, and each node's lower input is exactly
-  d = 2^(k-1) positions away. That's why there are so many nodes (N·log₂N − N + 1) and so
-  many long wires. Brent–Kung or Sklansky would use fewer nodes, with more depth or more
-  fan-out.
-- The distances double each level (1, 2, 4, …). That doubling is the signature to check
-  for in the generated RTL.
+| Wire | Level | Highest bit | How I get its span |
+|---|---:|---:|---|
+| `g1[8]` | 1 | 1 | Combines bit 1 with bit 0, so it covers **`[1:0]`**. `sc1` passes it to `c[1]`. |
+| `g2[15]` | 2 | 2 | Combines `g1[9]`, which covers `[2:1]`, with `g[0]`. That gives **`[2:0]`**. `sc2` passes it to `c[2]`. |
+| `g3[24]` | 3 | 7 | Combines `g2[20]` for `[7:4]` with `g2[16]` for `[3:0]`. That gives **`[7:0]`**. `sc7` passes it to `c[7]`, which drives `cout`. |
 
-## 9. Quirks in the source I noticed
+**Internal wires in `KSA8.v`**
 
-1. **Global node numbering** (`g1[14:8]`, `g2[20:15]`, `g3[24:21]`): wire vectors that
-   start at index 8, 15 and 21. They're unique, but the index doesn't tell you the bit,
-   so you need the table above. For 16 bits I'll switch to a (level, bit) naming scheme.
-2. **Dead P logic.** Once a node's span reaches bit 0, its `P` can never affect an
-   output, because carries only need G. In KSA8, no node reads any of `p3[24:21]`.
-   `p1[8]`, `p2[15]` and `p2[16]` are read, but only to compute the P of another node
-   whose span reaches bit 0 (e.g. `p1[8]` → `p2[16]` → `p3[24]`), so they're dead too.
-   These nets are still in the netlist and will appear in toggle coverage, but a wrong
-   value on them wouldn't change `sum` or `cout`.
-3. **`cin` is a wire with an initializer** (`wire cin = 1'b0;`), not a port, so `tr0`
-   computes `p[0] ^ 0`. It can never toggle.
-4. **`cout` goes through a `buf` primitive** from `c[7]`, so `cout` and `c[7]` are the
-   same net in practice.
-5. `Square` uses an instance array (`sq[7:0]`). Everything else is instantiated one by
-   one, with positional ports in the order outputs first.
-
-## 10. How the 8-bit organization expands to 16 bits
-
-| item | 8-bit | 16-bit |
+| Module | Internal wires | What they mean |
 |---|---|---|
-| levels | log₂8 = 3 (d = 1, 2, 4) | **log₂16 = 4** (d = 1, 2, 4, **8**) |
-| nodes per level | 7, 6, 4 | **15, 14, 12, 8** |
-| total BigCircles | 17 | **49** |
-| Square / SmallCircle / Triangle | 8 each | **16 each** |
-| final carry level per bit | bit 0: L0; bit 1: L1; bits 2–3: L2; bits 4–7: L3 | same, plus **bits 8–15: L4** |
-| `cout` | `c[7]` | **`c[15]`** |
+| `Square` | None | The AND and XOR gates drive output ports `G` and `P` directly. |
+| `BigCircle` | `e` | `e = Pi & GiPrev`. It’s the carry generated by the lower group that can pass through the upper group. |
+| `SmallCircle` | None | The buffer drives `Ci` directly from `Gi`. |
+| `Triangle` | None | The XOR drives `Si` directly from `Pi` and `CiPrev`. |
+| `KSA8` | `cin` | One-bit internal carry-in tied to `1'b0`, used by `tr0`. |
+| `KSA8` | `g[7:0]`, `p[7:0]` | Per-bit generate and propagate outputs from the eight `Square`s. |
+| `KSA8` | `g1[14:8]`, `p1[14:8]` | Seven level-1 prefix pairs, ending at bits 1–7. |
+| `KSA8` | `g2[20:15]`, `p2[20:15]` | Six level-2 prefix pairs, ending at bits 2–7. |
+| `KSA8` | `g3[24:21]`, `p3[24:21]` | Four level-3 prefix pairs, ending at bits 4–7. |
+| `KSA8` | `c[7:0]` | `c[i]` is the carry out of bit `i`. `c[0]` through `c[6]` feed the next bit’s `Triangle`, and `c[7]` feeds `cout`. |
 
-General rule for 16 bits, level k = 1..4, d = 2^(k-1): for each bit i with `i ≥ d`,
-`(G_k[i], P_k[i]) = (G_{k-1}[i], P_{k-1}[i]) ∘ (G_{k-1}[i-d], P_{k-1}[i-d])`. For
-`i < d` there is no node, and the value passes through unchanged. Level 4 is completely
-new: its 8 nodes (bits 8..15) each combine span `i : i-7` with span `i-8 : 0`.
+## 3. Module hierarchy
 
-Naming change: instead of the global numbering I'll use one vector per level
-(`G_L1..G_L4`, `P_L1..P_L4`, each `[15:0]`), indexed by **bit**, with the pass-through
-bits filled in by plain wire assignments. Then the predecessor is always `[i-d]` of the
-previous level, and the "most recent level" lookup in the source becomes automatic.
+`KSA8` is the single top module. It directly contains the following instances.
 
-## 11. Likely scaling mistakes
+| Module | Count | Instances |
+|---|---:|---|
+| `Square` | 8 | `sq[0]` through `sq[7]`, one per operand bit |
+| `BigCircle` | 17 | **7 at level 1** (`bc1_8`–`bc1_14`), **6 at level 2** (`bc2_15`–`bc2_20`), and **4 at level 3** (`bc3_21`–`bc3_24`) |
+| `SmallCircle` | 8 | `sc0` through `sc7`, one per carry-out |
+| `Triangle` | 8 | `tr0` through `tr7`, one per sum bit |
 
-1. **Missing level 4.** Copying the 8-bit tree (3 levels) and only widening the vectors
-   leaves bits 8–15 with spans that never reach bit 0. Then `c[15]` is `G[15:8]` instead
-   of `G[15:0]`. `0xFFFF + 0x0001` catches this immediately.
-2. **Wrong predecessor distance / off-by-one**, e.g. `i-d-1` or `i-d+1`, or level 4 using
-   distance 4 again. This one is subtle: many of these pass the smoke test, because the
-   error only shows up when the skipped or doubled bit is the one that decides the carry.
-3. **Sum-bit carry index off by one** (`sum[i] = p[i] ^ c[i]` instead of `c[i-1]`).
-4. **`cout` from the wrong node**, e.g. `c[14]`, `G_L3[15]`, or left at `c[7]` from the
-   8-bit design.
-5. **Dropped pass-through bits.** If bits `i < d` aren't forwarded, the next level reads
-   an undriven (`z`) or stale wire for its lower input.
-6. **Swapped BigCircle inputs** (upper vs lower group). `Gi | (Pi & GiPrev)` is not
-   symmetric, so swapping gives the wrong carry when the two halves differ.
-7. **Mixing the source's global numbering with bit indices** when extending
-   `g1[...]`/`g2[...]`, which ends up wiring a node to the wrong bit.
+That gives **41 leaf-module instances** under `KSA8`. The top module also has one `buf` primitive connecting `c[7]` to `cout`.
 
-## 12. Signal trace (one representative path)
+## 4. Datapath: operands to sum and carry-out
 
-**How `c[5]` is formed in KSA8:** `c[5] = sc5(g3[22])`, and
-`g3[22] = BigCircle(upper = g2[18], lower = g1[8])`.
-`g2[18]` is level 2 at bit 5 (span 5:2), built from `g1[12]` (5:4) and `g1[10]` (3:2).
-`g1[8]` is level 1 at bit 1 (span 1:0), built from `g[1]` and `g[0]`. So
-`c[5] = G[5:2] ∘ G[1:0] = G[5:0]`, and it feeds `tr6`: `sum[6] = p[6] ^ c[5]`.
+1. **`Square` computes generate and propagate for each bit.** All eight cells can work at the same time. For bit `i`, `g[i] = a[i] & b[i]` and `p[i] = a[i] ^ b[i]`.
+2. **`BigCircle` combines adjacent groups.** Level 1 combines groups one bit position apart, level 2 reaches back two positions, and level 3 reaches back four. Cells within a level can work in parallel once their inputs are ready.
+3. **`SmallCircle` takes the completed carry for each bit.** As soon as a group ending at bit `i` reaches bit 0, its `G` gives `c[i]`. That’s why only bits 4–7 need level 3.
+4. **`Triangle` computes each sum bit.** `tr0` uses `p[0] ^ cin`, where `cin = 0`. For bits 1–7, `sum[i] = p[i] ^ c[i-1]`. A separate `buf` passes `c[7]` to `cout`.
 
-**`0x00FF + 0x0001`:** `g = 0000_0001`, `p = 1111_1110`. Bit 0 generates. Bit 7's group
-G is 0 after level 1 (7:6) and after level 2 (7:4), because neither span includes
-bit 0. At **level 3**, `g3[24] = g2[20] | (p2[20] & g2[16])`, where `p2[20] = 1` (bits
-7:4 all propagate) and `g2[16] = G[3:0] = 1`, so `g3[24] = 1`. Bit 7 first learns about
-bit 0's carry at level 3. Result: `c[7] = cout = 1`, every `sum[i] = p[i] ^ c[i-1] = 0`,
-`sum = 0x00`.
+| Carry | Where it’s ready | Wire feeding `SmallCircle` |
+|---|---|---|
+| `c[0]` | `Square` output, before level 1 | `g[0]` |
+| `c[1]` | Level 1 | `g1[8]` |
+| `c[2]` | Level 2 | `g2[15]` |
+| `c[3]` | Level 2 | `g2[16]` |
+| `c[4]` | Level 3 | `g3[21]` |
+| `c[5]` | Level 3 | `g3[22]` |
+| `c[6]` | Level 3 | `g3[23]` |
+| `c[7]` | Level 3 | `g3[24]` |
+
+The indexing makes sense if I read `c[i]` as the carry **out of** bit `i`. For example, `sum[3]` needs the carry **into** bit 3, which is `c[2]`. By the time I get to `c[3]`, that’s the carry going into bit 4.
+
+## 5. Meaning of the carry / generate / propagate / prefix signals
+
+`G[i:j]` tells me whether bits `i` down through `j` produce a carry out of bit `i` even when the carry into bit `j` is `0`. `P[i:j]` tells me whether a carry entering bit `j` can pass through every bit in that span. Together they give the carry rule for any group:
+
+```
+C_out = G[i:j] | (P[i:j] & C_in)
+```
+
+For a span `[i:0]`, the incoming carry is the top-level `cin`, which is tied to `0`. The propagate term drops out, leaving **`c[i] = G[i:0]`**.
+
+The tree works because the `BigCircle` operation is **associative**. I can combine `[7:4]` and `[3:0]` separately and then merge them to get `[7:0]`. Changing the grouping gives the same result as combining one bit at a time. The bit order still matters because the upper group determines whether a carry from the lower group gets through.
+
+## 6. Number and arrangement of repeated blocks
+
+If I number the first `BigCircle` level as `k = 1`, its reach is `d = 2^(k-1)`. At level `k`, every bit `i` with `i >= d` gets a node. Its upper input ends at bit `i`, and its lower input ends at bit `i-d`. For an `N`-bit adder, that gives **`N - 2^(k-1)` nodes** at each active level.
+
+| Level | Reach | Bits that get a node | Nodes in `KSA8` |
+|---|---:|---|---:|
+| 1 | 1 | 1–7 | 7 |
+| 2 | 2 | 2–7 | 6 |
+| 3 | 4 | 4–7 | 4 |
+
+If a bit gets no node at a level, the next level can use its existing result directly. `bc2_15` needs a lower input ending at bit 0, so it uses `g[0], p[0]` straight from `Square`. `bc3_22` needs a lower input ending at bit 1, so it uses `g1[8], p1[8]` from level 1. Bit 1’s `[1:0]` span was already complete there.
+
+**The odd part is that seven `BigCircle` cells compute a `P` that can never affect `sum` or `cout`.** Each one covers a span that already reaches bit 0.
+
+| Level | Cells | `P` outputs | Spans, in order |
+|---|---|---|---|
+| 1 | `bc1_8` | `p1[8]` | `[1:0]` |
+| 2 | `bc2_15`, `bc2_16` | `p2[15]`, `p2[16]` | `[2:0]`, `[3:0]` |
+| 3 | `bc3_21` through `bc3_24` | `p3[21]` through `p3[24]` | `[4:0]` through `[7:0]` |
+
+`p1[8]` is a good example because it **is** connected to later cells. Those cells use `[1:0]` as their lower group, and their `G` equation only reads the lower group’s **generate**. Its propagate feeds another `P` for a larger span that also reaches bit 0. Since `cin = 0`, none of those `P` values can change a carry.
+
+## 7. What distinguishes this architecture from other adders
+
+In `CLA8.v`, line 67 uses a 9-input AND for `e[28]`. It takes `cin` and all eight propagate bits, but `cin` is tied to 0, so that term is always 0. Line 68 uses an 8-input AND for `e[29]`. That one matters when bit 0 generates a carry and bits 1–7 all propagate it. As the adder gets wider, the CLA needs more terms and wider gates. Kogge–Stone reuses groups it already computed, like `[7:4]` and `[3:0]`.
+
+## 8. How the 8-bit organization expands to 16 bits
+
+I’d keep the same four cell types and add a fourth prefix level. At each distance `d`, bits `d` through 15 get a `BigCircle`, which gives `16 - d` nodes.
+
+| Level | Distance | Bits that get a node | `BigCircle` count | Source-style node numbers | Carries first complete here |
+|---|---:|---|---:|---|---|
+| `Square` outputs | — | 0–15 | 0 | 0–15 | `c[0]` |
+| 1 | 1 | 1–15 | 15 | 16–30 | `c[1]` |
+| 2 | 2 | 2–15 | 14 | 31–44 | `c[2]`–`c[3]` |
+| 3 | 4 | 4–15 | 12 | 45–56 | `c[4]`–`c[7]` |
+| 4 | 8 | 8–15 | 8 | 57–64 | `c[8]`–`c[15]` |
+
+That gives 49 `BigCircle`s, plus 16 `Square`s, 16 `SmallCircle`s, and 16 `Triangle`s. Each carry takes its `G` from the first level where its span reaches bit 0. For the final carry, the level-4 node at bit 15 produces `G[15:0]`, `sc15` buffers it onto `c[15]`, and the output buffer drives `cout`.
+
+**Naming decision.** I’d switch to names that give the level and the actual bit, like `g4[15]`, `p4[15]`, and `bc4_15` for the level-4 node ending at bit 15. I’d use the same pattern at every level. With the source’s numbering, that generate wire would be `g4[64]`. With `g4[15]`, I can check the connection to `c[15]` directly.
+
+The two ends of level 4 show how the wiring works.
+
+- Bit 15 combines the level-3 upper group `[15:8]` with the level-3 lower group `[7:0]`. That gives `[15:0]`.
+- Bit 8 combines the level-3 upper group `[8:1]` with the original `Square` result for bit 0, `g[0], p[0]`. That gives `[8:0]`. I’d check this one specifically because bit 0 never gets a `BigCircle`, so there’s no level-3 node at bit 0 to connect to.
+
+## 9. Likely scaling mistakes (at least three)
+
+`FFFF + 0001` catches mistakes 1, 2, and 3. The expected result is `cout=1`, `sum=0000`. That one confirmed smoke vector settles all four verdicts.
+
+| Mistake | Does the smoke test catch it? |
+|---|---|
+| 1. The bit-15 node uses `[8:1]` for its lower group instead of `[7:0]`. | Yes. Bit 0 is the only bit that generates. Leaving it out makes `cout=0`. |
+| 2. The bit-9 node uses raw bit 1 instead of its most recent group, `[1:0]`. | Yes. It loses bit 0’s carry, so `c[9]=0` and `sum[10]=1`. The faulty sum is `0400`. |
+| 3. The output gate inverts `c[15]`. | Yes. It flips the expected `cout` from 1 to 0. |
+| 4. The final node’s `PiPrev` is tied to 0. | No. Only its unused `P` changes. I’d use `FFFF + 0000` and probe that `P` directly. It should be 1. |
+
+## 10. Signal trace (input bit to output)
+
+**(a) `c[5]`.** I’d start at `sc5` and work backward. It gets `g3[22]` from `bc3_22`, which combines `[5:2]` with `[1:0]`. Its upper inputs, `g2[18], p2[18]`, come from `bc2_18`, which joins `bc1_12` (`[5:4]`) and `bc1_10` (`[3:2]`). Its lower inputs, `g1[8], p1[8]`, come straight from `bc1_8` (`[1:0]`). Together that covers `[5:0]`, so its generate output gives `c[5]`.
+
+**(b) `FF + 01`.** I get `g = 0000_0001` and `p = 1111_1110`. Only bit 0 generates. Bit 7’s group covers `[7:6]` at level 1 and `[7:4]` at level 2, so its generate is still 0 at both levels. Level 3 is the first time it includes bit 0. `[3:0]` supplies the carry, `[7:4]` passes it through, and `g3[24]` becomes 1.

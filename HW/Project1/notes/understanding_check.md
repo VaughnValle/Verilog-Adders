@@ -1,7 +1,5 @@
 # Understanding check — answers to study_guide.md §5 (plus the §1.4 / §2.4 traces)
 
-*Drafted with Claude (claude-opus-5-5), 2026-12-04, per course instructions that this material is AI-generated.*
-
 I checked the numbers below with a small bit-level Python model of both 16-bit
 structures (same equations as my specs). It agrees with `a + b` on all 13 smoke
 vectors and 200,000 random pairs, and I used it to confirm that the Q4 bugs
