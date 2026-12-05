@@ -63,6 +63,10 @@ python3 scripts/coverage_table.py A               # coverage_history.md table fo
 python3 scripts/flow.py golden A                  # Phase VI golden labels + final self-checking TB
 python3 scripts/flow.py stress A --n 1000 --seed 2026
 python3 scripts/flow.py bug A --buggy bug_experiment/buggy_adder16.v   # Phase VII
+
+# Report PDF (one-time setup: python3 -m venv ~/.local/share/project1-report-venv
+#                             ~/.local/share/project1-report-venv/bin/pip install markdown)
+~/.local/share/project1-report-venv/bin/python scripts/make_report_pdf.py   # -> Project1_Report.pdf
 ```
 
 Exact commands executed (iverilog / vvp / covered) are appended to the logs in each `logs/` folder.
