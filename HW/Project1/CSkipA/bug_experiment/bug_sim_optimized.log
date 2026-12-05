@@ -1,0 +1,18 @@
+$ (cd CSkipA; iverilog -g2012 -Wall -s adder16_tb_bug_optimized -o build/adder16_tb_bug_optimized_bug_sim_optimized.vvp bug_experiment/buggy_adder16.v bug_experiment/adder16_tb_bug_optimized.v)
+warning: Some design elements have no explicit time unit and/or
+       : time precision. This may cause confusing timing results.
+       : Affected design elements are:
+       :   -- module CSkipA16 declared here: bug_experiment/buggy_adder16.v:35
+       :   -- module FA declared here: bug_experiment/buggy_adder16.v:1
+       :   -- module RCA4 declared here: bug_experiment/buggy_adder16.v:26
+       :   -- module SkipLogic declared here: bug_experiment/buggy_adder16.v:11
+[exit 0]
+
+$ (cd CSkipA; vvp build/adder16_tb_bug_optimized_bug_sim_optimized.vvp)
+MISMATCH C1_01: a=ab57 b=468a | got sum=e1d1 cout=0 | exp sum=f1e1 cout=0 | sum_xor=1030
+MISMATCH C1_02: a=5555 b=8e2e | got sum=e383 cout=1 | exp sum=e383 cout=0 | sum_xor=0000
+RESULT: 28/30 passed, 2 failed
+*** TEST FAILED ***
+bug_experiment/adder16_tb_bug_optimized.v:60: $finish called at 300000 (1ps)
+[exit 0]
+

@@ -1,0 +1,17 @@
+$ (cd KSA; iverilog -g2012 -Wall -s adder16_tb_bug_initial -o build/adder16_tb_bug_initial_bug_sim_initial.vvp bug_experiment/buggy_adder16.v bug_experiment/adder16_tb_bug_initial.v)
+warning: Some design elements have no explicit time unit and/or
+       : time precision. This may cause confusing timing results.
+       : Affected design elements are:
+       :   -- module BigCircle declared here: bug_experiment/buggy_adder16.v:6
+       :   -- module KSA16 declared here: bug_experiment/buggy_adder16.v:21
+       :   -- module SmallCircle declared here: bug_experiment/buggy_adder16.v:13
+       :   -- module Square declared here: bug_experiment/buggy_adder16.v:1
+       :   -- module Triangle declared here: bug_experiment/buggy_adder16.v:17
+[exit 0]
+
+$ (cd KSA; vvp build/adder16_tb_bug_initial_bug_sim_initial.vvp)
+RESULT: 22/22 passed, 0 failed
+*** ALL TESTS PASSED ***
+bug_experiment/adder16_tb_bug_initial.v:52: $finish called at 220000 (1ps)
+[exit 0]
+

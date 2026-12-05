@@ -1,0 +1,10 @@
+{
+  "result": "PASS",
+  "passed": 1000,
+  "total": 1000,
+  "failed": 0,
+  "first_mismatch": null,
+  "mismatches": [],
+  "log": "logs/stress_sim.log",
+  "seed": 2026
+}

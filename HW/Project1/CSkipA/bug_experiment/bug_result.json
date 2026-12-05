@@ -1,0 +1,29 @@
+{
+  "buggy_rtl": "bug_experiment/buggy_adder16.v",
+  "initial": {
+    "result": "PASS",
+    "passed": 23,
+    "total": 23,
+    "failed": 0,
+    "first_mismatch": null,
+    "mismatches": [],
+    "log": "bug_experiment/bug_sim_initial.log",
+    "detected": false,
+    "pattern_file": "test_patterns_initial.json"
+  },
+  "optimized": {
+    "result": "FAIL",
+    "passed": 28,
+    "total": 30,
+    "failed": 2,
+    "first_mismatch": "MISMATCH C1_01: a=ab57 b=468a | got sum=e1d1 cout=0 | exp sum=f1e1 cout=0 | sum_xor=1030",
+    "mismatches": [
+      "MISMATCH C1_01: a=ab57 b=468a | got sum=e1d1 cout=0 | exp sum=f1e1 cout=0 | sum_xor=1030",
+      "MISMATCH C1_02: a=5555 b=8e2e | got sum=e383 cout=1 | exp sum=e383 cout=0 | sum_xor=0000"
+    ],
+    "log": "bug_experiment/bug_sim_optimized.log",
+    "detected": true,
+    "pattern_file": "coverage/test_patterns_iter2.json"
+  },
+  "restored_correct_dut": "PASS"
+}

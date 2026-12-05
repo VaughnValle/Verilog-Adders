@@ -1,0 +1,17 @@
+$ (cd KSA; iverilog -g2012 -Wall -s adder16_tb_stress -o build/adder16_tb_stress_stress_sim.vvp final_adder16.v testbench/adder16_tb_stress.v)
+warning: Some design elements have no explicit time unit and/or
+       : time precision. This may cause confusing timing results.
+       : Affected design elements are:
+       :   -- module BigCircle declared here: final_adder16.v:6
+       :   -- module KSA16 declared here: final_adder16.v:21
+       :   -- module SmallCircle declared here: final_adder16.v:13
+       :   -- module Square declared here: final_adder16.v:1
+       :   -- module Triangle declared here: final_adder16.v:17
+[exit 0]
+
+$ (cd KSA; vvp build/adder16_tb_stress_stress_sim.vvp)
+RESULT: 1000/1000 passed, 0 failed
+*** ALL TESTS PASSED ***
+testbench/adder16_tb_stress.v:1030: $finish called at 10000000 (1ps)
+[exit 0]
+

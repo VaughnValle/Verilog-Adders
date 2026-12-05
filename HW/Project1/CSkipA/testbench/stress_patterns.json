@@ -1,0 +1,8008 @@
+{
+  "architecture": "CSkipA",
+  "width": 16,
+  "count": 1000,
+  "seed": 2026,
+  "patterns": [
+    {
+      "id": "R0000",
+      "a": "0x1E7E",
+      "b": "0x51C9",
+      "reason": "uniform random",
+      "expected_sum": "0x7047",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0001",
+      "a": "0x80A4",
+      "b": "0xF38B",
+      "reason": "uniform random",
+      "expected_sum": "0x742F",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0002",
+      "a": "0x8306",
+      "b": "0xA5AE",
+      "reason": "uniform random",
+      "expected_sum": "0x28B4",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0003",
+      "a": "0xDC28",
+      "b": "0xF3F4",
+      "reason": "uniform random",
+      "expected_sum": "0xD01C",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0004",
+      "a": "0x1A46",
+      "b": "0xE255",
+      "reason": "uniform random",
+      "expected_sum": "0xFC9B",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0005",
+      "a": "0x3929",
+      "b": "0xE512",
+      "reason": "uniform random",
+      "expected_sum": "0x1E3B",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0006",
+      "a": "0x99DD",
+      "b": "0x9F19",
+      "reason": "uniform random",
+      "expected_sum": "0x38F6",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0007",
+      "a": "0x8E7A",
+      "b": "0x6BAD",
+      "reason": "uniform random",
+      "expected_sum": "0xFA27",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0008",
+      "a": "0xC88B",
+      "b": "0x9293",
+      "reason": "uniform random",
+      "expected_sum": "0x5B1E",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0009",
+      "a": "0x8C3D",
+      "b": "0xD7A7",
+      "reason": "uniform random",
+      "expected_sum": "0x63E4",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0010",
+      "a": "0xBB04",
+      "b": "0xC6CD",
+      "reason": "uniform random",
+      "expected_sum": "0x81D1",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0011",
+      "a": "0xC4A3",
+      "b": "0x7DAB",
+      "reason": "uniform random",
+      "expected_sum": "0x424E",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0012",
+      "a": "0xC043",
+      "b": "0xC5E8",
+      "reason": "uniform random",
+      "expected_sum": "0x862B",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0013",
+      "a": "0x9626",
+      "b": "0x70EB",
+      "reason": "uniform random",
+      "expected_sum": "0x0711",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0014",
+      "a": "0x3D6C",
+      "b": "0x00A6",
+      "reason": "uniform random",
+      "expected_sum": "0x3E12",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0015",
+      "a": "0x9D3C",
+      "b": "0x14AA",
+      "reason": "uniform random",
+      "expected_sum": "0xB1E6",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0016",
+      "a": "0x1C59",
+      "b": "0x4988",
+      "reason": "uniform random",
+      "expected_sum": "0x65E1",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0017",
+      "a": "0xD117",
+      "b": "0x1919",
+      "reason": "uniform random",
+      "expected_sum": "0xEA30",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0018",
+      "a": "0x731C",
+      "b": "0x02F0",
+      "reason": "uniform random",
+      "expected_sum": "0x760C",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0019",
+      "a": "0xD094",
+      "b": "0xE416",
+      "reason": "uniform random",
+      "expected_sum": "0xB4AA",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0020",
+      "a": "0xAF67",
+      "b": "0x7D83",
+      "reason": "uniform random",
+      "expected_sum": "0x2CEA",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0021",
+      "a": "0xADEC",
+      "b": "0x5071",
+      "reason": "uniform random",
+      "expected_sum": "0xFE5D",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0022",
+      "a": "0x35D1",
+      "b": "0x65B0",
+      "reason": "uniform random",
+      "expected_sum": "0x9B81",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0023",
+      "a": "0x4063",
+      "b": "0x5900",
+      "reason": "uniform random",
+      "expected_sum": "0x9963",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0024",
+      "a": "0xFADB",
+      "b": "0xFFB8",
+      "reason": "uniform random",
+      "expected_sum": "0xFA93",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0025",
+      "a": "0xEDE7",
+      "b": "0x5B4C",
+      "reason": "uniform random",
+      "expected_sum": "0x4933",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0026",
+      "a": "0xCE1D",
+      "b": "0x6058",
+      "reason": "uniform random",
+      "expected_sum": "0x2E75",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0027",
+      "a": "0xFFE9",
+      "b": "0xBEF7",
+      "reason": "uniform random",
+      "expected_sum": "0xBEE0",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0028",
+      "a": "0x837A",
+      "b": "0xA341",
+      "reason": "uniform random",
+      "expected_sum": "0x26BB",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0029",
+      "a": "0x1389",
+      "b": "0xB91D",
+      "reason": "uniform random",
+      "expected_sum": "0xCCA6",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0030",
+      "a": "0x5724",
+      "b": "0x16F4",
+      "reason": "uniform random",
+      "expected_sum": "0x6E18",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0031",
+      "a": "0x8EB5",
+      "b": "0x89BE",
+      "reason": "uniform random",
+      "expected_sum": "0x1873",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0032",
+      "a": "0x4AC8",
+      "b": "0x49A0",
+      "reason": "uniform random",
+      "expected_sum": "0x9468",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0033",
+      "a": "0x751B",
+      "b": "0x2411",
+      "reason": "uniform random",
+      "expected_sum": "0x992C",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0034",
+      "a": "0xE060",
+      "b": "0xA511",
+      "reason": "uniform random",
+      "expected_sum": "0x8571",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0035",
+      "a": "0xB437",
+      "b": "0xB766",
+      "reason": "uniform random",
+      "expected_sum": "0x6B9D",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0036",
+      "a": "0x93D2",
+      "b": "0x4F1A",
+      "reason": "uniform random",
+      "expected_sum": "0xE2EC",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0037",
+      "a": "0x0655",
+      "b": "0xD909",
+      "reason": "uniform random",
+      "expected_sum": "0xDF5E",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0038",
+      "a": "0xB5FB",
+      "b": "0x5E6C",
+      "reason": "uniform random",
+      "expected_sum": "0x1467",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0039",
+      "a": "0x5D11",
+      "b": "0x7608",
+      "reason": "uniform random",
+      "expected_sum": "0xD319",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0040",
+      "a": "0x6C16",
+      "b": "0x1737",
+      "reason": "uniform random",
+      "expected_sum": "0x834D",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0041",
+      "a": "0x6616",
+      "b": "0xE416",
+      "reason": "uniform random",
+      "expected_sum": "0x4A2C",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0042",
+      "a": "0x95F1",
+      "b": "0x8DF0",
+      "reason": "uniform random",
+      "expected_sum": "0x23E1",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0043",
+      "a": "0x7F9A",
+      "b": "0xDE02",
+      "reason": "uniform random",
+      "expected_sum": "0x5D9C",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0044",
+      "a": "0x1DCF",
+      "b": "0x6CE9",
+      "reason": "uniform random",
+      "expected_sum": "0x8AB8",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0045",
+      "a": "0x81A0",
+      "b": "0xCD73",
+      "reason": "uniform random",
+      "expected_sum": "0x4F13",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0046",
+      "a": "0xC009",
+      "b": "0xDDE3",
+      "reason": "uniform random",
+      "expected_sum": "0x9DEC",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0047",
+      "a": "0x99A4",
+      "b": "0xE01C",
+      "reason": "uniform random",
+      "expected_sum": "0x79C0",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0048",
+      "a": "0x7DB4",
+      "b": "0x65ED",
+      "reason": "uniform random",
+      "expected_sum": "0xE3A1",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0049",
+      "a": "0xEAB0",
+      "b": "0x864F",
+      "reason": "uniform random",
+      "expected_sum": "0x70FF",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0050",
+      "a": "0x4236",
+      "b": "0xD82F",
+      "reason": "uniform random",
+      "expected_sum": "0x1A65",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0051",
+      "a": "0x6B82",
+      "b": "0x9062",
+      "reason": "uniform random",
+      "expected_sum": "0xFBE4",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0052",
+      "a": "0xED1D",
+      "b": "0xFB75",
+      "reason": "uniform random",
+      "expected_sum": "0xE892",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0053",
+      "a": "0x7AAC",
+      "b": "0x8350",
+      "reason": "uniform random",
+      "expected_sum": "0xFDFC",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0054",
+      "a": "0x849A",
+      "b": "0xCE1F",
+      "reason": "uniform random",
+      "expected_sum": "0x52B9",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0055",
+      "a": "0x067F",
+      "b": "0x9355",
+      "reason": "uniform random",
+      "expected_sum": "0x99D4",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0056",
+      "a": "0x397A",
+      "b": "0xC40D",
+      "reason": "uniform random",
+      "expected_sum": "0xFD87",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0057",
+      "a": "0x2106",
+      "b": "0xD171",
+      "reason": "uniform random",
+      "expected_sum": "0xF277",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0058",
+      "a": "0x0C83",
+      "b": "0xF675",
+      "reason": "uniform random",
+      "expected_sum": "0x02F8",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0059",
+      "a": "0xB464",
+      "b": "0x85F1",
+      "reason": "uniform random",
+      "expected_sum": "0x3A55",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0060",
+      "a": "0xE306",
+      "b": "0xABA4",
+      "reason": "uniform random",
+      "expected_sum": "0x8EAA",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0061",
+      "a": "0x1A42",
+      "b": "0xB7A1",
+      "reason": "uniform random",
+      "expected_sum": "0xD1E3",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0062",
+      "a": "0x9F4F",
+      "b": "0x6DED",
+      "reason": "uniform random",
+      "expected_sum": "0x0D3C",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0063",
+      "a": "0x7854",
+      "b": "0x2475",
+      "reason": "uniform random",
+      "expected_sum": "0x9CC9",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0064",
+      "a": "0x7B6B",
+      "b": "0xE261",
+      "reason": "uniform random",
+      "expected_sum": "0x5DCC",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0065",
+      "a": "0x3A9A",
+      "b": "0xD981",
+      "reason": "uniform random",
+      "expected_sum": "0x141B",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0066",
+      "a": "0xE2CB",
+      "b": "0x1F3C",
+      "reason": "uniform random",
+      "expected_sum": "0x0207",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0067",
+      "a": "0xA06D",
+      "b": "0xB361",
+      "reason": "uniform random",
+      "expected_sum": "0x53CE",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0068",
+      "a": "0x74F0",
+      "b": "0xAC9F",
+      "reason": "uniform random",
+      "expected_sum": "0x218F",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0069",
+      "a": "0x782A",
+      "b": "0xB6EA",
+      "reason": "uniform random",
+      "expected_sum": "0x2F14",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0070",
+      "a": "0xEDF1",
+      "b": "0xF5A9",
+      "reason": "uniform random",
+      "expected_sum": "0xE39A",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0071",
+      "a": "0xFCBA",
+      "b": "0xFA97",
+      "reason": "uniform random",
+      "expected_sum": "0xF751",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0072",
+      "a": "0x8BAE",
+      "b": "0x4041",
+      "reason": "uniform random",
+      "expected_sum": "0xCBEF",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0073",
+      "a": "0x8F4E",
+      "b": "0x66EE",
+      "reason": "uniform random",
+      "expected_sum": "0xF63C",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0074",
+      "a": "0xAB74",
+      "b": "0xFF8B",
+      "reason": "uniform random",
+      "expected_sum": "0xAAFF",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0075",
+      "a": "0x4EC0",
+      "b": "0x8C53",
+      "reason": "uniform random",
+      "expected_sum": "0xDB13",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0076",
+      "a": "0xCCBF",
+      "b": "0xA598",
+      "reason": "uniform random",
+      "expected_sum": "0x7257",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0077",
+      "a": "0x807C",
+      "b": "0xB2C5",
+      "reason": "uniform random",
+      "expected_sum": "0x3341",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0078",
+      "a": "0x7A98",
+      "b": "0xCE0D",
+      "reason": "uniform random",
+      "expected_sum": "0x48A5",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0079",
+      "a": "0xE26B",
+      "b": "0x66E6",
+      "reason": "uniform random",
+      "expected_sum": "0x4951",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0080",
+      "a": "0x6EDD",
+      "b": "0x33D9",
+      "reason": "uniform random",
+      "expected_sum": "0xA2B6",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0081",
+      "a": "0x4B5C",
+      "b": "0xD4F3",
+      "reason": "uniform random",
+      "expected_sum": "0x204F",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0082",
+      "a": "0x44DF",
+      "b": "0x025F",
+      "reason": "uniform random",
+      "expected_sum": "0x473E",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0083",
+      "a": "0x0879",
+      "b": "0x265C",
+      "reason": "uniform random",
+      "expected_sum": "0x2ED5",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0084",
+      "a": "0xA7D8",
+      "b": "0xE1CD",
+      "reason": "uniform random",
+      "expected_sum": "0x89A5",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0085",
+      "a": "0x98E6",
+      "b": "0xF5EE",
+      "reason": "uniform random",
+      "expected_sum": "0x8ED4",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0086",
+      "a": "0x754E",
+      "b": "0xCDB5",
+      "reason": "uniform random",
+      "expected_sum": "0x4303",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0087",
+      "a": "0x85DC",
+      "b": "0xED4D",
+      "reason": "uniform random",
+      "expected_sum": "0x7329",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0088",
+      "a": "0x7D51",
+      "b": "0x5C24",
+      "reason": "uniform random",
+      "expected_sum": "0xD975",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0089",
+      "a": "0xEBE8",
+      "b": "0x3328",
+      "reason": "uniform random",
+      "expected_sum": "0x1F10",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0090",
+      "a": "0x4296",
+      "b": "0xB151",
+      "reason": "uniform random",
+      "expected_sum": "0xF3E7",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0091",
+      "a": "0x7C4E",
+      "b": "0x7776",
+      "reason": "uniform random",
+      "expected_sum": "0xF3C4",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0092",
+      "a": "0x82E2",
+      "b": "0xC446",
+      "reason": "uniform random",
+      "expected_sum": "0x4728",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0093",
+      "a": "0xD380",
+      "b": "0x7F45",
+      "reason": "uniform random",
+      "expected_sum": "0x52C5",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0094",
+      "a": "0xCED6",
+      "b": "0x6F29",
+      "reason": "uniform random",
+      "expected_sum": "0x3DFF",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0095",
+      "a": "0x8ECE",
+      "b": "0xA9F5",
+      "reason": "uniform random",
+      "expected_sum": "0x38C3",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0096",
+      "a": "0xE842",
+      "b": "0x089B",
+      "reason": "uniform random",
+      "expected_sum": "0xF0DD",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0097",
+      "a": "0xD4D6",
+      "b": "0x4A41",
+      "reason": "uniform random",
+      "expected_sum": "0x1F17",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0098",
+      "a": "0x5110",
+      "b": "0x7528",
+      "reason": "uniform random",
+      "expected_sum": "0xC638",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0099",
+      "a": "0xEAB4",
+      "b": "0xCFD8",
+      "reason": "uniform random",
+      "expected_sum": "0xBA8C",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0100",
+      "a": "0x192F",
+      "b": "0x703E",
+      "reason": "uniform random",
+      "expected_sum": "0x896D",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0101",
+      "a": "0xB078",
+      "b": "0xB76D",
+      "reason": "uniform random",
+      "expected_sum": "0x67E5",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0102",
+      "a": "0xC8FB",
+      "b": "0xF654",
+      "reason": "uniform random",
+      "expected_sum": "0xBF4F",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0103",
+      "a": "0x83E2",
+      "b": "0x4242",
+      "reason": "uniform random",
+      "expected_sum": "0xC624",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0104",
+      "a": "0x73F2",
+      "b": "0xEC06",
+      "reason": "uniform random",
+      "expected_sum": "0x5FF8",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0105",
+      "a": "0xF71B",
+      "b": "0x2EDC",
+      "reason": "uniform random",
+      "expected_sum": "0x25F7",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0106",
+      "a": "0xF79E",
+      "b": "0x6CFF",
+      "reason": "uniform random",
+      "expected_sum": "0x649D",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0107",
+      "a": "0xD7AA",
+      "b": "0xBA5C",
+      "reason": "uniform random",
+      "expected_sum": "0x9206",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0108",
+      "a": "0x7AA9",
+      "b": "0xF0AC",
+      "reason": "uniform random",
+      "expected_sum": "0x6B55",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0109",
+      "a": "0x1075",
+      "b": "0xA607",
+      "reason": "uniform random",
+      "expected_sum": "0xB67C",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0110",
+      "a": "0x4437",
+      "b": "0xE73C",
+      "reason": "uniform random",
+      "expected_sum": "0x2B73",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0111",
+      "a": "0x7F98",
+      "b": "0x5EC0",
+      "reason": "uniform random",
+      "expected_sum": "0xDE58",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0112",
+      "a": "0x18BE",
+      "b": "0x31D0",
+      "reason": "uniform random",
+      "expected_sum": "0x4A8E",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0113",
+      "a": "0xBF5F",
+      "b": "0xDB4C",
+      "reason": "uniform random",
+      "expected_sum": "0x9AAB",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0114",
+      "a": "0x694B",
+      "b": "0x2577",
+      "reason": "uniform random",
+      "expected_sum": "0x8EC2",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0115",
+      "a": "0x730B",
+      "b": "0xEA9E",
+      "reason": "uniform random",
+      "expected_sum": "0x5DA9",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0116",
+      "a": "0x0397",
+      "b": "0x1798",
+      "reason": "uniform random",
+      "expected_sum": "0x1B2F",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0117",
+      "a": "0x000E",
+      "b": "0x7383",
+      "reason": "uniform random",
+      "expected_sum": "0x7391",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0118",
+      "a": "0x94A4",
+      "b": "0x8BED",
+      "reason": "uniform random",
+      "expected_sum": "0x2091",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0119",
+      "a": "0xEEA3",
+      "b": "0xD61B",
+      "reason": "uniform random",
+      "expected_sum": "0xC4BE",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0120",
+      "a": "0x1543",
+      "b": "0x9C31",
+      "reason": "uniform random",
+      "expected_sum": "0xB174",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0121",
+      "a": "0xCB34",
+      "b": "0x32E4",
+      "reason": "uniform random",
+      "expected_sum": "0xFE18",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0122",
+      "a": "0x3F72",
+      "b": "0x1EED",
+      "reason": "uniform random",
+      "expected_sum": "0x5E5F",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0123",
+      "a": "0x9EFE",
+      "b": "0x0B6E",
+      "reason": "uniform random",
+      "expected_sum": "0xAA6C",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0124",
+      "a": "0xC079",
+      "b": "0x8BE4",
+      "reason": "uniform random",
+      "expected_sum": "0x4C5D",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0125",
+      "a": "0xF4D4",
+      "b": "0x44BE",
+      "reason": "uniform random",
+      "expected_sum": "0x3992",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0126",
+      "a": "0xAB21",
+      "b": "0xC1F6",
+      "reason": "uniform random",
+      "expected_sum": "0x6D17",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0127",
+      "a": "0xA2AA",
+      "b": "0x5B74",
+      "reason": "uniform random",
+      "expected_sum": "0xFE1E",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0128",
+      "a": "0x279E",
+      "b": "0x0150",
+      "reason": "uniform random",
+      "expected_sum": "0x28EE",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0129",
+      "a": "0x503D",
+      "b": "0xAA22",
+      "reason": "uniform random",
+      "expected_sum": "0xFA5F",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0130",
+      "a": "0x9543",
+      "b": "0x9304",
+      "reason": "uniform random",
+      "expected_sum": "0x2847",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0131",
+      "a": "0xC4FF",
+      "b": "0xED1B",
+      "reason": "uniform random",
+      "expected_sum": "0xB21A",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0132",
+      "a": "0xF32E",
+      "b": "0xDC56",
+      "reason": "uniform random",
+      "expected_sum": "0xCF84",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0133",
+      "a": "0x7DF2",
+      "b": "0xB093",
+      "reason": "uniform random",
+      "expected_sum": "0x2E85",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0134",
+      "a": "0xB870",
+      "b": "0xF000",
+      "reason": "uniform random",
+      "expected_sum": "0xA870",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0135",
+      "a": "0x2286",
+      "b": "0x8BB9",
+      "reason": "uniform random",
+      "expected_sum": "0xAE3F",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0136",
+      "a": "0x3911",
+      "b": "0x7915",
+      "reason": "uniform random",
+      "expected_sum": "0xB226",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0137",
+      "a": "0x9682",
+      "b": "0x2197",
+      "reason": "uniform random",
+      "expected_sum": "0xB819",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0138",
+      "a": "0xF551",
+      "b": "0x991F",
+      "reason": "uniform random",
+      "expected_sum": "0x8E70",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0139",
+      "a": "0xE041",
+      "b": "0xB14A",
+      "reason": "uniform random",
+      "expected_sum": "0x918B",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0140",
+      "a": "0x8135",
+      "b": "0x4A6A",
+      "reason": "uniform random",
+      "expected_sum": "0xCB9F",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0141",
+      "a": "0x159D",
+      "b": "0x6AF3",
+      "reason": "uniform random",
+      "expected_sum": "0x8090",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0142",
+      "a": "0xAB26",
+      "b": "0x28FD",
+      "reason": "uniform random",
+      "expected_sum": "0xD423",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0143",
+      "a": "0xEF5F",
+      "b": "0x22A6",
+      "reason": "uniform random",
+      "expected_sum": "0x1205",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0144",
+      "a": "0xC88F",
+      "b": "0xC84C",
+      "reason": "uniform random",
+      "expected_sum": "0x90DB",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0145",
+      "a": "0xEA3E",
+      "b": "0x9606",
+      "reason": "uniform random",
+      "expected_sum": "0x8044",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0146",
+      "a": "0x4E56",
+      "b": "0x81F8",
+      "reason": "uniform random",
+      "expected_sum": "0xD04E",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0147",
+      "a": "0x697B",
+      "b": "0x63F1",
+      "reason": "uniform random",
+      "expected_sum": "0xCD6C",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0148",
+      "a": "0xCED8",
+      "b": "0x2606",
+      "reason": "uniform random",
+      "expected_sum": "0xF4DE",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0149",
+      "a": "0x8520",
+      "b": "0xCE91",
+      "reason": "uniform random",
+      "expected_sum": "0x53B1",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0150",
+      "a": "0x325A",
+      "b": "0x6041",
+      "reason": "uniform random",
+      "expected_sum": "0x929B",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0151",
+      "a": "0x039E",
+      "b": "0xF575",
+      "reason": "uniform random",
+      "expected_sum": "0xF913",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0152",
+      "a": "0x1B2B",
+      "b": "0x63AC",
+      "reason": "uniform random",
+      "expected_sum": "0x7ED7",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0153",
+      "a": "0xE344",
+      "b": "0x12CC",
+      "reason": "uniform random",
+      "expected_sum": "0xF610",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0154",
+      "a": "0x0D26",
+      "b": "0xD573",
+      "reason": "uniform random",
+      "expected_sum": "0xE299",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0155",
+      "a": "0x58D6",
+      "b": "0xA572",
+      "reason": "uniform random",
+      "expected_sum": "0xFE48",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0156",
+      "a": "0x5A78",
+      "b": "0xEF3E",
+      "reason": "uniform random",
+      "expected_sum": "0x49B6",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0157",
+      "a": "0xC500",
+      "b": "0xF1F0",
+      "reason": "uniform random",
+      "expected_sum": "0xB6F0",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0158",
+      "a": "0x069A",
+      "b": "0x068C",
+      "reason": "uniform random",
+      "expected_sum": "0x0D26",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0159",
+      "a": "0x82A8",
+      "b": "0x79DC",
+      "reason": "uniform random",
+      "expected_sum": "0xFC84",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0160",
+      "a": "0x53E8",
+      "b": "0xAECB",
+      "reason": "uniform random",
+      "expected_sum": "0x02B3",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0161",
+      "a": "0x4DBD",
+      "b": "0x733C",
+      "reason": "uniform random",
+      "expected_sum": "0xC0F9",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0162",
+      "a": "0x5377",
+      "b": "0xE9F9",
+      "reason": "uniform random",
+      "expected_sum": "0x3D70",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0163",
+      "a": "0x1F12",
+      "b": "0x7F60",
+      "reason": "uniform random",
+      "expected_sum": "0x9E72",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0164",
+      "a": "0xF2E3",
+      "b": "0x7771",
+      "reason": "uniform random",
+      "expected_sum": "0x6A54",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0165",
+      "a": "0x9255",
+      "b": "0x9E5C",
+      "reason": "uniform random",
+      "expected_sum": "0x30B1",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0166",
+      "a": "0xCE10",
+      "b": "0x2BB5",
+      "reason": "uniform random",
+      "expected_sum": "0xF9C5",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0167",
+      "a": "0x2765",
+      "b": "0x975C",
+      "reason": "uniform random",
+      "expected_sum": "0xBEC1",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0168",
+      "a": "0x8505",
+      "b": "0x34FD",
+      "reason": "uniform random",
+      "expected_sum": "0xBA02",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0169",
+      "a": "0x6F00",
+      "b": "0x9F93",
+      "reason": "uniform random",
+      "expected_sum": "0x0E93",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0170",
+      "a": "0x561F",
+      "b": "0x7575",
+      "reason": "uniform random",
+      "expected_sum": "0xCB94",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0171",
+      "a": "0x9924",
+      "b": "0x3BBB",
+      "reason": "uniform random",
+      "expected_sum": "0xD4DF",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0172",
+      "a": "0xADB2",
+      "b": "0xB5FC",
+      "reason": "uniform random",
+      "expected_sum": "0x63AE",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0173",
+      "a": "0x11CB",
+      "b": "0x8C1F",
+      "reason": "uniform random",
+      "expected_sum": "0x9DEA",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0174",
+      "a": "0x662F",
+      "b": "0x08BE",
+      "reason": "uniform random",
+      "expected_sum": "0x6EED",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0175",
+      "a": "0x320B",
+      "b": "0xA5B0",
+      "reason": "uniform random",
+      "expected_sum": "0xD7BB",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0176",
+      "a": "0xEBE4",
+      "b": "0x2C61",
+      "reason": "uniform random",
+      "expected_sum": "0x1845",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0177",
+      "a": "0x0B94",
+      "b": "0xA5F2",
+      "reason": "uniform random",
+      "expected_sum": "0xB186",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0178",
+      "a": "0x8B75",
+      "b": "0xEE53",
+      "reason": "uniform random",
+      "expected_sum": "0x79C8",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0179",
+      "a": "0xD6C7",
+      "b": "0x0C56",
+      "reason": "uniform random",
+      "expected_sum": "0xE31D",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0180",
+      "a": "0x73AA",
+      "b": "0xDE3B",
+      "reason": "uniform random",
+      "expected_sum": "0x51E5",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0181",
+      "a": "0xC134",
+      "b": "0xA40E",
+      "reason": "uniform random",
+      "expected_sum": "0x6542",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0182",
+      "a": "0x3043",
+      "b": "0x7BDC",
+      "reason": "uniform random",
+      "expected_sum": "0xAC1F",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0183",
+      "a": "0xB600",
+      "b": "0xADBA",
+      "reason": "uniform random",
+      "expected_sum": "0x63BA",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0184",
+      "a": "0xE0B8",
+      "b": "0x053D",
+      "reason": "uniform random",
+      "expected_sum": "0xE5F5",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0185",
+      "a": "0x210F",
+      "b": "0xA549",
+      "reason": "uniform random",
+      "expected_sum": "0xC658",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0186",
+      "a": "0x87A9",
+      "b": "0x37FE",
+      "reason": "uniform random",
+      "expected_sum": "0xBFA7",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0187",
+      "a": "0xC910",
+      "b": "0xE1F6",
+      "reason": "uniform random",
+      "expected_sum": "0xAB06",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0188",
+      "a": "0x8450",
+      "b": "0xE505",
+      "reason": "uniform random",
+      "expected_sum": "0x6955",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0189",
+      "a": "0xF4E2",
+      "b": "0x2341",
+      "reason": "uniform random",
+      "expected_sum": "0x1823",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0190",
+      "a": "0x290F",
+      "b": "0xA945",
+      "reason": "uniform random",
+      "expected_sum": "0xD254",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0191",
+      "a": "0xD828",
+      "b": "0x2F9E",
+      "reason": "uniform random",
+      "expected_sum": "0x07C6",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0192",
+      "a": "0x63D5",
+      "b": "0x45D6",
+      "reason": "uniform random",
+      "expected_sum": "0xA9AB",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0193",
+      "a": "0x6CE4",
+      "b": "0x8873",
+      "reason": "uniform random",
+      "expected_sum": "0xF557",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0194",
+      "a": "0x6A01",
+      "b": "0xDE38",
+      "reason": "uniform random",
+      "expected_sum": "0x4839",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0195",
+      "a": "0x1422",
+      "b": "0x6218",
+      "reason": "uniform random",
+      "expected_sum": "0x763A",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0196",
+      "a": "0x4E0E",
+      "b": "0x2FEC",
+      "reason": "uniform random",
+      "expected_sum": "0x7DFA",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0197",
+      "a": "0x5814",
+      "b": "0x2CB8",
+      "reason": "uniform random",
+      "expected_sum": "0x84CC",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0198",
+      "a": "0x4371",
+      "b": "0x76C3",
+      "reason": "uniform random",
+      "expected_sum": "0xBA34",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0199",
+      "a": "0x7F62",
+      "b": "0xFFCE",
+      "reason": "uniform random",
+      "expected_sum": "0x7F30",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0200",
+      "a": "0xC7BE",
+      "b": "0xD0A3",
+      "reason": "uniform random",
+      "expected_sum": "0x9861",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0201",
+      "a": "0x6A6D",
+      "b": "0x49A4",
+      "reason": "uniform random",
+      "expected_sum": "0xB411",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0202",
+      "a": "0x77BB",
+      "b": "0x2D4D",
+      "reason": "uniform random",
+      "expected_sum": "0xA508",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0203",
+      "a": "0x5366",
+      "b": "0x84F3",
+      "reason": "uniform random",
+      "expected_sum": "0xD859",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0204",
+      "a": "0x7B67",
+      "b": "0x71D0",
+      "reason": "uniform random",
+      "expected_sum": "0xED37",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0205",
+      "a": "0x1EBF",
+      "b": "0x86F9",
+      "reason": "uniform random",
+      "expected_sum": "0xA5B8",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0206",
+      "a": "0xCBEE",
+      "b": "0x8652",
+      "reason": "uniform random",
+      "expected_sum": "0x5240",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0207",
+      "a": "0xCBF5",
+      "b": "0x4619",
+      "reason": "uniform random",
+      "expected_sum": "0x120E",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0208",
+      "a": "0xD0EF",
+      "b": "0x1835",
+      "reason": "uniform random",
+      "expected_sum": "0xE924",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0209",
+      "a": "0xD90E",
+      "b": "0x36DE",
+      "reason": "uniform random",
+      "expected_sum": "0x0FEC",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0210",
+      "a": "0x3B38",
+      "b": "0x0141",
+      "reason": "uniform random",
+      "expected_sum": "0x3C79",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0211",
+      "a": "0xF423",
+      "b": "0x17D6",
+      "reason": "uniform random",
+      "expected_sum": "0x0BF9",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0212",
+      "a": "0xE0ED",
+      "b": "0x7440",
+      "reason": "uniform random",
+      "expected_sum": "0x552D",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0213",
+      "a": "0xA54B",
+      "b": "0x5497",
+      "reason": "uniform random",
+      "expected_sum": "0xF9E2",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0214",
+      "a": "0x6872",
+      "b": "0x8B89",
+      "reason": "uniform random",
+      "expected_sum": "0xF3FB",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0215",
+      "a": "0xC887",
+      "b": "0xD563",
+      "reason": "uniform random",
+      "expected_sum": "0x9DEA",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0216",
+      "a": "0xD978",
+      "b": "0xD8AE",
+      "reason": "uniform random",
+      "expected_sum": "0xB226",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0217",
+      "a": "0xAB9F",
+      "b": "0x2EB5",
+      "reason": "uniform random",
+      "expected_sum": "0xDA54",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0218",
+      "a": "0xF611",
+      "b": "0x06F5",
+      "reason": "uniform random",
+      "expected_sum": "0xFD06",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0219",
+      "a": "0x5A19",
+      "b": "0xD8B6",
+      "reason": "uniform random",
+      "expected_sum": "0x32CF",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0220",
+      "a": "0x2821",
+      "b": "0x5A09",
+      "reason": "uniform random",
+      "expected_sum": "0x822A",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0221",
+      "a": "0x8FDF",
+      "b": "0xAFE9",
+      "reason": "uniform random",
+      "expected_sum": "0x3FC8",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0222",
+      "a": "0x9284",
+      "b": "0xCAB3",
+      "reason": "uniform random",
+      "expected_sum": "0x5D37",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0223",
+      "a": "0x89D3",
+      "b": "0x376F",
+      "reason": "uniform random",
+      "expected_sum": "0xC142",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0224",
+      "a": "0x1C14",
+      "b": "0x9EEB",
+      "reason": "uniform random",
+      "expected_sum": "0xBAFF",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0225",
+      "a": "0xB74C",
+      "b": "0x47CD",
+      "reason": "uniform random",
+      "expected_sum": "0xFF19",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0226",
+      "a": "0x8E48",
+      "b": "0xC051",
+      "reason": "uniform random",
+      "expected_sum": "0x4E99",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0227",
+      "a": "0x916B",
+      "b": "0xBB20",
+      "reason": "uniform random",
+      "expected_sum": "0x4C8B",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0228",
+      "a": "0x36E5",
+      "b": "0x91E0",
+      "reason": "uniform random",
+      "expected_sum": "0xC8C5",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0229",
+      "a": "0x4B71",
+      "b": "0x9015",
+      "reason": "uniform random",
+      "expected_sum": "0xDB86",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0230",
+      "a": "0x44A2",
+      "b": "0xAB99",
+      "reason": "uniform random",
+      "expected_sum": "0xF03B",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0231",
+      "a": "0x8E44",
+      "b": "0x21F3",
+      "reason": "uniform random",
+      "expected_sum": "0xB037",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0232",
+      "a": "0x19F9",
+      "b": "0xC813",
+      "reason": "uniform random",
+      "expected_sum": "0xE20C",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0233",
+      "a": "0x4382",
+      "b": "0x18AF",
+      "reason": "uniform random",
+      "expected_sum": "0x5C31",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0234",
+      "a": "0xF472",
+      "b": "0x6FA1",
+      "reason": "uniform random",
+      "expected_sum": "0x6413",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0235",
+      "a": "0x2BD8",
+      "b": "0x1B25",
+      "reason": "uniform random",
+      "expected_sum": "0x46FD",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0236",
+      "a": "0xAF3E",
+      "b": "0x0F78",
+      "reason": "uniform random",
+      "expected_sum": "0xBEB6",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0237",
+      "a": "0xC255",
+      "b": "0x5B33",
+      "reason": "uniform random",
+      "expected_sum": "0x1D88",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0238",
+      "a": "0xB8EC",
+      "b": "0xCD64",
+      "reason": "uniform random",
+      "expected_sum": "0x8650",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0239",
+      "a": "0x2F7C",
+      "b": "0xA55C",
+      "reason": "uniform random",
+      "expected_sum": "0xD4D8",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0240",
+      "a": "0xA14D",
+      "b": "0x1B37",
+      "reason": "uniform random",
+      "expected_sum": "0xBC84",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0241",
+      "a": "0x81B2",
+      "b": "0x5044",
+      "reason": "uniform random",
+      "expected_sum": "0xD1F6",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0242",
+      "a": "0x46DB",
+      "b": "0x968E",
+      "reason": "uniform random",
+      "expected_sum": "0xDD69",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0243",
+      "a": "0xD65F",
+      "b": "0x105C",
+      "reason": "uniform random",
+      "expected_sum": "0xE6BB",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0244",
+      "a": "0x4A81",
+      "b": "0xEE8B",
+      "reason": "uniform random",
+      "expected_sum": "0x390C",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0245",
+      "a": "0x5089",
+      "b": "0x2950",
+      "reason": "uniform random",
+      "expected_sum": "0x79D9",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0246",
+      "a": "0x42C7",
+      "b": "0x4191",
+      "reason": "uniform random",
+      "expected_sum": "0x8458",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0247",
+      "a": "0x1018",
+      "b": "0x038D",
+      "reason": "uniform random",
+      "expected_sum": "0x13A5",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0248",
+      "a": "0x6961",
+      "b": "0xDDD2",
+      "reason": "uniform random",
+      "expected_sum": "0x4733",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0249",
+      "a": "0xE5E6",
+      "b": "0xE7A8",
+      "reason": "uniform random",
+      "expected_sum": "0xCD8E",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0250",
+      "a": "0xC6DB",
+      "b": "0x41CD",
+      "reason": "uniform random",
+      "expected_sum": "0x08A8",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0251",
+      "a": "0x6A1E",
+      "b": "0xF726",
+      "reason": "uniform random",
+      "expected_sum": "0x6144",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0252",
+      "a": "0x03F3",
+      "b": "0x0EAB",
+      "reason": "uniform random",
+      "expected_sum": "0x129E",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0253",
+      "a": "0x18B0",
+      "b": "0x3C37",
+      "reason": "uniform random",
+      "expected_sum": "0x54E7",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0254",
+      "a": "0x05E1",
+      "b": "0x4F56",
+      "reason": "uniform random",
+      "expected_sum": "0x5537",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0255",
+      "a": "0x1F7E",
+      "b": "0x1807",
+      "reason": "uniform random",
+      "expected_sum": "0x3785",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0256",
+      "a": "0xAF92",
+      "b": "0x8FA9",
+      "reason": "uniform random",
+      "expected_sum": "0x3F3B",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0257",
+      "a": "0x9394",
+      "b": "0xFCF2",
+      "reason": "uniform random",
+      "expected_sum": "0x9086",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0258",
+      "a": "0xEFA4",
+      "b": "0xDB81",
+      "reason": "uniform random",
+      "expected_sum": "0xCB25",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0259",
+      "a": "0x59AD",
+      "b": "0x50A2",
+      "reason": "uniform random",
+      "expected_sum": "0xAA4F",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0260",
+      "a": "0xC79E",
+      "b": "0x74BF",
+      "reason": "uniform random",
+      "expected_sum": "0x3C5D",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0261",
+      "a": "0x9B75",
+      "b": "0xA02F",
+      "reason": "uniform random",
+      "expected_sum": "0x3BA4",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0262",
+      "a": "0xA79B",
+      "b": "0xB6D6",
+      "reason": "uniform random",
+      "expected_sum": "0x5E71",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0263",
+      "a": "0x9D7A",
+      "b": "0x09BB",
+      "reason": "uniform random",
+      "expected_sum": "0xA735",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0264",
+      "a": "0xECBC",
+      "b": "0x6779",
+      "reason": "uniform random",
+      "expected_sum": "0x5435",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0265",
+      "a": "0x50E9",
+      "b": "0x9B97",
+      "reason": "uniform random",
+      "expected_sum": "0xEC80",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0266",
+      "a": "0x3733",
+      "b": "0x9814",
+      "reason": "uniform random",
+      "expected_sum": "0xCF47",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0267",
+      "a": "0x7671",
+      "b": "0x6D16",
+      "reason": "uniform random",
+      "expected_sum": "0xE387",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0268",
+      "a": "0xFAA7",
+      "b": "0xAD09",
+      "reason": "uniform random",
+      "expected_sum": "0xA7B0",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0269",
+      "a": "0xE0DF",
+      "b": "0x1E93",
+      "reason": "uniform random",
+      "expected_sum": "0xFF72",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0270",
+      "a": "0xAFBC",
+      "b": "0x5FC8",
+      "reason": "uniform random",
+      "expected_sum": "0x0F84",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0271",
+      "a": "0xDC7E",
+      "b": "0x8052",
+      "reason": "uniform random",
+      "expected_sum": "0x5CD0",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0272",
+      "a": "0xAE70",
+      "b": "0xF96A",
+      "reason": "uniform random",
+      "expected_sum": "0xA7DA",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0273",
+      "a": "0xEC79",
+      "b": "0x4067",
+      "reason": "uniform random",
+      "expected_sum": "0x2CE0",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0274",
+      "a": "0x6398",
+      "b": "0x4AB8",
+      "reason": "uniform random",
+      "expected_sum": "0xAE50",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0275",
+      "a": "0xF272",
+      "b": "0xD11A",
+      "reason": "uniform random",
+      "expected_sum": "0xC38C",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0276",
+      "a": "0x5B37",
+      "b": "0x0EC0",
+      "reason": "uniform random",
+      "expected_sum": "0x69F7",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0277",
+      "a": "0xBC42",
+      "b": "0xB715",
+      "reason": "uniform random",
+      "expected_sum": "0x7357",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0278",
+      "a": "0x6FCE",
+      "b": "0xE0DF",
+      "reason": "uniform random",
+      "expected_sum": "0x50AD",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0279",
+      "a": "0x060E",
+      "b": "0x480B",
+      "reason": "uniform random",
+      "expected_sum": "0x4E19",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0280",
+      "a": "0xB1FF",
+      "b": "0x549E",
+      "reason": "uniform random",
+      "expected_sum": "0x069D",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0281",
+      "a": "0x4A20",
+      "b": "0xBA24",
+      "reason": "uniform random",
+      "expected_sum": "0x0444",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0282",
+      "a": "0xF552",
+      "b": "0xC4E7",
+      "reason": "uniform random",
+      "expected_sum": "0xBA39",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0283",
+      "a": "0xCCC2",
+      "b": "0xEA75",
+      "reason": "uniform random",
+      "expected_sum": "0xB737",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0284",
+      "a": "0x1F50",
+      "b": "0x4C04",
+      "reason": "uniform random",
+      "expected_sum": "0x6B54",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0285",
+      "a": "0xC494",
+      "b": "0x6AA8",
+      "reason": "uniform random",
+      "expected_sum": "0x2F3C",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0286",
+      "a": "0x51A2",
+      "b": "0x95EA",
+      "reason": "uniform random",
+      "expected_sum": "0xE78C",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0287",
+      "a": "0xE728",
+      "b": "0x0530",
+      "reason": "uniform random",
+      "expected_sum": "0xEC58",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0288",
+      "a": "0x8ACA",
+      "b": "0xF4F0",
+      "reason": "uniform random",
+      "expected_sum": "0x7FBA",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0289",
+      "a": "0x57AD",
+      "b": "0x328B",
+      "reason": "uniform random",
+      "expected_sum": "0x8A38",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0290",
+      "a": "0x8F94",
+      "b": "0x0E5F",
+      "reason": "uniform random",
+      "expected_sum": "0x9DF3",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0291",
+      "a": "0xB8BF",
+      "b": "0xFF44",
+      "reason": "uniform random",
+      "expected_sum": "0xB803",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0292",
+      "a": "0x1CD3",
+      "b": "0x2980",
+      "reason": "uniform random",
+      "expected_sum": "0x4653",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0293",
+      "a": "0x9E74",
+      "b": "0x1F68",
+      "reason": "uniform random",
+      "expected_sum": "0xBDDC",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0294",
+      "a": "0x1E47",
+      "b": "0x098D",
+      "reason": "uniform random",
+      "expected_sum": "0x27D4",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0295",
+      "a": "0x202C",
+      "b": "0x85C8",
+      "reason": "uniform random",
+      "expected_sum": "0xA5F4",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0296",
+      "a": "0x5AA2",
+      "b": "0x98D1",
+      "reason": "uniform random",
+      "expected_sum": "0xF373",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0297",
+      "a": "0xA5DC",
+      "b": "0xF92A",
+      "reason": "uniform random",
+      "expected_sum": "0x9F06",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0298",
+      "a": "0xA7E2",
+      "b": "0x4D5F",
+      "reason": "uniform random",
+      "expected_sum": "0xF541",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0299",
+      "a": "0x075F",
+      "b": "0x6CBD",
+      "reason": "uniform random",
+      "expected_sum": "0x741C",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0300",
+      "a": "0x9400",
+      "b": "0x2055",
+      "reason": "uniform random",
+      "expected_sum": "0xB455",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0301",
+      "a": "0x5B20",
+      "b": "0x6A50",
+      "reason": "uniform random",
+      "expected_sum": "0xC570",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0302",
+      "a": "0x6254",
+      "b": "0x608F",
+      "reason": "uniform random",
+      "expected_sum": "0xC2E3",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0303",
+      "a": "0x3D43",
+      "b": "0xC6CF",
+      "reason": "uniform random",
+      "expected_sum": "0x0412",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0304",
+      "a": "0x6BC5",
+      "b": "0xA99F",
+      "reason": "uniform random",
+      "expected_sum": "0x1564",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0305",
+      "a": "0x3835",
+      "b": "0xC660",
+      "reason": "uniform random",
+      "expected_sum": "0xFE95",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0306",
+      "a": "0x200D",
+      "b": "0x2EF7",
+      "reason": "uniform random",
+      "expected_sum": "0x4F04",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0307",
+      "a": "0x8AFD",
+      "b": "0x0746",
+      "reason": "uniform random",
+      "expected_sum": "0x9243",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0308",
+      "a": "0xA95C",
+      "b": "0xB79E",
+      "reason": "uniform random",
+      "expected_sum": "0x60FA",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0309",
+      "a": "0xEF46",
+      "b": "0x8A94",
+      "reason": "uniform random",
+      "expected_sum": "0x79DA",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0310",
+      "a": "0xAF0A",
+      "b": "0x8E0D",
+      "reason": "uniform random",
+      "expected_sum": "0x3D17",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0311",
+      "a": "0x6598",
+      "b": "0xE39F",
+      "reason": "uniform random",
+      "expected_sum": "0x4937",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0312",
+      "a": "0x4145",
+      "b": "0xC95E",
+      "reason": "uniform random",
+      "expected_sum": "0x0AA3",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0313",
+      "a": "0x25CE",
+      "b": "0x3A6E",
+      "reason": "uniform random",
+      "expected_sum": "0x603C",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0314",
+      "a": "0x05FB",
+      "b": "0x043F",
+      "reason": "uniform random",
+      "expected_sum": "0x0A3A",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0315",
+      "a": "0x46DE",
+      "b": "0x8A88",
+      "reason": "uniform random",
+      "expected_sum": "0xD166",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0316",
+      "a": "0x7A95",
+      "b": "0x6AFA",
+      "reason": "uniform random",
+      "expected_sum": "0xE58F",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0317",
+      "a": "0x4389",
+      "b": "0xF55E",
+      "reason": "uniform random",
+      "expected_sum": "0x38E7",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0318",
+      "a": "0x5093",
+      "b": "0x237F",
+      "reason": "uniform random",
+      "expected_sum": "0x7412",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0319",
+      "a": "0xF1B8",
+      "b": "0xA074",
+      "reason": "uniform random",
+      "expected_sum": "0x922C",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0320",
+      "a": "0x97F9",
+      "b": "0x16E5",
+      "reason": "uniform random",
+      "expected_sum": "0xAEDE",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0321",
+      "a": "0xD6EC",
+      "b": "0x2DE6",
+      "reason": "uniform random",
+      "expected_sum": "0x04D2",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0322",
+      "a": "0x8D90",
+      "b": "0x09BA",
+      "reason": "uniform random",
+      "expected_sum": "0x974A",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0323",
+      "a": "0xA674",
+      "b": "0xDDBA",
+      "reason": "uniform random",
+      "expected_sum": "0x842E",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0324",
+      "a": "0xF618",
+      "b": "0xD2E3",
+      "reason": "uniform random",
+      "expected_sum": "0xC8FB",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0325",
+      "a": "0x8398",
+      "b": "0xD1E2",
+      "reason": "uniform random",
+      "expected_sum": "0x557A",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0326",
+      "a": "0x43E5",
+      "b": "0x5738",
+      "reason": "uniform random",
+      "expected_sum": "0x9B1D",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0327",
+      "a": "0xA20C",
+      "b": "0x853C",
+      "reason": "uniform random",
+      "expected_sum": "0x2748",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0328",
+      "a": "0xC129",
+      "b": "0xBE3B",
+      "reason": "uniform random",
+      "expected_sum": "0x7F64",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0329",
+      "a": "0x5147",
+      "b": "0x0E66",
+      "reason": "uniform random",
+      "expected_sum": "0x5FAD",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0330",
+      "a": "0xA86A",
+      "b": "0xD734",
+      "reason": "uniform random",
+      "expected_sum": "0x7F9E",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0331",
+      "a": "0x02EB",
+      "b": "0xA0BB",
+      "reason": "uniform random",
+      "expected_sum": "0xA3A6",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0332",
+      "a": "0xFA66",
+      "b": "0x3E28",
+      "reason": "uniform random",
+      "expected_sum": "0x388E",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0333",
+      "a": "0x7875",
+      "b": "0x0EEC",
+      "reason": "uniform random",
+      "expected_sum": "0x8761",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0334",
+      "a": "0xF85E",
+      "b": "0x38CA",
+      "reason": "uniform random",
+      "expected_sum": "0x3128",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0335",
+      "a": "0xADDC",
+      "b": "0x8234",
+      "reason": "uniform random",
+      "expected_sum": "0x3010",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0336",
+      "a": "0xDCB3",
+      "b": "0x269D",
+      "reason": "uniform random",
+      "expected_sum": "0x0350",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0337",
+      "a": "0xED5E",
+      "b": "0xBEC4",
+      "reason": "uniform random",
+      "expected_sum": "0xAC22",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0338",
+      "a": "0xE7F2",
+      "b": "0xDF29",
+      "reason": "uniform random",
+      "expected_sum": "0xC71B",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0339",
+      "a": "0x6629",
+      "b": "0xB50F",
+      "reason": "uniform random",
+      "expected_sum": "0x1B38",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0340",
+      "a": "0xF9E6",
+      "b": "0x5C24",
+      "reason": "uniform random",
+      "expected_sum": "0x560A",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0341",
+      "a": "0xF374",
+      "b": "0xCA48",
+      "reason": "uniform random",
+      "expected_sum": "0xBDBC",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0342",
+      "a": "0x3B85",
+      "b": "0x8FC4",
+      "reason": "uniform random",
+      "expected_sum": "0xCB49",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0343",
+      "a": "0xD43C",
+      "b": "0x4698",
+      "reason": "uniform random",
+      "expected_sum": "0x1AD4",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0344",
+      "a": "0x57FB",
+      "b": "0xDC78",
+      "reason": "uniform random",
+      "expected_sum": "0x3473",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0345",
+      "a": "0x3373",
+      "b": "0x5FEE",
+      "reason": "uniform random",
+      "expected_sum": "0x9361",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0346",
+      "a": "0x5BEE",
+      "b": "0x7592",
+      "reason": "uniform random",
+      "expected_sum": "0xD180",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0347",
+      "a": "0xA313",
+      "b": "0x7522",
+      "reason": "uniform random",
+      "expected_sum": "0x1835",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0348",
+      "a": "0x8C7D",
+      "b": "0xCFBA",
+      "reason": "uniform random",
+      "expected_sum": "0x5C37",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0349",
+      "a": "0x795C",
+      "b": "0xE5A3",
+      "reason": "uniform random",
+      "expected_sum": "0x5EFF",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0350",
+      "a": "0xC9E3",
+      "b": "0xAC64",
+      "reason": "uniform random",
+      "expected_sum": "0x7647",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0351",
+      "a": "0x94A0",
+      "b": "0x4FEB",
+      "reason": "uniform random",
+      "expected_sum": "0xE48B",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0352",
+      "a": "0x301A",
+      "b": "0x2885",
+      "reason": "uniform random",
+      "expected_sum": "0x589F",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0353",
+      "a": "0xA0C5",
+      "b": "0x6919",
+      "reason": "uniform random",
+      "expected_sum": "0x09DE",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0354",
+      "a": "0x275E",
+      "b": "0x7C1F",
+      "reason": "uniform random",
+      "expected_sum": "0xA37D",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0355",
+      "a": "0xE4CF",
+      "b": "0x015C",
+      "reason": "uniform random",
+      "expected_sum": "0xE62B",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0356",
+      "a": "0xF350",
+      "b": "0x5ABC",
+      "reason": "uniform random",
+      "expected_sum": "0x4E0C",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0357",
+      "a": "0xD052",
+      "b": "0xF49B",
+      "reason": "uniform random",
+      "expected_sum": "0xC4ED",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0358",
+      "a": "0xD5C6",
+      "b": "0x85F2",
+      "reason": "uniform random",
+      "expected_sum": "0x5BB8",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0359",
+      "a": "0xB3CD",
+      "b": "0x6888",
+      "reason": "uniform random",
+      "expected_sum": "0x1C55",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0360",
+      "a": "0xCB9D",
+      "b": "0x099A",
+      "reason": "uniform random",
+      "expected_sum": "0xD537",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0361",
+      "a": "0xA39D",
+      "b": "0x2C2D",
+      "reason": "uniform random",
+      "expected_sum": "0xCFCA",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0362",
+      "a": "0x158E",
+      "b": "0x4C8D",
+      "reason": "uniform random",
+      "expected_sum": "0x621B",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0363",
+      "a": "0x5F6F",
+      "b": "0x8BF6",
+      "reason": "uniform random",
+      "expected_sum": "0xEB65",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0364",
+      "a": "0xBB23",
+      "b": "0x43D8",
+      "reason": "uniform random",
+      "expected_sum": "0xFEFB",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0365",
+      "a": "0x2351",
+      "b": "0xB6F7",
+      "reason": "uniform random",
+      "expected_sum": "0xDA48",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0366",
+      "a": "0xBD51",
+      "b": "0x19CA",
+      "reason": "uniform random",
+      "expected_sum": "0xD71B",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0367",
+      "a": "0xFFB2",
+      "b": "0xE74C",
+      "reason": "uniform random",
+      "expected_sum": "0xE6FE",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0368",
+      "a": "0x04B2",
+      "b": "0x888D",
+      "reason": "uniform random",
+      "expected_sum": "0x8D3F",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0369",
+      "a": "0x3795",
+      "b": "0xD98D",
+      "reason": "uniform random",
+      "expected_sum": "0x1122",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0370",
+      "a": "0xD945",
+      "b": "0xB212",
+      "reason": "uniform random",
+      "expected_sum": "0x8B57",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0371",
+      "a": "0x9517",
+      "b": "0x4E84",
+      "reason": "uniform random",
+      "expected_sum": "0xE39B",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0372",
+      "a": "0x9297",
+      "b": "0x0B6D",
+      "reason": "uniform random",
+      "expected_sum": "0x9E04",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0373",
+      "a": "0xF49E",
+      "b": "0x64AD",
+      "reason": "uniform random",
+      "expected_sum": "0x594B",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0374",
+      "a": "0x616D",
+      "b": "0x89FA",
+      "reason": "uniform random",
+      "expected_sum": "0xEB67",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0375",
+      "a": "0xF690",
+      "b": "0xF899",
+      "reason": "uniform random",
+      "expected_sum": "0xEF29",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0376",
+      "a": "0x843F",
+      "b": "0xCFE2",
+      "reason": "uniform random",
+      "expected_sum": "0x5421",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0377",
+      "a": "0xA4E0",
+      "b": "0xA969",
+      "reason": "uniform random",
+      "expected_sum": "0x4E49",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0378",
+      "a": "0x2875",
+      "b": "0xF714",
+      "reason": "uniform random",
+      "expected_sum": "0x1F89",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0379",
+      "a": "0x823E",
+      "b": "0x1ADC",
+      "reason": "uniform random",
+      "expected_sum": "0x9D1A",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0380",
+      "a": "0x15E5",
+      "b": "0x2453",
+      "reason": "uniform random",
+      "expected_sum": "0x3A38",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0381",
+      "a": "0xBB8A",
+      "b": "0x63A3",
+      "reason": "uniform random",
+      "expected_sum": "0x1F2D",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0382",
+      "a": "0x5567",
+      "b": "0x8C28",
+      "reason": "uniform random",
+      "expected_sum": "0xE18F",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0383",
+      "a": "0x42ED",
+      "b": "0x4F77",
+      "reason": "uniform random",
+      "expected_sum": "0x9264",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0384",
+      "a": "0x0AA5",
+      "b": "0xBCC1",
+      "reason": "uniform random",
+      "expected_sum": "0xC766",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0385",
+      "a": "0x97BC",
+      "b": "0xA98A",
+      "reason": "uniform random",
+      "expected_sum": "0x4146",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0386",
+      "a": "0xC988",
+      "b": "0x3095",
+      "reason": "uniform random",
+      "expected_sum": "0xFA1D",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0387",
+      "a": "0x2986",
+      "b": "0xE61F",
+      "reason": "uniform random",
+      "expected_sum": "0x0FA5",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0388",
+      "a": "0x4AFC",
+      "b": "0x4B98",
+      "reason": "uniform random",
+      "expected_sum": "0x9694",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0389",
+      "a": "0x8A89",
+      "b": "0x491B",
+      "reason": "uniform random",
+      "expected_sum": "0xD3A4",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0390",
+      "a": "0x5B72",
+      "b": "0x224E",
+      "reason": "uniform random",
+      "expected_sum": "0x7DC0",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0391",
+      "a": "0xF906",
+      "b": "0x637C",
+      "reason": "uniform random",
+      "expected_sum": "0x5C82",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0392",
+      "a": "0x304E",
+      "b": "0xF9E2",
+      "reason": "uniform random",
+      "expected_sum": "0x2A30",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0393",
+      "a": "0xBF3B",
+      "b": "0xA13B",
+      "reason": "uniform random",
+      "expected_sum": "0x6076",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0394",
+      "a": "0x026B",
+      "b": "0xD8E9",
+      "reason": "uniform random",
+      "expected_sum": "0xDB54",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0395",
+      "a": "0x9B1F",
+      "b": "0xA5D5",
+      "reason": "uniform random",
+      "expected_sum": "0x40F4",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0396",
+      "a": "0x7AE2",
+      "b": "0xF070",
+      "reason": "uniform random",
+      "expected_sum": "0x6B52",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0397",
+      "a": "0x6C32",
+      "b": "0x5B0C",
+      "reason": "uniform random",
+      "expected_sum": "0xC73E",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0398",
+      "a": "0xCFE7",
+      "b": "0xC5BA",
+      "reason": "uniform random",
+      "expected_sum": "0x95A1",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0399",
+      "a": "0xE6F1",
+      "b": "0xC6C7",
+      "reason": "uniform random",
+      "expected_sum": "0xADB8",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0400",
+      "a": "0xFAA1",
+      "b": "0xE080",
+      "reason": "uniform random",
+      "expected_sum": "0xDB21",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0401",
+      "a": "0xFF2E",
+      "b": "0x8991",
+      "reason": "uniform random",
+      "expected_sum": "0x88BF",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0402",
+      "a": "0x2BBF",
+      "b": "0xB8D3",
+      "reason": "uniform random",
+      "expected_sum": "0xE492",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0403",
+      "a": "0x8425",
+      "b": "0x078E",
+      "reason": "uniform random",
+      "expected_sum": "0x8BB3",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0404",
+      "a": "0x2DFB",
+      "b": "0x508E",
+      "reason": "uniform random",
+      "expected_sum": "0x7E89",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0405",
+      "a": "0x8A02",
+      "b": "0x250E",
+      "reason": "uniform random",
+      "expected_sum": "0xAF10",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0406",
+      "a": "0x29F7",
+      "b": "0x0746",
+      "reason": "uniform random",
+      "expected_sum": "0x313D",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0407",
+      "a": "0xE31F",
+      "b": "0x1DDF",
+      "reason": "uniform random",
+      "expected_sum": "0x00FE",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0408",
+      "a": "0x83D6",
+      "b": "0xAAEE",
+      "reason": "uniform random",
+      "expected_sum": "0x2EC4",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0409",
+      "a": "0xE1DF",
+      "b": "0xB452",
+      "reason": "uniform random",
+      "expected_sum": "0x9631",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0410",
+      "a": "0xA4B6",
+      "b": "0xC44D",
+      "reason": "uniform random",
+      "expected_sum": "0x6903",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0411",
+      "a": "0x0082",
+      "b": "0xD787",
+      "reason": "uniform random",
+      "expected_sum": "0xD809",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0412",
+      "a": "0x5FE2",
+      "b": "0x1048",
+      "reason": "uniform random",
+      "expected_sum": "0x702A",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0413",
+      "a": "0x5E35",
+      "b": "0x4D7A",
+      "reason": "uniform random",
+      "expected_sum": "0xABAF",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0414",
+      "a": "0x3758",
+      "b": "0x8839",
+      "reason": "uniform random",
+      "expected_sum": "0xBF91",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0415",
+      "a": "0x277B",
+      "b": "0x9978",
+      "reason": "uniform random",
+      "expected_sum": "0xC0F3",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0416",
+      "a": "0x9C2A",
+      "b": "0x3F87",
+      "reason": "uniform random",
+      "expected_sum": "0xDBB1",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0417",
+      "a": "0x2063",
+      "b": "0x1B34",
+      "reason": "uniform random",
+      "expected_sum": "0x3B97",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0418",
+      "a": "0xFC2B",
+      "b": "0x5387",
+      "reason": "uniform random",
+      "expected_sum": "0x4FB2",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0419",
+      "a": "0x7C0C",
+      "b": "0x1B7E",
+      "reason": "uniform random",
+      "expected_sum": "0x978A",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0420",
+      "a": "0xDFBC",
+      "b": "0xD651",
+      "reason": "uniform random",
+      "expected_sum": "0xB60D",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0421",
+      "a": "0xBA04",
+      "b": "0x12B8",
+      "reason": "uniform random",
+      "expected_sum": "0xCCBC",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0422",
+      "a": "0x6196",
+      "b": "0x4337",
+      "reason": "uniform random",
+      "expected_sum": "0xA4CD",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0423",
+      "a": "0x9DF0",
+      "b": "0x4D2E",
+      "reason": "uniform random",
+      "expected_sum": "0xEB1E",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0424",
+      "a": "0xA5C5",
+      "b": "0x1E17",
+      "reason": "uniform random",
+      "expected_sum": "0xC3DC",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0425",
+      "a": "0x5909",
+      "b": "0x7971",
+      "reason": "uniform random",
+      "expected_sum": "0xD27A",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0426",
+      "a": "0xE8D4",
+      "b": "0x7FAE",
+      "reason": "uniform random",
+      "expected_sum": "0x6882",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0427",
+      "a": "0x1EF5",
+      "b": "0x8E3B",
+      "reason": "uniform random",
+      "expected_sum": "0xAD30",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0428",
+      "a": "0x84D9",
+      "b": "0x3F3D",
+      "reason": "uniform random",
+      "expected_sum": "0xC416",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0429",
+      "a": "0xD421",
+      "b": "0x5BD2",
+      "reason": "uniform random",
+      "expected_sum": "0x2FF3",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0430",
+      "a": "0xAEFC",
+      "b": "0xD0B6",
+      "reason": "uniform random",
+      "expected_sum": "0x7FB2",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0431",
+      "a": "0x74B8",
+      "b": "0xEAED",
+      "reason": "uniform random",
+      "expected_sum": "0x5FA5",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0432",
+      "a": "0x95D7",
+      "b": "0x5859",
+      "reason": "uniform random",
+      "expected_sum": "0xEE30",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0433",
+      "a": "0x1521",
+      "b": "0x11AC",
+      "reason": "uniform random",
+      "expected_sum": "0x26CD",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0434",
+      "a": "0xC76F",
+      "b": "0xF9B7",
+      "reason": "uniform random",
+      "expected_sum": "0xC126",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0435",
+      "a": "0x167E",
+      "b": "0xCEF4",
+      "reason": "uniform random",
+      "expected_sum": "0xE572",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0436",
+      "a": "0x7EAC",
+      "b": "0xC728",
+      "reason": "uniform random",
+      "expected_sum": "0x45D4",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0437",
+      "a": "0x4FE0",
+      "b": "0x43EA",
+      "reason": "uniform random",
+      "expected_sum": "0x93CA",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0438",
+      "a": "0xC0D7",
+      "b": "0xA97F",
+      "reason": "uniform random",
+      "expected_sum": "0x6A56",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0439",
+      "a": "0x39DE",
+      "b": "0x2B18",
+      "reason": "uniform random",
+      "expected_sum": "0x64F6",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0440",
+      "a": "0x5333",
+      "b": "0x6EBE",
+      "reason": "uniform random",
+      "expected_sum": "0xC1F1",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0441",
+      "a": "0x819B",
+      "b": "0x8FC3",
+      "reason": "uniform random",
+      "expected_sum": "0x115E",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0442",
+      "a": "0x54EB",
+      "b": "0x529C",
+      "reason": "uniform random",
+      "expected_sum": "0xA787",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0443",
+      "a": "0xE838",
+      "b": "0xE5EA",
+      "reason": "uniform random",
+      "expected_sum": "0xCE22",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0444",
+      "a": "0xB94E",
+      "b": "0xA834",
+      "reason": "uniform random",
+      "expected_sum": "0x6182",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0445",
+      "a": "0xDB74",
+      "b": "0x7E41",
+      "reason": "uniform random",
+      "expected_sum": "0x59B5",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0446",
+      "a": "0x672F",
+      "b": "0x504D",
+      "reason": "uniform random",
+      "expected_sum": "0xB77C",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0447",
+      "a": "0x2D3F",
+      "b": "0x324C",
+      "reason": "uniform random",
+      "expected_sum": "0x5F8B",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0448",
+      "a": "0xCE6E",
+      "b": "0x7687",
+      "reason": "uniform random",
+      "expected_sum": "0x44F5",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0449",
+      "a": "0x385D",
+      "b": "0xDD8C",
+      "reason": "uniform random",
+      "expected_sum": "0x15E9",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0450",
+      "a": "0xB06C",
+      "b": "0xEB74",
+      "reason": "uniform random",
+      "expected_sum": "0x9BE0",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0451",
+      "a": "0x593A",
+      "b": "0xC242",
+      "reason": "uniform random",
+      "expected_sum": "0x1B7C",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0452",
+      "a": "0xC984",
+      "b": "0x59A0",
+      "reason": "uniform random",
+      "expected_sum": "0x2324",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0453",
+      "a": "0x68E2",
+      "b": "0xD4E5",
+      "reason": "uniform random",
+      "expected_sum": "0x3DC7",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0454",
+      "a": "0xCDA1",
+      "b": "0x9701",
+      "reason": "uniform random",
+      "expected_sum": "0x64A2",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0455",
+      "a": "0x61B2",
+      "b": "0x367F",
+      "reason": "uniform random",
+      "expected_sum": "0x9831",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0456",
+      "a": "0x2785",
+      "b": "0x7111",
+      "reason": "uniform random",
+      "expected_sum": "0x9896",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0457",
+      "a": "0xBE37",
+      "b": "0x910A",
+      "reason": "uniform random",
+      "expected_sum": "0x4F41",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0458",
+      "a": "0xA826",
+      "b": "0xBC71",
+      "reason": "uniform random",
+      "expected_sum": "0x6497",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0459",
+      "a": "0x20A9",
+      "b": "0x6E69",
+      "reason": "uniform random",
+      "expected_sum": "0x8F12",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0460",
+      "a": "0x4483",
+      "b": "0x5437",
+      "reason": "uniform random",
+      "expected_sum": "0x98BA",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0461",
+      "a": "0xD5EC",
+      "b": "0x1E2B",
+      "reason": "uniform random",
+      "expected_sum": "0xF417",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0462",
+      "a": "0x51ED",
+      "b": "0x4436",
+      "reason": "uniform random",
+      "expected_sum": "0x9623",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0463",
+      "a": "0xD757",
+      "b": "0xDDE5",
+      "reason": "uniform random",
+      "expected_sum": "0xB53C",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0464",
+      "a": "0x71C7",
+      "b": "0x437C",
+      "reason": "uniform random",
+      "expected_sum": "0xB543",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0465",
+      "a": "0x2536",
+      "b": "0x8B8C",
+      "reason": "uniform random",
+      "expected_sum": "0xB0C2",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0466",
+      "a": "0xA07A",
+      "b": "0x44A7",
+      "reason": "uniform random",
+      "expected_sum": "0xE521",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0467",
+      "a": "0x3BFA",
+      "b": "0x54EE",
+      "reason": "uniform random",
+      "expected_sum": "0x90E8",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0468",
+      "a": "0xF8E5",
+      "b": "0x24BA",
+      "reason": "uniform random",
+      "expected_sum": "0x1D9F",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0469",
+      "a": "0x8FB1",
+      "b": "0xC5BD",
+      "reason": "uniform random",
+      "expected_sum": "0x556E",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0470",
+      "a": "0x1F8C",
+      "b": "0x4495",
+      "reason": "uniform random",
+      "expected_sum": "0x6421",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0471",
+      "a": "0x4B20",
+      "b": "0x930B",
+      "reason": "uniform random",
+      "expected_sum": "0xDE2B",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0472",
+      "a": "0x7543",
+      "b": "0xA218",
+      "reason": "uniform random",
+      "expected_sum": "0x175B",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0473",
+      "a": "0x66B7",
+      "b": "0x6642",
+      "reason": "uniform random",
+      "expected_sum": "0xCCF9",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0474",
+      "a": "0x058F",
+      "b": "0x8CBB",
+      "reason": "uniform random",
+      "expected_sum": "0x924A",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0475",
+      "a": "0xB76A",
+      "b": "0x5444",
+      "reason": "uniform random",
+      "expected_sum": "0x0BAE",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0476",
+      "a": "0xAC92",
+      "b": "0x68DF",
+      "reason": "uniform random",
+      "expected_sum": "0x1571",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0477",
+      "a": "0x563A",
+      "b": "0x1852",
+      "reason": "uniform random",
+      "expected_sum": "0x6E8C",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0478",
+      "a": "0xADDE",
+      "b": "0xC464",
+      "reason": "uniform random",
+      "expected_sum": "0x7242",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0479",
+      "a": "0xEC42",
+      "b": "0x7EA3",
+      "reason": "uniform random",
+      "expected_sum": "0x6AE5",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0480",
+      "a": "0xE896",
+      "b": "0xAD9E",
+      "reason": "uniform random",
+      "expected_sum": "0x9634",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0481",
+      "a": "0xD8EC",
+      "b": "0xA20B",
+      "reason": "uniform random",
+      "expected_sum": "0x7AF7",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0482",
+      "a": "0xF3E5",
+      "b": "0xD74D",
+      "reason": "uniform random",
+      "expected_sum": "0xCB32",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0483",
+      "a": "0xAAE9",
+      "b": "0xC3AD",
+      "reason": "uniform random",
+      "expected_sum": "0x6E96",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0484",
+      "a": "0x8BE1",
+      "b": "0x8445",
+      "reason": "uniform random",
+      "expected_sum": "0x1026",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0485",
+      "a": "0x35BC",
+      "b": "0x6CA7",
+      "reason": "uniform random",
+      "expected_sum": "0xA263",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0486",
+      "a": "0x5A27",
+      "b": "0xA5F2",
+      "reason": "uniform random",
+      "expected_sum": "0x0019",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0487",
+      "a": "0x5498",
+      "b": "0x0F5E",
+      "reason": "uniform random",
+      "expected_sum": "0x63F6",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0488",
+      "a": "0xEC42",
+      "b": "0x6656",
+      "reason": "uniform random",
+      "expected_sum": "0x5298",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0489",
+      "a": "0xB974",
+      "b": "0x2C47",
+      "reason": "uniform random",
+      "expected_sum": "0xE5BB",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0490",
+      "a": "0x02B1",
+      "b": "0x445D",
+      "reason": "uniform random",
+      "expected_sum": "0x470E",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0491",
+      "a": "0x8F15",
+      "b": "0xB3A2",
+      "reason": "uniform random",
+      "expected_sum": "0x42B7",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0492",
+      "a": "0x408E",
+      "b": "0x216E",
+      "reason": "uniform random",
+      "expected_sum": "0x61FC",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0493",
+      "a": "0x5581",
+      "b": "0x9436",
+      "reason": "uniform random",
+      "expected_sum": "0xE9B7",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0494",
+      "a": "0xA4F5",
+      "b": "0x9C99",
+      "reason": "uniform random",
+      "expected_sum": "0x418E",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0495",
+      "a": "0x6A24",
+      "b": "0xD53A",
+      "reason": "uniform random",
+      "expected_sum": "0x3F5E",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0496",
+      "a": "0xC738",
+      "b": "0xCD55",
+      "reason": "uniform random",
+      "expected_sum": "0x948D",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0497",
+      "a": "0x79D7",
+      "b": "0xD9F0",
+      "reason": "uniform random",
+      "expected_sum": "0x53C7",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0498",
+      "a": "0xE3A1",
+      "b": "0x7BA0",
+      "reason": "uniform random",
+      "expected_sum": "0x5F41",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0499",
+      "a": "0x56B8",
+      "b": "0x0302",
+      "reason": "uniform random",
+      "expected_sum": "0x59BA",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0500",
+      "a": "0x0999",
+      "b": "0xC1DC",
+      "reason": "uniform random",
+      "expected_sum": "0xCB75",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0501",
+      "a": "0x3849",
+      "b": "0xA2E2",
+      "reason": "uniform random",
+      "expected_sum": "0xDB2B",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0502",
+      "a": "0x1EEF",
+      "b": "0xA922",
+      "reason": "uniform random",
+      "expected_sum": "0xC811",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0503",
+      "a": "0xDA15",
+      "b": "0xF126",
+      "reason": "uniform random",
+      "expected_sum": "0xCB3B",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0504",
+      "a": "0x44C5",
+      "b": "0x539C",
+      "reason": "uniform random",
+      "expected_sum": "0x9861",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0505",
+      "a": "0x048D",
+      "b": "0xC79F",
+      "reason": "uniform random",
+      "expected_sum": "0xCC2C",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0506",
+      "a": "0x358F",
+      "b": "0xCA6E",
+      "reason": "uniform random",
+      "expected_sum": "0xFFFD",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0507",
+      "a": "0x7506",
+      "b": "0x83D3",
+      "reason": "uniform random",
+      "expected_sum": "0xF8D9",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0508",
+      "a": "0x46E3",
+      "b": "0x9F71",
+      "reason": "uniform random",
+      "expected_sum": "0xE654",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0509",
+      "a": "0xA152",
+      "b": "0x5E93",
+      "reason": "uniform random",
+      "expected_sum": "0xFFE5",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0510",
+      "a": "0x1438",
+      "b": "0x8E46",
+      "reason": "uniform random",
+      "expected_sum": "0xA27E",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0511",
+      "a": "0xB143",
+      "b": "0x300A",
+      "reason": "uniform random",
+      "expected_sum": "0xE14D",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0512",
+      "a": "0x89F9",
+      "b": "0xC4D9",
+      "reason": "uniform random",
+      "expected_sum": "0x4ED2",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0513",
+      "a": "0x02EA",
+      "b": "0xFB8A",
+      "reason": "uniform random",
+      "expected_sum": "0xFE74",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0514",
+      "a": "0x1878",
+      "b": "0x27E4",
+      "reason": "uniform random",
+      "expected_sum": "0x405C",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0515",
+      "a": "0x5479",
+      "b": "0xF8E9",
+      "reason": "uniform random",
+      "expected_sum": "0x4D62",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0516",
+      "a": "0x382A",
+      "b": "0xF16E",
+      "reason": "uniform random",
+      "expected_sum": "0x2998",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0517",
+      "a": "0x76A5",
+      "b": "0x34D4",
+      "reason": "uniform random",
+      "expected_sum": "0xAB79",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0518",
+      "a": "0x9B28",
+      "b": "0xAC53",
+      "reason": "uniform random",
+      "expected_sum": "0x477B",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0519",
+      "a": "0x2BB8",
+      "b": "0xB49C",
+      "reason": "uniform random",
+      "expected_sum": "0xE054",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0520",
+      "a": "0x4F37",
+      "b": "0x1593",
+      "reason": "uniform random",
+      "expected_sum": "0x64CA",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0521",
+      "a": "0x914F",
+      "b": "0x6AC3",
+      "reason": "uniform random",
+      "expected_sum": "0xFC12",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0522",
+      "a": "0xB63A",
+      "b": "0x8594",
+      "reason": "uniform random",
+      "expected_sum": "0x3BCE",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0523",
+      "a": "0xAE5F",
+      "b": "0x96CC",
+      "reason": "uniform random",
+      "expected_sum": "0x452B",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0524",
+      "a": "0x8F24",
+      "b": "0x221C",
+      "reason": "uniform random",
+      "expected_sum": "0xB140",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0525",
+      "a": "0x1BA9",
+      "b": "0x073E",
+      "reason": "uniform random",
+      "expected_sum": "0x22E7",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0526",
+      "a": "0x4558",
+      "b": "0xF064",
+      "reason": "uniform random",
+      "expected_sum": "0x35BC",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0527",
+      "a": "0x6B66",
+      "b": "0x0B62",
+      "reason": "uniform random",
+      "expected_sum": "0x76C8",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0528",
+      "a": "0x2F6D",
+      "b": "0x8CDC",
+      "reason": "uniform random",
+      "expected_sum": "0xBC49",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0529",
+      "a": "0xBBF7",
+      "b": "0x836F",
+      "reason": "uniform random",
+      "expected_sum": "0x3F66",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0530",
+      "a": "0xFD0E",
+      "b": "0x3B3A",
+      "reason": "uniform random",
+      "expected_sum": "0x3848",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0531",
+      "a": "0xFD07",
+      "b": "0xF188",
+      "reason": "uniform random",
+      "expected_sum": "0xEE8F",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0532",
+      "a": "0xE913",
+      "b": "0x7884",
+      "reason": "uniform random",
+      "expected_sum": "0x6197",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0533",
+      "a": "0xA86B",
+      "b": "0xA9BD",
+      "reason": "uniform random",
+      "expected_sum": "0x5228",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0534",
+      "a": "0x575D",
+      "b": "0x57F3",
+      "reason": "uniform random",
+      "expected_sum": "0xAF50",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0535",
+      "a": "0x58F0",
+      "b": "0x515C",
+      "reason": "uniform random",
+      "expected_sum": "0xAA4C",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0536",
+      "a": "0x9B4A",
+      "b": "0x7ACD",
+      "reason": "uniform random",
+      "expected_sum": "0x1617",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0537",
+      "a": "0x415E",
+      "b": "0x7D02",
+      "reason": "uniform random",
+      "expected_sum": "0xBE60",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0538",
+      "a": "0xE21D",
+      "b": "0x53B8",
+      "reason": "uniform random",
+      "expected_sum": "0x35D5",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0539",
+      "a": "0xD6C6",
+      "b": "0x4006",
+      "reason": "uniform random",
+      "expected_sum": "0x16CC",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0540",
+      "a": "0x0966",
+      "b": "0xA4C2",
+      "reason": "uniform random",
+      "expected_sum": "0xAE28",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0541",
+      "a": "0x7D70",
+      "b": "0x221B",
+      "reason": "uniform random",
+      "expected_sum": "0x9F8B",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0542",
+      "a": "0x0592",
+      "b": "0x7B0D",
+      "reason": "uniform random",
+      "expected_sum": "0x809F",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0543",
+      "a": "0xCF17",
+      "b": "0x5DBE",
+      "reason": "uniform random",
+      "expected_sum": "0x2CD5",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0544",
+      "a": "0x40FC",
+      "b": "0xD625",
+      "reason": "uniform random",
+      "expected_sum": "0x1721",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0545",
+      "a": "0xC145",
+      "b": "0x7753",
+      "reason": "uniform random",
+      "expected_sum": "0x3898",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0546",
+      "a": "0x32E0",
+      "b": "0x5E17",
+      "reason": "uniform random",
+      "expected_sum": "0x90F7",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0547",
+      "a": "0x460C",
+      "b": "0x8325",
+      "reason": "uniform random",
+      "expected_sum": "0xC931",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0548",
+      "a": "0xD79D",
+      "b": "0xBB6D",
+      "reason": "uniform random",
+      "expected_sum": "0x930A",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0549",
+      "a": "0x6661",
+      "b": "0x4DD7",
+      "reason": "uniform random",
+      "expected_sum": "0xB438",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0550",
+      "a": "0x37E2",
+      "b": "0x94ED",
+      "reason": "uniform random",
+      "expected_sum": "0xCCCF",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0551",
+      "a": "0x0DDF",
+      "b": "0xD09F",
+      "reason": "uniform random",
+      "expected_sum": "0xDE7E",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0552",
+      "a": "0x692E",
+      "b": "0xDCE9",
+      "reason": "uniform random",
+      "expected_sum": "0x4617",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0553",
+      "a": "0x1086",
+      "b": "0xB9D3",
+      "reason": "uniform random",
+      "expected_sum": "0xCA59",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0554",
+      "a": "0xB8D9",
+      "b": "0xA53C",
+      "reason": "uniform random",
+      "expected_sum": "0x5E15",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0555",
+      "a": "0xA941",
+      "b": "0x824B",
+      "reason": "uniform random",
+      "expected_sum": "0x2B8C",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0556",
+      "a": "0xAE9B",
+      "b": "0x8842",
+      "reason": "uniform random",
+      "expected_sum": "0x36DD",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0557",
+      "a": "0xC40E",
+      "b": "0xDBA6",
+      "reason": "uniform random",
+      "expected_sum": "0x9FB4",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0558",
+      "a": "0x4C71",
+      "b": "0xFB24",
+      "reason": "uniform random",
+      "expected_sum": "0x4795",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0559",
+      "a": "0x7B8B",
+      "b": "0x9DCD",
+      "reason": "uniform random",
+      "expected_sum": "0x1958",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0560",
+      "a": "0x1739",
+      "b": "0xDA61",
+      "reason": "uniform random",
+      "expected_sum": "0xF19A",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0561",
+      "a": "0x8277",
+      "b": "0xF975",
+      "reason": "uniform random",
+      "expected_sum": "0x7BEC",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0562",
+      "a": "0x85BE",
+      "b": "0x9888",
+      "reason": "uniform random",
+      "expected_sum": "0x1E46",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0563",
+      "a": "0x5339",
+      "b": "0x7D3E",
+      "reason": "uniform random",
+      "expected_sum": "0xD077",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0564",
+      "a": "0x5164",
+      "b": "0xA91A",
+      "reason": "uniform random",
+      "expected_sum": "0xFA7E",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0565",
+      "a": "0x56F0",
+      "b": "0x5C2E",
+      "reason": "uniform random",
+      "expected_sum": "0xB31E",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0566",
+      "a": "0x2E60",
+      "b": "0x13FC",
+      "reason": "uniform random",
+      "expected_sum": "0x425C",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0567",
+      "a": "0xFD25",
+      "b": "0x8FE2",
+      "reason": "uniform random",
+      "expected_sum": "0x8D07",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0568",
+      "a": "0xDD0E",
+      "b": "0xCC45",
+      "reason": "uniform random",
+      "expected_sum": "0xA953",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0569",
+      "a": "0x2CA2",
+      "b": "0xC263",
+      "reason": "uniform random",
+      "expected_sum": "0xEF05",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0570",
+      "a": "0x41EA",
+      "b": "0xF6C5",
+      "reason": "uniform random",
+      "expected_sum": "0x38AF",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0571",
+      "a": "0xF28D",
+      "b": "0xF5E3",
+      "reason": "uniform random",
+      "expected_sum": "0xE870",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0572",
+      "a": "0xDF1C",
+      "b": "0x872A",
+      "reason": "uniform random",
+      "expected_sum": "0x6646",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0573",
+      "a": "0x8542",
+      "b": "0xDE49",
+      "reason": "uniform random",
+      "expected_sum": "0x638B",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0574",
+      "a": "0x6201",
+      "b": "0xA16B",
+      "reason": "uniform random",
+      "expected_sum": "0x036C",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0575",
+      "a": "0x1B3A",
+      "b": "0xECED",
+      "reason": "uniform random",
+      "expected_sum": "0x0827",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0576",
+      "a": "0x9BFE",
+      "b": "0xFAC3",
+      "reason": "uniform random",
+      "expected_sum": "0x96C1",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0577",
+      "a": "0x36FF",
+      "b": "0x0764",
+      "reason": "uniform random",
+      "expected_sum": "0x3E63",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0578",
+      "a": "0x76BC",
+      "b": "0x3DAB",
+      "reason": "uniform random",
+      "expected_sum": "0xB467",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0579",
+      "a": "0x35AC",
+      "b": "0x6DD2",
+      "reason": "uniform random",
+      "expected_sum": "0xA37E",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0580",
+      "a": "0x820E",
+      "b": "0xDB01",
+      "reason": "uniform random",
+      "expected_sum": "0x5D0F",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0581",
+      "a": "0x86CD",
+      "b": "0x2061",
+      "reason": "uniform random",
+      "expected_sum": "0xA72E",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0582",
+      "a": "0x8380",
+      "b": "0x3616",
+      "reason": "uniform random",
+      "expected_sum": "0xB996",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0583",
+      "a": "0xCAAB",
+      "b": "0xDC7E",
+      "reason": "uniform random",
+      "expected_sum": "0xA729",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0584",
+      "a": "0x454B",
+      "b": "0xC699",
+      "reason": "uniform random",
+      "expected_sum": "0x0BE4",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0585",
+      "a": "0xDFB1",
+      "b": "0xB765",
+      "reason": "uniform random",
+      "expected_sum": "0x9716",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0586",
+      "a": "0x7D13",
+      "b": "0x22FF",
+      "reason": "uniform random",
+      "expected_sum": "0xA012",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0587",
+      "a": "0x8F13",
+      "b": "0xADB1",
+      "reason": "uniform random",
+      "expected_sum": "0x3CC4",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0588",
+      "a": "0xD730",
+      "b": "0xDB57",
+      "reason": "uniform random",
+      "expected_sum": "0xB287",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0589",
+      "a": "0x5365",
+      "b": "0x5D1E",
+      "reason": "uniform random",
+      "expected_sum": "0xB083",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0590",
+      "a": "0xFF47",
+      "b": "0xA69F",
+      "reason": "uniform random",
+      "expected_sum": "0xA5E6",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0591",
+      "a": "0x645A",
+      "b": "0x885F",
+      "reason": "uniform random",
+      "expected_sum": "0xECB9",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0592",
+      "a": "0x9D80",
+      "b": "0xB9E5",
+      "reason": "uniform random",
+      "expected_sum": "0x5765",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0593",
+      "a": "0x8A02",
+      "b": "0x3065",
+      "reason": "uniform random",
+      "expected_sum": "0xBA67",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0594",
+      "a": "0x26E8",
+      "b": "0x9B55",
+      "reason": "uniform random",
+      "expected_sum": "0xC23D",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0595",
+      "a": "0x8D22",
+      "b": "0xB46E",
+      "reason": "uniform random",
+      "expected_sum": "0x4190",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0596",
+      "a": "0xFAD0",
+      "b": "0x2732",
+      "reason": "uniform random",
+      "expected_sum": "0x2202",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0597",
+      "a": "0xBA8E",
+      "b": "0x24DB",
+      "reason": "uniform random",
+      "expected_sum": "0xDF69",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0598",
+      "a": "0x219A",
+      "b": "0xCC1C",
+      "reason": "uniform random",
+      "expected_sum": "0xEDB6",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0599",
+      "a": "0xD0DE",
+      "b": "0xCC95",
+      "reason": "uniform random",
+      "expected_sum": "0x9D73",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0600",
+      "a": "0xA82F",
+      "b": "0x92AC",
+      "reason": "uniform random",
+      "expected_sum": "0x3ADB",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0601",
+      "a": "0x0FA2",
+      "b": "0xCD46",
+      "reason": "uniform random",
+      "expected_sum": "0xDCE8",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0602",
+      "a": "0xAAA9",
+      "b": "0xDD8C",
+      "reason": "uniform random",
+      "expected_sum": "0x8835",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0603",
+      "a": "0x08D6",
+      "b": "0x47C6",
+      "reason": "uniform random",
+      "expected_sum": "0x509C",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0604",
+      "a": "0xCA1D",
+      "b": "0x4CA1",
+      "reason": "uniform random",
+      "expected_sum": "0x16BE",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0605",
+      "a": "0xF0E3",
+      "b": "0xD1D5",
+      "reason": "uniform random",
+      "expected_sum": "0xC2B8",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0606",
+      "a": "0x2DD2",
+      "b": "0x23A1",
+      "reason": "uniform random",
+      "expected_sum": "0x5173",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0607",
+      "a": "0x447E",
+      "b": "0xF68D",
+      "reason": "uniform random",
+      "expected_sum": "0x3B0B",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0608",
+      "a": "0x8A52",
+      "b": "0xB165",
+      "reason": "uniform random",
+      "expected_sum": "0x3BB7",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0609",
+      "a": "0x5B4D",
+      "b": "0x20C3",
+      "reason": "uniform random",
+      "expected_sum": "0x7C10",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0610",
+      "a": "0x7511",
+      "b": "0x2B15",
+      "reason": "uniform random",
+      "expected_sum": "0xA026",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0611",
+      "a": "0x2FC3",
+      "b": "0xB167",
+      "reason": "uniform random",
+      "expected_sum": "0xE12A",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0612",
+      "a": "0x0DBB",
+      "b": "0xC059",
+      "reason": "uniform random",
+      "expected_sum": "0xCE14",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0613",
+      "a": "0x2F85",
+      "b": "0xAE0F",
+      "reason": "uniform random",
+      "expected_sum": "0xDD94",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0614",
+      "a": "0x2765",
+      "b": "0x69F6",
+      "reason": "uniform random",
+      "expected_sum": "0x915B",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0615",
+      "a": "0xA427",
+      "b": "0x9F6F",
+      "reason": "uniform random",
+      "expected_sum": "0x4396",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0616",
+      "a": "0x7D5F",
+      "b": "0xE991",
+      "reason": "uniform random",
+      "expected_sum": "0x66F0",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0617",
+      "a": "0x8BCB",
+      "b": "0xF51A",
+      "reason": "uniform random",
+      "expected_sum": "0x80E5",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0618",
+      "a": "0x076D",
+      "b": "0x4CF7",
+      "reason": "uniform random",
+      "expected_sum": "0x5464",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0619",
+      "a": "0x388F",
+      "b": "0x83BB",
+      "reason": "uniform random",
+      "expected_sum": "0xBC4A",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0620",
+      "a": "0x5D39",
+      "b": "0xE355",
+      "reason": "uniform random",
+      "expected_sum": "0x408E",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0621",
+      "a": "0x8AF1",
+      "b": "0x178C",
+      "reason": "uniform random",
+      "expected_sum": "0xA27D",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0622",
+      "a": "0x7734",
+      "b": "0xAE2E",
+      "reason": "uniform random",
+      "expected_sum": "0x2562",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0623",
+      "a": "0xBF45",
+      "b": "0x6823",
+      "reason": "uniform random",
+      "expected_sum": "0x2768",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0624",
+      "a": "0x27AF",
+      "b": "0xE66F",
+      "reason": "uniform random",
+      "expected_sum": "0x0E1E",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0625",
+      "a": "0x5312",
+      "b": "0x2549",
+      "reason": "uniform random",
+      "expected_sum": "0x785B",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0626",
+      "a": "0xB6FE",
+      "b": "0x821B",
+      "reason": "uniform random",
+      "expected_sum": "0x3919",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0627",
+      "a": "0x0A4F",
+      "b": "0x7888",
+      "reason": "uniform random",
+      "expected_sum": "0x82D7",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0628",
+      "a": "0x01EF",
+      "b": "0x0EE4",
+      "reason": "uniform random",
+      "expected_sum": "0x10D3",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0629",
+      "a": "0x183B",
+      "b": "0x5A5F",
+      "reason": "uniform random",
+      "expected_sum": "0x729A",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0630",
+      "a": "0x9604",
+      "b": "0xD805",
+      "reason": "uniform random",
+      "expected_sum": "0x6E09",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0631",
+      "a": "0xB463",
+      "b": "0xB2CE",
+      "reason": "uniform random",
+      "expected_sum": "0x6731",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0632",
+      "a": "0xD03E",
+      "b": "0xD120",
+      "reason": "uniform random",
+      "expected_sum": "0xA15E",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0633",
+      "a": "0x41D9",
+      "b": "0x542A",
+      "reason": "uniform random",
+      "expected_sum": "0x9603",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0634",
+      "a": "0xC1BA",
+      "b": "0x0730",
+      "reason": "uniform random",
+      "expected_sum": "0xC8EA",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0635",
+      "a": "0x29EF",
+      "b": "0x80D5",
+      "reason": "uniform random",
+      "expected_sum": "0xAAC4",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0636",
+      "a": "0x30FA",
+      "b": "0xDE7C",
+      "reason": "uniform random",
+      "expected_sum": "0x0F76",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0637",
+      "a": "0xD103",
+      "b": "0x170D",
+      "reason": "uniform random",
+      "expected_sum": "0xE810",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0638",
+      "a": "0x6C3F",
+      "b": "0xA9D4",
+      "reason": "uniform random",
+      "expected_sum": "0x1613",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0639",
+      "a": "0x6EE1",
+      "b": "0x330E",
+      "reason": "uniform random",
+      "expected_sum": "0xA1EF",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0640",
+      "a": "0xD546",
+      "b": "0xD780",
+      "reason": "uniform random",
+      "expected_sum": "0xACC6",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0641",
+      "a": "0x2BB0",
+      "b": "0x3DBA",
+      "reason": "uniform random",
+      "expected_sum": "0x696A",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0642",
+      "a": "0x3982",
+      "b": "0xA960",
+      "reason": "uniform random",
+      "expected_sum": "0xE2E2",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0643",
+      "a": "0xF7CA",
+      "b": "0x7E9B",
+      "reason": "uniform random",
+      "expected_sum": "0x7665",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0644",
+      "a": "0x3674",
+      "b": "0x5F52",
+      "reason": "uniform random",
+      "expected_sum": "0x95C6",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0645",
+      "a": "0x2894",
+      "b": "0x892E",
+      "reason": "uniform random",
+      "expected_sum": "0xB1C2",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0646",
+      "a": "0xFDEA",
+      "b": "0xDED2",
+      "reason": "uniform random",
+      "expected_sum": "0xDCBC",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0647",
+      "a": "0x6C06",
+      "b": "0xB89A",
+      "reason": "uniform random",
+      "expected_sum": "0x24A0",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0648",
+      "a": "0x6C55",
+      "b": "0x759A",
+      "reason": "uniform random",
+      "expected_sum": "0xE1EF",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0649",
+      "a": "0xDB2D",
+      "b": "0x5CFA",
+      "reason": "uniform random",
+      "expected_sum": "0x3827",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0650",
+      "a": "0xB47D",
+      "b": "0x358C",
+      "reason": "uniform random",
+      "expected_sum": "0xEA09",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0651",
+      "a": "0xF7EB",
+      "b": "0x4F07",
+      "reason": "uniform random",
+      "expected_sum": "0x46F2",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0652",
+      "a": "0xA11C",
+      "b": "0xBD08",
+      "reason": "uniform random",
+      "expected_sum": "0x5E24",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0653",
+      "a": "0x70C3",
+      "b": "0xEF64",
+      "reason": "uniform random",
+      "expected_sum": "0x6027",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0654",
+      "a": "0xF2AB",
+      "b": "0x8F1B",
+      "reason": "uniform random",
+      "expected_sum": "0x81C6",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0655",
+      "a": "0x9B4A",
+      "b": "0x7B57",
+      "reason": "uniform random",
+      "expected_sum": "0x16A1",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0656",
+      "a": "0x177D",
+      "b": "0xE0F3",
+      "reason": "uniform random",
+      "expected_sum": "0xF870",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0657",
+      "a": "0xE59D",
+      "b": "0x3607",
+      "reason": "uniform random",
+      "expected_sum": "0x1BA4",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0658",
+      "a": "0xBD32",
+      "b": "0x3208",
+      "reason": "uniform random",
+      "expected_sum": "0xEF3A",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0659",
+      "a": "0x1DA8",
+      "b": "0xC18C",
+      "reason": "uniform random",
+      "expected_sum": "0xDF34",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0660",
+      "a": "0x142D",
+      "b": "0x5A9B",
+      "reason": "uniform random",
+      "expected_sum": "0x6EC8",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0661",
+      "a": "0xB6FD",
+      "b": "0xADD4",
+      "reason": "uniform random",
+      "expected_sum": "0x64D1",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0662",
+      "a": "0x9F47",
+      "b": "0xB01A",
+      "reason": "uniform random",
+      "expected_sum": "0x4F61",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0663",
+      "a": "0x2877",
+      "b": "0x1D7A",
+      "reason": "uniform random",
+      "expected_sum": "0x45F1",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0664",
+      "a": "0x2C10",
+      "b": "0x341D",
+      "reason": "uniform random",
+      "expected_sum": "0x602D",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0665",
+      "a": "0xA41F",
+      "b": "0x6EFF",
+      "reason": "uniform random",
+      "expected_sum": "0x131E",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0666",
+      "a": "0x3075",
+      "b": "0xE644",
+      "reason": "uniform random",
+      "expected_sum": "0x16B9",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0667",
+      "a": "0xF2B0",
+      "b": "0xF73F",
+      "reason": "uniform random",
+      "expected_sum": "0xE9EF",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0668",
+      "a": "0xFBA8",
+      "b": "0x6D8A",
+      "reason": "uniform random",
+      "expected_sum": "0x6932",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0669",
+      "a": "0x07CE",
+      "b": "0x8C01",
+      "reason": "uniform random",
+      "expected_sum": "0x93CF",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0670",
+      "a": "0xF893",
+      "b": "0x2516",
+      "reason": "uniform random",
+      "expected_sum": "0x1DA9",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0671",
+      "a": "0xA5EF",
+      "b": "0xE551",
+      "reason": "uniform random",
+      "expected_sum": "0x8B40",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0672",
+      "a": "0xE9E6",
+      "b": "0xA25F",
+      "reason": "uniform random",
+      "expected_sum": "0x8C45",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0673",
+      "a": "0xCA19",
+      "b": "0x44CB",
+      "reason": "uniform random",
+      "expected_sum": "0x0EE4",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0674",
+      "a": "0x4980",
+      "b": "0xBD37",
+      "reason": "uniform random",
+      "expected_sum": "0x06B7",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0675",
+      "a": "0x5D7F",
+      "b": "0x65F7",
+      "reason": "uniform random",
+      "expected_sum": "0xC376",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0676",
+      "a": "0x0270",
+      "b": "0x7A00",
+      "reason": "uniform random",
+      "expected_sum": "0x7C70",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0677",
+      "a": "0x8561",
+      "b": "0x75CF",
+      "reason": "uniform random",
+      "expected_sum": "0xFB30",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0678",
+      "a": "0xE301",
+      "b": "0x45E8",
+      "reason": "uniform random",
+      "expected_sum": "0x28E9",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0679",
+      "a": "0xD728",
+      "b": "0x5AAB",
+      "reason": "uniform random",
+      "expected_sum": "0x31D3",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0680",
+      "a": "0x7CF8",
+      "b": "0xFC15",
+      "reason": "uniform random",
+      "expected_sum": "0x790D",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0681",
+      "a": "0x2350",
+      "b": "0x1B82",
+      "reason": "uniform random",
+      "expected_sum": "0x3ED2",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0682",
+      "a": "0xCB17",
+      "b": "0x24DC",
+      "reason": "uniform random",
+      "expected_sum": "0xEFF3",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0683",
+      "a": "0x8F45",
+      "b": "0x38FB",
+      "reason": "uniform random",
+      "expected_sum": "0xC840",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0684",
+      "a": "0xF83C",
+      "b": "0x5BE7",
+      "reason": "uniform random",
+      "expected_sum": "0x5423",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0685",
+      "a": "0x74BD",
+      "b": "0x609D",
+      "reason": "uniform random",
+      "expected_sum": "0xD55A",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0686",
+      "a": "0x9BC9",
+      "b": "0xA20F",
+      "reason": "uniform random",
+      "expected_sum": "0x3DD8",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0687",
+      "a": "0x97D1",
+      "b": "0x0C59",
+      "reason": "uniform random",
+      "expected_sum": "0xA42A",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0688",
+      "a": "0xEE44",
+      "b": "0xB2BC",
+      "reason": "uniform random",
+      "expected_sum": "0xA100",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0689",
+      "a": "0xAB86",
+      "b": "0x8F68",
+      "reason": "uniform random",
+      "expected_sum": "0x3AEE",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0690",
+      "a": "0x5385",
+      "b": "0xC141",
+      "reason": "uniform random",
+      "expected_sum": "0x14C6",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0691",
+      "a": "0x413E",
+      "b": "0xF7A3",
+      "reason": "uniform random",
+      "expected_sum": "0x38E1",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0692",
+      "a": "0xAE99",
+      "b": "0x142E",
+      "reason": "uniform random",
+      "expected_sum": "0xC2C7",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0693",
+      "a": "0x7603",
+      "b": "0x77F3",
+      "reason": "uniform random",
+      "expected_sum": "0xEDF6",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0694",
+      "a": "0x588F",
+      "b": "0x8BCD",
+      "reason": "uniform random",
+      "expected_sum": "0xE45C",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0695",
+      "a": "0xD371",
+      "b": "0xCBE4",
+      "reason": "uniform random",
+      "expected_sum": "0x9F55",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0696",
+      "a": "0x8680",
+      "b": "0xD22A",
+      "reason": "uniform random",
+      "expected_sum": "0x58AA",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0697",
+      "a": "0x87C2",
+      "b": "0xF247",
+      "reason": "uniform random",
+      "expected_sum": "0x7A09",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0698",
+      "a": "0x192A",
+      "b": "0xD047",
+      "reason": "uniform random",
+      "expected_sum": "0xE971",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0699",
+      "a": "0x46AF",
+      "b": "0x4BF8",
+      "reason": "uniform random",
+      "expected_sum": "0x92A7",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0700",
+      "a": "0x0987",
+      "b": "0x149E",
+      "reason": "uniform random",
+      "expected_sum": "0x1E25",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0701",
+      "a": "0x9717",
+      "b": "0x0AB8",
+      "reason": "uniform random",
+      "expected_sum": "0xA1CF",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0702",
+      "a": "0x11FB",
+      "b": "0x8713",
+      "reason": "uniform random",
+      "expected_sum": "0x990E",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0703",
+      "a": "0xEC2C",
+      "b": "0x73D2",
+      "reason": "uniform random",
+      "expected_sum": "0x5FFE",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0704",
+      "a": "0x907B",
+      "b": "0x1BDA",
+      "reason": "uniform random",
+      "expected_sum": "0xAC55",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0705",
+      "a": "0x62E0",
+      "b": "0xCC94",
+      "reason": "uniform random",
+      "expected_sum": "0x2F74",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0706",
+      "a": "0xA53D",
+      "b": "0xCCD9",
+      "reason": "uniform random",
+      "expected_sum": "0x7216",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0707",
+      "a": "0x9331",
+      "b": "0xF59D",
+      "reason": "uniform random",
+      "expected_sum": "0x88CE",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0708",
+      "a": "0x74FB",
+      "b": "0x9D04",
+      "reason": "uniform random",
+      "expected_sum": "0x11FF",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0709",
+      "a": "0x7A87",
+      "b": "0x8A70",
+      "reason": "uniform random",
+      "expected_sum": "0x04F7",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0710",
+      "a": "0x059F",
+      "b": "0x2731",
+      "reason": "uniform random",
+      "expected_sum": "0x2CD0",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0711",
+      "a": "0xE5EE",
+      "b": "0x5183",
+      "reason": "uniform random",
+      "expected_sum": "0x3771",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0712",
+      "a": "0x2262",
+      "b": "0x06CE",
+      "reason": "uniform random",
+      "expected_sum": "0x2930",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0713",
+      "a": "0x1AEB",
+      "b": "0x644F",
+      "reason": "uniform random",
+      "expected_sum": "0x7F3A",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0714",
+      "a": "0x1784",
+      "b": "0x2B0D",
+      "reason": "uniform random",
+      "expected_sum": "0x4291",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0715",
+      "a": "0x88E6",
+      "b": "0xDC48",
+      "reason": "uniform random",
+      "expected_sum": "0x652E",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0716",
+      "a": "0x4144",
+      "b": "0x04AB",
+      "reason": "uniform random",
+      "expected_sum": "0x45EF",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0717",
+      "a": "0xF8CC",
+      "b": "0x0BD3",
+      "reason": "uniform random",
+      "expected_sum": "0x049F",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0718",
+      "a": "0xBFB9",
+      "b": "0xF884",
+      "reason": "uniform random",
+      "expected_sum": "0xB83D",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0719",
+      "a": "0x1235",
+      "b": "0xC0A9",
+      "reason": "uniform random",
+      "expected_sum": "0xD2DE",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0720",
+      "a": "0x9A19",
+      "b": "0x8554",
+      "reason": "uniform random",
+      "expected_sum": "0x1F6D",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0721",
+      "a": "0x1EA3",
+      "b": "0xBB81",
+      "reason": "uniform random",
+      "expected_sum": "0xDA24",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0722",
+      "a": "0xF6C1",
+      "b": "0xDB43",
+      "reason": "uniform random",
+      "expected_sum": "0xD204",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0723",
+      "a": "0xE7B3",
+      "b": "0x55BC",
+      "reason": "uniform random",
+      "expected_sum": "0x3D6F",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0724",
+      "a": "0xB79C",
+      "b": "0x273A",
+      "reason": "uniform random",
+      "expected_sum": "0xDED6",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0725",
+      "a": "0x4E99",
+      "b": "0xF54C",
+      "reason": "uniform random",
+      "expected_sum": "0x43E5",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0726",
+      "a": "0x7885",
+      "b": "0x3DF4",
+      "reason": "uniform random",
+      "expected_sum": "0xB679",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0727",
+      "a": "0x527F",
+      "b": "0xB78A",
+      "reason": "uniform random",
+      "expected_sum": "0x0A09",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0728",
+      "a": "0xE58A",
+      "b": "0x77FA",
+      "reason": "uniform random",
+      "expected_sum": "0x5D84",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0729",
+      "a": "0xB0C1",
+      "b": "0x3E16",
+      "reason": "uniform random",
+      "expected_sum": "0xEED7",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0730",
+      "a": "0x6668",
+      "b": "0x3D09",
+      "reason": "uniform random",
+      "expected_sum": "0xA371",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0731",
+      "a": "0x839B",
+      "b": "0xDC76",
+      "reason": "uniform random",
+      "expected_sum": "0x6011",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0732",
+      "a": "0xD933",
+      "b": "0x5007",
+      "reason": "uniform random",
+      "expected_sum": "0x293A",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0733",
+      "a": "0x6B3A",
+      "b": "0x0A91",
+      "reason": "uniform random",
+      "expected_sum": "0x75CB",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0734",
+      "a": "0x7D2C",
+      "b": "0x3FCC",
+      "reason": "uniform random",
+      "expected_sum": "0xBCF8",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0735",
+      "a": "0x987F",
+      "b": "0x2F2D",
+      "reason": "uniform random",
+      "expected_sum": "0xC7AC",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0736",
+      "a": "0x7043",
+      "b": "0x3048",
+      "reason": "uniform random",
+      "expected_sum": "0xA08B",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0737",
+      "a": "0xC4CF",
+      "b": "0x1D1C",
+      "reason": "uniform random",
+      "expected_sum": "0xE1EB",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0738",
+      "a": "0x969F",
+      "b": "0x79EF",
+      "reason": "uniform random",
+      "expected_sum": "0x108E",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0739",
+      "a": "0x972E",
+      "b": "0x61B1",
+      "reason": "uniform random",
+      "expected_sum": "0xF8DF",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0740",
+      "a": "0x7B9B",
+      "b": "0x87A8",
+      "reason": "uniform random",
+      "expected_sum": "0x0343",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0741",
+      "a": "0x042F",
+      "b": "0x7FBB",
+      "reason": "uniform random",
+      "expected_sum": "0x83EA",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0742",
+      "a": "0xF208",
+      "b": "0x37F3",
+      "reason": "uniform random",
+      "expected_sum": "0x29FB",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0743",
+      "a": "0x627D",
+      "b": "0xBAF0",
+      "reason": "uniform random",
+      "expected_sum": "0x1D6D",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0744",
+      "a": "0x08B6",
+      "b": "0x878F",
+      "reason": "uniform random",
+      "expected_sum": "0x9045",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0745",
+      "a": "0x7725",
+      "b": "0xC8DB",
+      "reason": "uniform random",
+      "expected_sum": "0x4000",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0746",
+      "a": "0x23E9",
+      "b": "0x4B6F",
+      "reason": "uniform random",
+      "expected_sum": "0x6F58",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0747",
+      "a": "0x3DB4",
+      "b": "0xDC4F",
+      "reason": "uniform random",
+      "expected_sum": "0x1A03",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0748",
+      "a": "0x8577",
+      "b": "0x505A",
+      "reason": "uniform random",
+      "expected_sum": "0xD5D1",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0749",
+      "a": "0x446E",
+      "b": "0xC459",
+      "reason": "uniform random",
+      "expected_sum": "0x08C7",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0750",
+      "a": "0x6E84",
+      "b": "0xDD17",
+      "reason": "uniform random",
+      "expected_sum": "0x4B9B",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0751",
+      "a": "0xBC3A",
+      "b": "0x9491",
+      "reason": "uniform random",
+      "expected_sum": "0x50CB",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0752",
+      "a": "0x06BB",
+      "b": "0x5A7C",
+      "reason": "uniform random",
+      "expected_sum": "0x6137",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0753",
+      "a": "0x9A2A",
+      "b": "0xDE98",
+      "reason": "uniform random",
+      "expected_sum": "0x78C2",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0754",
+      "a": "0x851F",
+      "b": "0x2A96",
+      "reason": "uniform random",
+      "expected_sum": "0xAFB5",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0755",
+      "a": "0xF403",
+      "b": "0x87C6",
+      "reason": "uniform random",
+      "expected_sum": "0x7BC9",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0756",
+      "a": "0x1F46",
+      "b": "0x9010",
+      "reason": "uniform random",
+      "expected_sum": "0xAF56",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0757",
+      "a": "0x5E55",
+      "b": "0xCE4B",
+      "reason": "uniform random",
+      "expected_sum": "0x2CA0",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0758",
+      "a": "0x3780",
+      "b": "0x9629",
+      "reason": "uniform random",
+      "expected_sum": "0xCDA9",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0759",
+      "a": "0x1373",
+      "b": "0x8DFE",
+      "reason": "uniform random",
+      "expected_sum": "0xA171",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0760",
+      "a": "0x2B89",
+      "b": "0x7510",
+      "reason": "uniform random",
+      "expected_sum": "0xA099",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0761",
+      "a": "0x67C8",
+      "b": "0xCEC8",
+      "reason": "uniform random",
+      "expected_sum": "0x3690",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0762",
+      "a": "0x1C6E",
+      "b": "0xCD3E",
+      "reason": "uniform random",
+      "expected_sum": "0xE9AC",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0763",
+      "a": "0x1B0C",
+      "b": "0xCE21",
+      "reason": "uniform random",
+      "expected_sum": "0xE92D",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0764",
+      "a": "0xFD6C",
+      "b": "0x6A79",
+      "reason": "uniform random",
+      "expected_sum": "0x67E5",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0765",
+      "a": "0x66A2",
+      "b": "0xF9F7",
+      "reason": "uniform random",
+      "expected_sum": "0x6099",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0766",
+      "a": "0x017A",
+      "b": "0x3E8B",
+      "reason": "uniform random",
+      "expected_sum": "0x4005",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0767",
+      "a": "0x3257",
+      "b": "0x0D15",
+      "reason": "uniform random",
+      "expected_sum": "0x3F6C",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0768",
+      "a": "0x433E",
+      "b": "0xC073",
+      "reason": "uniform random",
+      "expected_sum": "0x03B1",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0769",
+      "a": "0xCCE7",
+      "b": "0x2B43",
+      "reason": "uniform random",
+      "expected_sum": "0xF82A",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0770",
+      "a": "0x8654",
+      "b": "0x4432",
+      "reason": "uniform random",
+      "expected_sum": "0xCA86",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0771",
+      "a": "0xE983",
+      "b": "0x5FCE",
+      "reason": "uniform random",
+      "expected_sum": "0x4951",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0772",
+      "a": "0x15A5",
+      "b": "0x415E",
+      "reason": "uniform random",
+      "expected_sum": "0x5703",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0773",
+      "a": "0x2AE9",
+      "b": "0xEFCD",
+      "reason": "uniform random",
+      "expected_sum": "0x1AB6",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0774",
+      "a": "0xE958",
+      "b": "0x094D",
+      "reason": "uniform random",
+      "expected_sum": "0xF2A5",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0775",
+      "a": "0x37F3",
+      "b": "0xB4E6",
+      "reason": "uniform random",
+      "expected_sum": "0xECD9",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0776",
+      "a": "0xD797",
+      "b": "0xA181",
+      "reason": "uniform random",
+      "expected_sum": "0x7918",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0777",
+      "a": "0xCD96",
+      "b": "0xB66E",
+      "reason": "uniform random",
+      "expected_sum": "0x8404",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0778",
+      "a": "0x8FF5",
+      "b": "0x1D9D",
+      "reason": "uniform random",
+      "expected_sum": "0xAD92",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0779",
+      "a": "0xE63E",
+      "b": "0x7288",
+      "reason": "uniform random",
+      "expected_sum": "0x58C6",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0780",
+      "a": "0x8CB9",
+      "b": "0xAAC1",
+      "reason": "uniform random",
+      "expected_sum": "0x377A",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0781",
+      "a": "0x091B",
+      "b": "0x5B0D",
+      "reason": "uniform random",
+      "expected_sum": "0x6428",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0782",
+      "a": "0xF5BD",
+      "b": "0xE1F7",
+      "reason": "uniform random",
+      "expected_sum": "0xD7B4",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0783",
+      "a": "0xFA94",
+      "b": "0xF621",
+      "reason": "uniform random",
+      "expected_sum": "0xF0B5",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0784",
+      "a": "0xB1A1",
+      "b": "0x778B",
+      "reason": "uniform random",
+      "expected_sum": "0x292C",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0785",
+      "a": "0xD744",
+      "b": "0xF301",
+      "reason": "uniform random",
+      "expected_sum": "0xCA45",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0786",
+      "a": "0x83F7",
+      "b": "0xA167",
+      "reason": "uniform random",
+      "expected_sum": "0x255E",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0787",
+      "a": "0xEF19",
+      "b": "0x08DF",
+      "reason": "uniform random",
+      "expected_sum": "0xF7F8",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0788",
+      "a": "0xF4FC",
+      "b": "0xEE79",
+      "reason": "uniform random",
+      "expected_sum": "0xE375",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0789",
+      "a": "0xE6F1",
+      "b": "0xDBF1",
+      "reason": "uniform random",
+      "expected_sum": "0xC2E2",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0790",
+      "a": "0xF7A8",
+      "b": "0x30A4",
+      "reason": "uniform random",
+      "expected_sum": "0x284C",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0791",
+      "a": "0xA682",
+      "b": "0xA6B5",
+      "reason": "uniform random",
+      "expected_sum": "0x4D37",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0792",
+      "a": "0xF894",
+      "b": "0x7B40",
+      "reason": "uniform random",
+      "expected_sum": "0x73D4",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0793",
+      "a": "0x0C09",
+      "b": "0x4A93",
+      "reason": "uniform random",
+      "expected_sum": "0x569C",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0794",
+      "a": "0x1751",
+      "b": "0x2B18",
+      "reason": "uniform random",
+      "expected_sum": "0x4269",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0795",
+      "a": "0xA6E0",
+      "b": "0x10C5",
+      "reason": "uniform random",
+      "expected_sum": "0xB7A5",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0796",
+      "a": "0x4774",
+      "b": "0x3460",
+      "reason": "uniform random",
+      "expected_sum": "0x7BD4",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0797",
+      "a": "0x01DE",
+      "b": "0x4972",
+      "reason": "uniform random",
+      "expected_sum": "0x4B50",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0798",
+      "a": "0x9E24",
+      "b": "0xA577",
+      "reason": "uniform random",
+      "expected_sum": "0x439B",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0799",
+      "a": "0x0B29",
+      "b": "0x78AC",
+      "reason": "uniform random",
+      "expected_sum": "0x83D5",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0800",
+      "a": "0xECBF",
+      "b": "0x4264",
+      "reason": "uniform random",
+      "expected_sum": "0x2F23",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0801",
+      "a": "0x1241",
+      "b": "0xE2B7",
+      "reason": "uniform random",
+      "expected_sum": "0xF4F8",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0802",
+      "a": "0xB361",
+      "b": "0xBA4B",
+      "reason": "uniform random",
+      "expected_sum": "0x6DAC",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0803",
+      "a": "0x8BE9",
+      "b": "0x2AE7",
+      "reason": "uniform random",
+      "expected_sum": "0xB6D0",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0804",
+      "a": "0x8C25",
+      "b": "0xA2BC",
+      "reason": "uniform random",
+      "expected_sum": "0x2EE1",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0805",
+      "a": "0x8446",
+      "b": "0x956E",
+      "reason": "uniform random",
+      "expected_sum": "0x19B4",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0806",
+      "a": "0x8A4B",
+      "b": "0x3CEC",
+      "reason": "uniform random",
+      "expected_sum": "0xC737",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0807",
+      "a": "0x7EC9",
+      "b": "0xD1F9",
+      "reason": "uniform random",
+      "expected_sum": "0x50C2",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0808",
+      "a": "0x0DA0",
+      "b": "0x8AAA",
+      "reason": "uniform random",
+      "expected_sum": "0x984A",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0809",
+      "a": "0x5A1D",
+      "b": "0x3A71",
+      "reason": "uniform random",
+      "expected_sum": "0x948E",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0810",
+      "a": "0x8969",
+      "b": "0x649A",
+      "reason": "uniform random",
+      "expected_sum": "0xEE03",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0811",
+      "a": "0x76CA",
+      "b": "0x1663",
+      "reason": "uniform random",
+      "expected_sum": "0x8D2D",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0812",
+      "a": "0x3E06",
+      "b": "0x080C",
+      "reason": "uniform random",
+      "expected_sum": "0x4612",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0813",
+      "a": "0x03DF",
+      "b": "0x69DB",
+      "reason": "uniform random",
+      "expected_sum": "0x6DBA",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0814",
+      "a": "0x62C6",
+      "b": "0x8E4E",
+      "reason": "uniform random",
+      "expected_sum": "0xF114",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0815",
+      "a": "0x16E1",
+      "b": "0x70EE",
+      "reason": "uniform random",
+      "expected_sum": "0x87CF",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0816",
+      "a": "0xACC4",
+      "b": "0x9F5E",
+      "reason": "uniform random",
+      "expected_sum": "0x4C22",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0817",
+      "a": "0x2DB0",
+      "b": "0x2BEC",
+      "reason": "uniform random",
+      "expected_sum": "0x599C",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0818",
+      "a": "0x3CA4",
+      "b": "0x2A22",
+      "reason": "uniform random",
+      "expected_sum": "0x66C6",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0819",
+      "a": "0x8F26",
+      "b": "0x3309",
+      "reason": "uniform random",
+      "expected_sum": "0xC22F",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0820",
+      "a": "0x813D",
+      "b": "0xC19E",
+      "reason": "uniform random",
+      "expected_sum": "0x42DB",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0821",
+      "a": "0x564B",
+      "b": "0x665B",
+      "reason": "uniform random",
+      "expected_sum": "0xBCA6",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0822",
+      "a": "0x4767",
+      "b": "0xFBCB",
+      "reason": "uniform random",
+      "expected_sum": "0x4332",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0823",
+      "a": "0xA569",
+      "b": "0xA7D3",
+      "reason": "uniform random",
+      "expected_sum": "0x4D3C",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0824",
+      "a": "0x2B3E",
+      "b": "0x77D6",
+      "reason": "uniform random",
+      "expected_sum": "0xA314",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0825",
+      "a": "0x17A8",
+      "b": "0x04D9",
+      "reason": "uniform random",
+      "expected_sum": "0x1C81",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0826",
+      "a": "0x5826",
+      "b": "0x1306",
+      "reason": "uniform random",
+      "expected_sum": "0x6B2C",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0827",
+      "a": "0xBF71",
+      "b": "0xC0BC",
+      "reason": "uniform random",
+      "expected_sum": "0x802D",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0828",
+      "a": "0x215A",
+      "b": "0xFB20",
+      "reason": "uniform random",
+      "expected_sum": "0x1C7A",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0829",
+      "a": "0xF0B5",
+      "b": "0x911F",
+      "reason": "uniform random",
+      "expected_sum": "0x81D4",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0830",
+      "a": "0xDCD8",
+      "b": "0x844E",
+      "reason": "uniform random",
+      "expected_sum": "0x6126",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0831",
+      "a": "0xC769",
+      "b": "0x3E42",
+      "reason": "uniform random",
+      "expected_sum": "0x05AB",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0832",
+      "a": "0xD2A0",
+      "b": "0xD16D",
+      "reason": "uniform random",
+      "expected_sum": "0xA40D",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0833",
+      "a": "0x796F",
+      "b": "0xDEDD",
+      "reason": "uniform random",
+      "expected_sum": "0x584C",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0834",
+      "a": "0xB185",
+      "b": "0x2623",
+      "reason": "uniform random",
+      "expected_sum": "0xD7A8",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0835",
+      "a": "0xAFCC",
+      "b": "0xCC84",
+      "reason": "uniform random",
+      "expected_sum": "0x7C50",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0836",
+      "a": "0x5288",
+      "b": "0x2CFB",
+      "reason": "uniform random",
+      "expected_sum": "0x7F83",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0837",
+      "a": "0x7EB6",
+      "b": "0x8CD4",
+      "reason": "uniform random",
+      "expected_sum": "0x0B8A",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0838",
+      "a": "0x1D88",
+      "b": "0x2380",
+      "reason": "uniform random",
+      "expected_sum": "0x4108",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0839",
+      "a": "0x0062",
+      "b": "0xD07C",
+      "reason": "uniform random",
+      "expected_sum": "0xD0DE",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0840",
+      "a": "0x6129",
+      "b": "0x16EF",
+      "reason": "uniform random",
+      "expected_sum": "0x7818",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0841",
+      "a": "0xF73E",
+      "b": "0xB2AE",
+      "reason": "uniform random",
+      "expected_sum": "0xA9EC",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0842",
+      "a": "0x7F7E",
+      "b": "0xA117",
+      "reason": "uniform random",
+      "expected_sum": "0x2095",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0843",
+      "a": "0x6B2B",
+      "b": "0xABBB",
+      "reason": "uniform random",
+      "expected_sum": "0x16E6",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0844",
+      "a": "0x9116",
+      "b": "0x56AF",
+      "reason": "uniform random",
+      "expected_sum": "0xE7C5",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0845",
+      "a": "0x8326",
+      "b": "0xF14E",
+      "reason": "uniform random",
+      "expected_sum": "0x7474",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0846",
+      "a": "0x5B20",
+      "b": "0x154D",
+      "reason": "uniform random",
+      "expected_sum": "0x706D",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0847",
+      "a": "0xBE19",
+      "b": "0xAE80",
+      "reason": "uniform random",
+      "expected_sum": "0x6C99",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0848",
+      "a": "0x975C",
+      "b": "0x0561",
+      "reason": "uniform random",
+      "expected_sum": "0x9CBD",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0849",
+      "a": "0xA679",
+      "b": "0x4096",
+      "reason": "uniform random",
+      "expected_sum": "0xE70F",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0850",
+      "a": "0x3CED",
+      "b": "0x1D96",
+      "reason": "uniform random",
+      "expected_sum": "0x5A83",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0851",
+      "a": "0x6092",
+      "b": "0xE0AE",
+      "reason": "uniform random",
+      "expected_sum": "0x4140",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0852",
+      "a": "0x3EA8",
+      "b": "0xF181",
+      "reason": "uniform random",
+      "expected_sum": "0x3029",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0853",
+      "a": "0x4DC1",
+      "b": "0x983B",
+      "reason": "uniform random",
+      "expected_sum": "0xE5FC",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0854",
+      "a": "0xACEB",
+      "b": "0x9385",
+      "reason": "uniform random",
+      "expected_sum": "0x4070",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0855",
+      "a": "0xAE1E",
+      "b": "0xFE6D",
+      "reason": "uniform random",
+      "expected_sum": "0xAC8B",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0856",
+      "a": "0x9101",
+      "b": "0x2DFC",
+      "reason": "uniform random",
+      "expected_sum": "0xBEFD",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0857",
+      "a": "0x4E8F",
+      "b": "0xBF1C",
+      "reason": "uniform random",
+      "expected_sum": "0x0DAB",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0858",
+      "a": "0x8800",
+      "b": "0x02AF",
+      "reason": "uniform random",
+      "expected_sum": "0x8AAF",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0859",
+      "a": "0xF8F1",
+      "b": "0x074F",
+      "reason": "uniform random",
+      "expected_sum": "0x0040",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0860",
+      "a": "0x57B1",
+      "b": "0xEB95",
+      "reason": "uniform random",
+      "expected_sum": "0x4346",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0861",
+      "a": "0xBC7A",
+      "b": "0x2CEE",
+      "reason": "uniform random",
+      "expected_sum": "0xE968",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0862",
+      "a": "0xB6E5",
+      "b": "0x754B",
+      "reason": "uniform random",
+      "expected_sum": "0x2C30",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0863",
+      "a": "0x9704",
+      "b": "0x18DA",
+      "reason": "uniform random",
+      "expected_sum": "0xAFDE",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0864",
+      "a": "0x3E1E",
+      "b": "0xAA1B",
+      "reason": "uniform random",
+      "expected_sum": "0xE839",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0865",
+      "a": "0x78B1",
+      "b": "0xC020",
+      "reason": "uniform random",
+      "expected_sum": "0x38D1",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0866",
+      "a": "0xF11E",
+      "b": "0x28BD",
+      "reason": "uniform random",
+      "expected_sum": "0x19DB",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0867",
+      "a": "0x9B78",
+      "b": "0xF45A",
+      "reason": "uniform random",
+      "expected_sum": "0x8FD2",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0868",
+      "a": "0x80AB",
+      "b": "0xEEC8",
+      "reason": "uniform random",
+      "expected_sum": "0x6F73",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0869",
+      "a": "0xA981",
+      "b": "0x7A65",
+      "reason": "uniform random",
+      "expected_sum": "0x23E6",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0870",
+      "a": "0x1CF6",
+      "b": "0x1148",
+      "reason": "uniform random",
+      "expected_sum": "0x2E3E",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0871",
+      "a": "0x208E",
+      "b": "0x0104",
+      "reason": "uniform random",
+      "expected_sum": "0x2192",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0872",
+      "a": "0x9CED",
+      "b": "0x8707",
+      "reason": "uniform random",
+      "expected_sum": "0x23F4",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0873",
+      "a": "0x4FA3",
+      "b": "0x25CB",
+      "reason": "uniform random",
+      "expected_sum": "0x756E",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0874",
+      "a": "0x685F",
+      "b": "0xF0B6",
+      "reason": "uniform random",
+      "expected_sum": "0x5915",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0875",
+      "a": "0x4086",
+      "b": "0x0531",
+      "reason": "uniform random",
+      "expected_sum": "0x45B7",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0876",
+      "a": "0x71BE",
+      "b": "0x9BC7",
+      "reason": "uniform random",
+      "expected_sum": "0x0D85",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0877",
+      "a": "0x4BA5",
+      "b": "0xF2CA",
+      "reason": "uniform random",
+      "expected_sum": "0x3E6F",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0878",
+      "a": "0x268B",
+      "b": "0x6192",
+      "reason": "uniform random",
+      "expected_sum": "0x881D",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0879",
+      "a": "0xA22E",
+      "b": "0xA017",
+      "reason": "uniform random",
+      "expected_sum": "0x4245",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0880",
+      "a": "0x0148",
+      "b": "0x71AF",
+      "reason": "uniform random",
+      "expected_sum": "0x72F7",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0881",
+      "a": "0x9656",
+      "b": "0x1F19",
+      "reason": "uniform random",
+      "expected_sum": "0xB56F",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0882",
+      "a": "0x18A2",
+      "b": "0x3A38",
+      "reason": "uniform random",
+      "expected_sum": "0x52DA",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0883",
+      "a": "0xD4FA",
+      "b": "0x5323",
+      "reason": "uniform random",
+      "expected_sum": "0x281D",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0884",
+      "a": "0x719F",
+      "b": "0xCF49",
+      "reason": "uniform random",
+      "expected_sum": "0x40E8",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0885",
+      "a": "0x1179",
+      "b": "0xD884",
+      "reason": "uniform random",
+      "expected_sum": "0xE9FD",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0886",
+      "a": "0x629C",
+      "b": "0xF409",
+      "reason": "uniform random",
+      "expected_sum": "0x56A5",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0887",
+      "a": "0x4611",
+      "b": "0x7053",
+      "reason": "uniform random",
+      "expected_sum": "0xB664",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0888",
+      "a": "0xC4F2",
+      "b": "0x71AA",
+      "reason": "uniform random",
+      "expected_sum": "0x369C",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0889",
+      "a": "0xBA58",
+      "b": "0xF0B2",
+      "reason": "uniform random",
+      "expected_sum": "0xAB0A",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0890",
+      "a": "0xD4B2",
+      "b": "0x4C22",
+      "reason": "uniform random",
+      "expected_sum": "0x20D4",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0891",
+      "a": "0x403B",
+      "b": "0x7229",
+      "reason": "uniform random",
+      "expected_sum": "0xB264",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0892",
+      "a": "0xBD58",
+      "b": "0x9F3F",
+      "reason": "uniform random",
+      "expected_sum": "0x5C97",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0893",
+      "a": "0x6912",
+      "b": "0x7831",
+      "reason": "uniform random",
+      "expected_sum": "0xE143",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0894",
+      "a": "0x4BE3",
+      "b": "0xDC29",
+      "reason": "uniform random",
+      "expected_sum": "0x280C",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0895",
+      "a": "0x502A",
+      "b": "0xD16D",
+      "reason": "uniform random",
+      "expected_sum": "0x2197",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0896",
+      "a": "0x2B0C",
+      "b": "0x1A06",
+      "reason": "uniform random",
+      "expected_sum": "0x4512",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0897",
+      "a": "0x9CC6",
+      "b": "0x8C44",
+      "reason": "uniform random",
+      "expected_sum": "0x290A",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0898",
+      "a": "0x07D7",
+      "b": "0x345F",
+      "reason": "uniform random",
+      "expected_sum": "0x3C36",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0899",
+      "a": "0x369C",
+      "b": "0xFD2A",
+      "reason": "uniform random",
+      "expected_sum": "0x33C6",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0900",
+      "a": "0xB2F5",
+      "b": "0x4B62",
+      "reason": "uniform random",
+      "expected_sum": "0xFE57",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0901",
+      "a": "0xB66B",
+      "b": "0xFA8C",
+      "reason": "uniform random",
+      "expected_sum": "0xB0F7",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0902",
+      "a": "0xC28B",
+      "b": "0xFEC2",
+      "reason": "uniform random",
+      "expected_sum": "0xC14D",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0903",
+      "a": "0x6743",
+      "b": "0x398F",
+      "reason": "uniform random",
+      "expected_sum": "0xA0D2",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0904",
+      "a": "0xDE1C",
+      "b": "0xB13C",
+      "reason": "uniform random",
+      "expected_sum": "0x8F58",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0905",
+      "a": "0xAA29",
+      "b": "0x534F",
+      "reason": "uniform random",
+      "expected_sum": "0xFD78",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0906",
+      "a": "0x2A76",
+      "b": "0xCCD2",
+      "reason": "uniform random",
+      "expected_sum": "0xF748",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0907",
+      "a": "0x19FC",
+      "b": "0x3AD7",
+      "reason": "uniform random",
+      "expected_sum": "0x54D3",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0908",
+      "a": "0x6299",
+      "b": "0x20E2",
+      "reason": "uniform random",
+      "expected_sum": "0x837B",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0909",
+      "a": "0x99FF",
+      "b": "0x55D2",
+      "reason": "uniform random",
+      "expected_sum": "0xEFD1",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0910",
+      "a": "0xA500",
+      "b": "0x8957",
+      "reason": "uniform random",
+      "expected_sum": "0x2E57",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0911",
+      "a": "0x6504",
+      "b": "0x3529",
+      "reason": "uniform random",
+      "expected_sum": "0x9A2D",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0912",
+      "a": "0x9DCD",
+      "b": "0x8C90",
+      "reason": "uniform random",
+      "expected_sum": "0x2A5D",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0913",
+      "a": "0x4D89",
+      "b": "0xE977",
+      "reason": "uniform random",
+      "expected_sum": "0x3700",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0914",
+      "a": "0x8AFD",
+      "b": "0x89C9",
+      "reason": "uniform random",
+      "expected_sum": "0x14C6",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0915",
+      "a": "0xF885",
+      "b": "0x60C7",
+      "reason": "uniform random",
+      "expected_sum": "0x594C",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0916",
+      "a": "0xB190",
+      "b": "0x437E",
+      "reason": "uniform random",
+      "expected_sum": "0xF50E",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0917",
+      "a": "0x58FE",
+      "b": "0xDD9A",
+      "reason": "uniform random",
+      "expected_sum": "0x3698",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0918",
+      "a": "0xEC14",
+      "b": "0x73C0",
+      "reason": "uniform random",
+      "expected_sum": "0x5FD4",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0919",
+      "a": "0x3E18",
+      "b": "0x2CF5",
+      "reason": "uniform random",
+      "expected_sum": "0x6B0D",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0920",
+      "a": "0x8238",
+      "b": "0x4D51",
+      "reason": "uniform random",
+      "expected_sum": "0xCF89",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0921",
+      "a": "0x0996",
+      "b": "0xBC24",
+      "reason": "uniform random",
+      "expected_sum": "0xC5BA",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0922",
+      "a": "0x9F06",
+      "b": "0xD324",
+      "reason": "uniform random",
+      "expected_sum": "0x722A",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0923",
+      "a": "0x3205",
+      "b": "0x4CE0",
+      "reason": "uniform random",
+      "expected_sum": "0x7EE5",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0924",
+      "a": "0x2B7A",
+      "b": "0xD904",
+      "reason": "uniform random",
+      "expected_sum": "0x047E",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0925",
+      "a": "0x6E35",
+      "b": "0xAB8E",
+      "reason": "uniform random",
+      "expected_sum": "0x19C3",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0926",
+      "a": "0x9499",
+      "b": "0x2002",
+      "reason": "uniform random",
+      "expected_sum": "0xB49B",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0927",
+      "a": "0x71E0",
+      "b": "0xFC9A",
+      "reason": "uniform random",
+      "expected_sum": "0x6E7A",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0928",
+      "a": "0x600A",
+      "b": "0xA2E8",
+      "reason": "uniform random",
+      "expected_sum": "0x02F2",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0929",
+      "a": "0x7F34",
+      "b": "0xAE50",
+      "reason": "uniform random",
+      "expected_sum": "0x2D84",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0930",
+      "a": "0x0F26",
+      "b": "0x9CA1",
+      "reason": "uniform random",
+      "expected_sum": "0xABC7",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0931",
+      "a": "0x4E9F",
+      "b": "0xBCE6",
+      "reason": "uniform random",
+      "expected_sum": "0x0B85",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0932",
+      "a": "0x0941",
+      "b": "0xCCB4",
+      "reason": "uniform random",
+      "expected_sum": "0xD5F5",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0933",
+      "a": "0x98BC",
+      "b": "0x838A",
+      "reason": "uniform random",
+      "expected_sum": "0x1C46",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0934",
+      "a": "0x5662",
+      "b": "0x8FD0",
+      "reason": "uniform random",
+      "expected_sum": "0xE632",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0935",
+      "a": "0x4C46",
+      "b": "0xD61F",
+      "reason": "uniform random",
+      "expected_sum": "0x2265",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0936",
+      "a": "0x69FD",
+      "b": "0x39CF",
+      "reason": "uniform random",
+      "expected_sum": "0xA3CC",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0937",
+      "a": "0xFBE8",
+      "b": "0xB0F0",
+      "reason": "uniform random",
+      "expected_sum": "0xACD8",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0938",
+      "a": "0xA122",
+      "b": "0xE1C1",
+      "reason": "uniform random",
+      "expected_sum": "0x82E3",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0939",
+      "a": "0x88ED",
+      "b": "0xE1BF",
+      "reason": "uniform random",
+      "expected_sum": "0x6AAC",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0940",
+      "a": "0xD453",
+      "b": "0xF29C",
+      "reason": "uniform random",
+      "expected_sum": "0xC6EF",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0941",
+      "a": "0xF248",
+      "b": "0x82C8",
+      "reason": "uniform random",
+      "expected_sum": "0x7510",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0942",
+      "a": "0x491B",
+      "b": "0xCD12",
+      "reason": "uniform random",
+      "expected_sum": "0x162D",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0943",
+      "a": "0xAA32",
+      "b": "0xD4C0",
+      "reason": "uniform random",
+      "expected_sum": "0x7EF2",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0944",
+      "a": "0xF4F0",
+      "b": "0x9D40",
+      "reason": "uniform random",
+      "expected_sum": "0x9230",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0945",
+      "a": "0x818A",
+      "b": "0x59A4",
+      "reason": "uniform random",
+      "expected_sum": "0xDB2E",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0946",
+      "a": "0xD4E8",
+      "b": "0xFD70",
+      "reason": "uniform random",
+      "expected_sum": "0xD258",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0947",
+      "a": "0x59C9",
+      "b": "0xC051",
+      "reason": "uniform random",
+      "expected_sum": "0x1A1A",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0948",
+      "a": "0x63B8",
+      "b": "0x8697",
+      "reason": "uniform random",
+      "expected_sum": "0xEA4F",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0949",
+      "a": "0x3876",
+      "b": "0x0374",
+      "reason": "uniform random",
+      "expected_sum": "0x3BEA",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0950",
+      "a": "0x6BD8",
+      "b": "0x8693",
+      "reason": "uniform random",
+      "expected_sum": "0xF26B",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0951",
+      "a": "0x6DE4",
+      "b": "0x632D",
+      "reason": "uniform random",
+      "expected_sum": "0xD111",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0952",
+      "a": "0x9F70",
+      "b": "0xE46C",
+      "reason": "uniform random",
+      "expected_sum": "0x83DC",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0953",
+      "a": "0xE8D8",
+      "b": "0x5D3C",
+      "reason": "uniform random",
+      "expected_sum": "0x4614",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0954",
+      "a": "0xDAA8",
+      "b": "0xF1F6",
+      "reason": "uniform random",
+      "expected_sum": "0xCC9E",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0955",
+      "a": "0xCCE3",
+      "b": "0x3E77",
+      "reason": "uniform random",
+      "expected_sum": "0x0B5A",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0956",
+      "a": "0x8F28",
+      "b": "0x95A8",
+      "reason": "uniform random",
+      "expected_sum": "0x24D0",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0957",
+      "a": "0x60BE",
+      "b": "0x5B31",
+      "reason": "uniform random",
+      "expected_sum": "0xBBEF",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0958",
+      "a": "0xDD14",
+      "b": "0xBE3B",
+      "reason": "uniform random",
+      "expected_sum": "0x9B4F",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0959",
+      "a": "0xDD72",
+      "b": "0xDF22",
+      "reason": "uniform random",
+      "expected_sum": "0xBC94",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0960",
+      "a": "0x0775",
+      "b": "0x1B63",
+      "reason": "uniform random",
+      "expected_sum": "0x22D8",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0961",
+      "a": "0x3C72",
+      "b": "0x371E",
+      "reason": "uniform random",
+      "expected_sum": "0x7390",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0962",
+      "a": "0x2CC1",
+      "b": "0x7D93",
+      "reason": "uniform random",
+      "expected_sum": "0xAA54",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0963",
+      "a": "0x9E26",
+      "b": "0x64C2",
+      "reason": "uniform random",
+      "expected_sum": "0x02E8",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0964",
+      "a": "0x790E",
+      "b": "0xFF5C",
+      "reason": "uniform random",
+      "expected_sum": "0x786A",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0965",
+      "a": "0xD065",
+      "b": "0x2844",
+      "reason": "uniform random",
+      "expected_sum": "0xF8A9",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0966",
+      "a": "0x6F79",
+      "b": "0x8357",
+      "reason": "uniform random",
+      "expected_sum": "0xF2D0",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0967",
+      "a": "0x3083",
+      "b": "0x5FBE",
+      "reason": "uniform random",
+      "expected_sum": "0x9041",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0968",
+      "a": "0x07F4",
+      "b": "0x8B9B",
+      "reason": "uniform random",
+      "expected_sum": "0x938F",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0969",
+      "a": "0x15A6",
+      "b": "0xFB59",
+      "reason": "uniform random",
+      "expected_sum": "0x10FF",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0970",
+      "a": "0x19FB",
+      "b": "0x1DEE",
+      "reason": "uniform random",
+      "expected_sum": "0x37E9",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0971",
+      "a": "0x37A4",
+      "b": "0x65C5",
+      "reason": "uniform random",
+      "expected_sum": "0x9D69",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0972",
+      "a": "0x1F85",
+      "b": "0x7515",
+      "reason": "uniform random",
+      "expected_sum": "0x949A",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0973",
+      "a": "0x99FB",
+      "b": "0x58D5",
+      "reason": "uniform random",
+      "expected_sum": "0xF2D0",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0974",
+      "a": "0xA2CB",
+      "b": "0x8413",
+      "reason": "uniform random",
+      "expected_sum": "0x26DE",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0975",
+      "a": "0xFE59",
+      "b": "0xE1A8",
+      "reason": "uniform random",
+      "expected_sum": "0xE001",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0976",
+      "a": "0xA052",
+      "b": "0x1935",
+      "reason": "uniform random",
+      "expected_sum": "0xB987",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0977",
+      "a": "0x6A96",
+      "b": "0x3C29",
+      "reason": "uniform random",
+      "expected_sum": "0xA6BF",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0978",
+      "a": "0x5239",
+      "b": "0x4F83",
+      "reason": "uniform random",
+      "expected_sum": "0xA1BC",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0979",
+      "a": "0xE5C1",
+      "b": "0x00E1",
+      "reason": "uniform random",
+      "expected_sum": "0xE6A2",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0980",
+      "a": "0x18C2",
+      "b": "0xE3F8",
+      "reason": "uniform random",
+      "expected_sum": "0xFCBA",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0981",
+      "a": "0x10FA",
+      "b": "0xC302",
+      "reason": "uniform random",
+      "expected_sum": "0xD3FC",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0982",
+      "a": "0x577D",
+      "b": "0xA8AC",
+      "reason": "uniform random",
+      "expected_sum": "0x0029",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0983",
+      "a": "0x2693",
+      "b": "0x75FF",
+      "reason": "uniform random",
+      "expected_sum": "0x9C92",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0984",
+      "a": "0xA099",
+      "b": "0x69F3",
+      "reason": "uniform random",
+      "expected_sum": "0x0A8C",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0985",
+      "a": "0x197B",
+      "b": "0xA4C5",
+      "reason": "uniform random",
+      "expected_sum": "0xBE40",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0986",
+      "a": "0x1B00",
+      "b": "0xD3A4",
+      "reason": "uniform random",
+      "expected_sum": "0xEEA4",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0987",
+      "a": "0xD180",
+      "b": "0x30D0",
+      "reason": "uniform random",
+      "expected_sum": "0x0250",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0988",
+      "a": "0xDFCA",
+      "b": "0xCC3A",
+      "reason": "uniform random",
+      "expected_sum": "0xAC04",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0989",
+      "a": "0x8DF0",
+      "b": "0xDC1F",
+      "reason": "uniform random",
+      "expected_sum": "0x6A0F",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0990",
+      "a": "0x7C57",
+      "b": "0x5744",
+      "reason": "uniform random",
+      "expected_sum": "0xD39B",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0991",
+      "a": "0x982D",
+      "b": "0x2E5D",
+      "reason": "uniform random",
+      "expected_sum": "0xC68A",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0992",
+      "a": "0x1FE6",
+      "b": "0x162B",
+      "reason": "uniform random",
+      "expected_sum": "0x3611",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0993",
+      "a": "0x58AF",
+      "b": "0x3C98",
+      "reason": "uniform random",
+      "expected_sum": "0x9547",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0994",
+      "a": "0x263E",
+      "b": "0x7180",
+      "reason": "uniform random",
+      "expected_sum": "0x97BE",
+      "expected_cout": 0
+    },
+    {
+      "id": "R0995",
+      "a": "0x775C",
+      "b": "0xF354",
+      "reason": "uniform random",
+      "expected_sum": "0x6AB0",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0996",
+      "a": "0xDAD5",
+      "b": "0xEA74",
+      "reason": "uniform random",
+      "expected_sum": "0xC549",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0997",
+      "a": "0x197C",
+      "b": "0xEB0C",
+      "reason": "uniform random",
+      "expected_sum": "0x0488",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0998",
+      "a": "0xFF7F",
+      "b": "0x8CFD",
+      "reason": "uniform random",
+      "expected_sum": "0x8C7C",
+      "expected_cout": 1
+    },
+    {
+      "id": "R0999",
+      "a": "0xCBB0",
+      "b": "0xFB4A",
+      "reason": "uniform random",
+      "expected_sum": "0xC6FA",
+      "expected_cout": 1
+    }
+  ]
+}
