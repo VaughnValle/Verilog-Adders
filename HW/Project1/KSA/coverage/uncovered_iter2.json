@@ -1,0 +1,49 @@
+{
+  "toggle": [
+    {
+      "instance": "adder16_tb_stimulus.dut",
+      "module": "KSA16",
+      "signal": "cin",
+      "never_rose_bits": [
+        0
+      ],
+      "never_fell_bits": [
+        0
+      ]
+    },
+    {
+      "instance": "adder16_tb_stimulus.dut.tr0",
+      "module": "Triangle",
+      "signal": "CiPrev",
+      "never_rose_bits": [
+        0
+      ],
+      "never_fell_bits": [
+        0
+      ]
+    }
+  ],
+  "comb": [
+    {
+      "instance": "adder16_tb_stimulus.dut.tr0",
+      "module": "Triangle",
+      "line": 18,
+      "expr": "assign Si = Pi ^ CiPrev",
+      "subexpr": 1,
+      "hit": 2,
+      "total": 4,
+      "operator_row": "^^^^^^^^^^^^^ - ^",
+      "columns": [
+        "00",
+        "01",
+        "10",
+        "11"
+      ],
+      "missed": [
+        "01",
+        "11"
+      ]
+    }
+  ],
+  "line": []
+}

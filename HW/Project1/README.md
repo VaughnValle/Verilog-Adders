@@ -51,6 +51,7 @@ python3 scripts/flow.py smoke-tb A                # fixed smoke TB (already gene
 python3 scripts/flow.py rtl A                     # Phase III generate/compile/smoke/repair (<=5 iters)
 python3 scripts/flow.py audit A                   # automated part of the architecture audit
 python3 scripts/structure_check.py A              # spec-conformance check (also run inside `rtl`)
+python3 scripts/funccov.py CSkipA <patterns.json> # CSkipA near-skip functional coverage (also run inside `cov`)
 
 # Spec-precision experiment (separate; never touches final_adder16.v)
 python3 scripts/make_prose_spec.py A              # strip code blocks + tables from spec v1
@@ -58,6 +59,7 @@ python3 scripts/flow.py rtl A --spec experiments/prose_only/adder16_spec_prose_o
 python3 scripts/flow.py patterns A                # Phase IV initial LLM patterns
 python3 scripts/flow.py cov A --iter 0            # Phase V baseline coverage
 python3 scripts/flow.py refine A --iter 1         # Phase V coverage-guided round 1 (repeat 2..5)
+python3 scripts/coverage_table.py A               # coverage_history.md table for the report
 python3 scripts/flow.py golden A                  # Phase VI golden labels + final self-checking TB
 python3 scripts/flow.py stress A --n 1000 --seed 2026
 python3 scripts/flow.py bug A --buggy bug_experiment/buggy_adder16.v   # Phase VII

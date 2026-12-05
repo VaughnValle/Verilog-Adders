@@ -2,5 +2,8 @@
   "name": "CSkipA",
   "top": "CSkipA16",
   "width": 16,
-  "source_files": ["Carry Skip Adder/CSkipA8.v"]
+  "source_files": [
+    "Carry Skip Adder/CSkipA8.v"
+  ],
+  "functional_coverage": "cskipa_nearskip"
 }

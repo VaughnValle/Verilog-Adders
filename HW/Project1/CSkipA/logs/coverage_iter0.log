@@ -1,0 +1,68 @@
+$ (cd CSkipA; iverilog -g2012 -Wall -s adder16_tb_stimulus -o build/adder16.vvp final_adder16.v testbench/adder16_tb_stimulus.v)
+warning: Some design elements have no explicit time unit and/or
+       : time precision. This may cause confusing timing results.
+       : Affected design elements are:
+       :   -- module CSkipA16 declared here: final_adder16.v:35
+       :   -- module FA declared here: final_adder16.v:1
+       :   -- module RCA4 declared here: final_adder16.v:26
+       :   -- module SkipLogic declared here: final_adder16.v:11
+[exit 0]
+
+$ (cd CSkipA; vvp build/adder16.vvp)
+VCD info: dumpfile build/adder16.vcd opened for output.
+STIMULUS DONE: 23 patterns applied
+testbench/adder16_tb_stimulus.v:39: $finish called at 240000 (1ps)
+[exit 0]
+
+$ (cd CSkipA; sh -c 'grep -v '"'"'^\$comment'"'"' build/adder16.vcd > build/adder16_cov.vcd')
+[exit 0]
+
+$ (cd CSkipA; covered score -t CSkipA16 -i adder16_tb_stimulus.dut -v final_adder16.v -vcd build/adder16_cov.vcd -o build/adder16.cdd)
+
+Covered covered-20090802 -- Verilog Code Coverage Utility
+Written by Trevor Williams  (phase1geo@gmail.com)
+Copyright 2006-2010
+Freely distributable under the GPL license
+
+Reading design...
+Parsing file 'final_adder16.v'
+Parsing file 'final_adder16.v'
+Parsing file 'final_adder16.v'
+
+Checking for race conditions...
+
+Scoring VCD dumpfile build/adder16_cov.vcd...
+
+***  Scoring completed successfully!  ***
+
+Dynamic memory allocated:   556269 bytes
+
+[exit 0]
+
+$ (cd CSkipA; covered report -m ltc -d s -o coverage/coverage_summary_iter0.rpt build/adder16.cdd)
+
+Covered covered-20090802 -- Verilog Code Coverage Utility
+Written by Trevor Williams  (phase1geo@gmail.com)
+Copyright 2006-2010
+Freely distributable under the GPL license
+
+[exit 0]
+
+$ (cd CSkipA; covered report -m ltc -d s -i -o coverage/coverage_summary_instance_iter0.rpt build/adder16.cdd)
+
+Covered covered-20090802 -- Verilog Code Coverage Utility
+Written by Trevor Williams  (phase1geo@gmail.com)
+Copyright 2006-2010
+Freely distributable under the GPL license
+
+[exit 0]
+
+$ (cd CSkipA; covered report -m ltc -d v -i -o coverage/coverage_detail_iter0.rpt build/adder16.cdd)
+
+Covered covered-20090802 -- Verilog Code Coverage Utility
+Written by Trevor Williams  (phase1geo@gmail.com)
+Copyright 2006-2010
+Freely distributable under the GPL license
+
+[exit 0]
+

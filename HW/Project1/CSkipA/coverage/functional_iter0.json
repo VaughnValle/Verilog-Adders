@@ -1,0 +1,26 @@
+{
+  "mux_cross": {
+    "hit": 21,
+    "total": 21,
+    "percent": 100.0,
+    "missing": []
+  },
+  "near_skip": {
+    "hit": 5,
+    "total": 16,
+    "percent": 31.25,
+    "missing": [
+      "near-skip block 0 (bits 3:0): bit 1 must be the ONLY non-propagating bit (a[1] == b[1]) while bits [0, 2, 3] propagate (a != b there), AND block 0's carry-in block_carry[0] must differ from its ripple carry-out ripple_cout[0]",
+      "near-skip block 0 (bits 3:0): bit 2 must be the ONLY non-propagating bit (a[2] == b[2]) while bits [0, 1, 3] propagate (a != b there), AND block 0's carry-in block_carry[0] must differ from its ripple carry-out ripple_cout[0]",
+      "near-skip block 0 (bits 3:0): bit 3 must be the ONLY non-propagating bit (a[3] == b[3]) while bits [0, 1, 2] propagate (a != b there), AND block 0's carry-in block_carry[0] must differ from its ripple carry-out ripple_cout[0]",
+      "near-skip block 1 (bits 7:4): bit 5 must be the ONLY non-propagating bit (a[5] == b[5]) while bits [4, 6, 7] propagate (a != b there), AND block 1's carry-in block_carry[1] must differ from its ripple carry-out ripple_cout[1]",
+      "near-skip block 1 (bits 7:4): bit 7 must be the ONLY non-propagating bit (a[7] == b[7]) while bits [4, 5, 6] propagate (a != b there), AND block 1's carry-in block_carry[1] must differ from its ripple carry-out ripple_cout[1]",
+      "near-skip block 2 (bits 11:8): bit 9 must be the ONLY non-propagating bit (a[9] == b[9]) while bits [8, 10, 11] propagate (a != b there), AND block 2's carry-in block_carry[2] must differ from its ripple carry-out ripple_cout[2]",
+      "near-skip block 2 (bits 11:8): bit 10 must be the ONLY non-propagating bit (a[10] == b[10]) while bits [8, 9, 11] propagate (a != b there), AND block 2's carry-in block_carry[2] must differ from its ripple carry-out ripple_cout[2]",
+      "near-skip block 2 (bits 11:8): bit 11 must be the ONLY non-propagating bit (a[11] == b[11]) while bits [8, 9, 10] propagate (a != b there), AND block 2's carry-in block_carry[2] must differ from its ripple carry-out ripple_cout[2]",
+      "near-skip block 3 (bits 15:12): bit 12 must be the ONLY non-propagating bit (a[12] == b[12]) while bits [13, 14, 15] propagate (a != b there), AND block 3's carry-in block_carry[3] must differ from its ripple carry-out ripple_cout[3]",
+      "near-skip block 3 (bits 15:12): bit 13 must be the ONLY non-propagating bit (a[13] == b[13]) while bits [12, 14, 15] propagate (a != b there), AND block 3's carry-in block_carry[3] must differ from its ripple carry-out ripple_cout[3]",
+      "near-skip block 3 (bits 15:12): bit 14 must be the ONLY non-propagating bit (a[14] == b[14]) while bits [12, 13, 15] propagate (a != b there), AND block 3's carry-in block_carry[3] must differ from its ripple carry-out ripple_cout[3]"
+    ]
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "toggle": [
+    {
+      "instance": "adder16_tb_stimulus.dut",
+      "module": "CSkipA16",
+      "signal": "block_carry",
+      "never_rose_bits": [
+        0
+      ],
+      "never_fell_bits": [
+        0
+      ]
+    },
+    {
+      "instance": "adder16_tb_stimulus.dut.rca0",
+      "module": "RCA4",
+      "signal": "cin",
+      "never_rose_bits": [
+        0
+      ],
+      "never_fell_bits": [
+        0
+      ]
+    },
+    {
+      "instance": "adder16_tb_stimulus.dut.rca0.fa0",
+      "module": "FA",
+      "signal": "cin",
+      "never_rose_bits": [
+        0
+      ],
+      "never_fell_bits": [
+        0
+      ]
+    },
+    {
+      "instance": "adder16_tb_stimulus.dut.rca0.fa0",
+      "module": "FA",
+      "signal": "w1",
+      "never_rose_bits": [
+        0
+      ],
+      "never_fell_bits": [
+        0
+      ]
+    },
+    {
+      "instance": "adder16_tb_stimulus.dut.skip0",
+      "module": "SkipLogic",
+      "signal": "cin",
+      "never_rose_bits": [
+        0
+      ],
+      "never_fell_bits": [
+        0
+      ]
+    },
+    {
+      "instance": "adder16_tb_stimulus.dut.skip0",
+      "module": "SkipLogic",
+      "signal": "P1Cout",
+      "never_rose_bits": [
+        0
+      ],
+      "never_fell_bits": [
+        0
+      ]
+    }
+  ],
+  "comb": [
+    {
+      "instance": "adder16_tb_stimulus.dut.rca0.fa0",
+      "module": "FA",
+      "line": 5,
+      "expr": "assign sum = w0 ^ cin",
+      "subexpr": 1,
+      "hit": 2,
+      "total": 4,
+      "operator_row": "^^^^^^^^^^^^^ - ^",
+      "columns": [
+        "00",
+        "01",
+        "10",
+        "11"
+      ],
+      "missed": [
+        "01",
+        "11"
+      ]
+    },
+    {
+      "instance": "adder16_tb_stimulus.dut.rca0.fa0",
+      "module": "FA",
+      "line": 6,
+      "expr": "assign w1 = w0 & cin",
+      "subexpr": 1,
+      "hit": 2,
+      "total": 3,
+      "operator_row": "^^^^^^^^^^^^^ - &",
+      "columns": [
+        "0-",
+        "-0",
+        "11"
+      ],
+      "missed": [
+        "11"
+      ]
+    },
+    {
+      "instance": "adder16_tb_stimulus.dut.rca0.fa0",
+      "module": "FA",
+      "line": 8,
+      "expr": "assign cout = w1 | w2",
+      "subexpr": 1,
+      "hit": 2,
+      "total": 3,
+      "operator_row": "^^^^^^^^^^^^^ - |",
+      "columns": [
+        "1-",
+        "-1",
+        "00"
+      ],
+      "missed": [
+        "1-"
+      ]
+    },
+    {
+      "instance": "adder16_tb_stimulus.dut.skip0",
+      "module": "SkipLogic",
+      "line": 21,
+      "expr": "assign P1Cout = P & cin",
+      "subexpr": 1,
+      "hit": 2,
+      "total": 3,
+      "operator_row": "^^^^^^^^^^^^^ - &",
+      "columns": [
+        "0-",
+        "-0",
+        "11"
+      ],
+      "missed": [
+        "11"
+      ]
+    },
+    {
+      "instance": "adder16_tb_stimulus.dut.skip0",
+      "module": "SkipLogic",
+      "line": 23,
+      "expr": "assign cin_next = P1Cout | P0Cout",
+      "subexpr": 1,
+      "hit": 2,
+      "total": 3,
+      "operator_row": "^^^^^^^^^^^^^ - |",
+      "columns": [
+        "1-",
+        "-1",
+        "00"
+      ],
+      "missed": [
+        "1-"
+      ]
+    }
+  ],
+  "line": []
+}

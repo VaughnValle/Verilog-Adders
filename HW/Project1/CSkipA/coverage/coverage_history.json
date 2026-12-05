@@ -1,0 +1,197 @@
+[
+  {
+    "iteration": 0,
+    "pattern_file": "test_patterns_initial.json",
+    "pattern_count": 23,
+    "module_level": {
+      "line": {
+        "hit": 16,
+        "total": 16,
+        "percent": 100.0
+      },
+      "toggle_0to1": {
+        "hit": 101,
+        "total": 102,
+        "percent": 99.02
+      },
+      "toggle_1to0": {
+        "hit": 101,
+        "total": 102,
+        "percent": 99.02
+      },
+      "comb": {
+        "hit": 51,
+        "total": 51,
+        "percent": 100.0
+      }
+    },
+    "instance_level": {
+      "line": {
+        "hit": 118,
+        "total": 118,
+        "percent": 100.0
+      },
+      "toggle_0to1": {
+        "hit": 324,
+        "total": 330,
+        "percent": 98.18
+      },
+      "toggle_1to0": {
+        "hit": 324,
+        "total": 330,
+        "percent": 98.18
+      },
+      "comb": {
+        "hit": 396,
+        "total": 402,
+        "percent": 98.51
+      }
+    },
+    "uncovered_toggle_signals": 6,
+    "uncovered_comb_expressions": 5,
+    "uncovered_lines": 0,
+    "functional": {
+      "model": "cskipa_nearskip",
+      "mux_cross": {
+        "hit": 21,
+        "total": 21,
+        "percent": 100.0
+      },
+      "near_skip": {
+        "hit": 5,
+        "total": 16,
+        "percent": 31.25
+      }
+    }
+  },
+  {
+    "iteration": 1,
+    "pattern_file": "coverage/test_patterns_iter1.json",
+    "pattern_count": 26,
+    "module_level": {
+      "line": {
+        "hit": 16,
+        "total": 16,
+        "percent": 100.0
+      },
+      "toggle_0to1": {
+        "hit": 101,
+        "total": 102,
+        "percent": 99.02
+      },
+      "toggle_1to0": {
+        "hit": 101,
+        "total": 102,
+        "percent": 99.02
+      },
+      "comb": {
+        "hit": 51,
+        "total": 51,
+        "percent": 100.0
+      }
+    },
+    "instance_level": {
+      "line": {
+        "hit": 118,
+        "total": 118,
+        "percent": 100.0
+      },
+      "toggle_0to1": {
+        "hit": 324,
+        "total": 330,
+        "percent": 98.18
+      },
+      "toggle_1to0": {
+        "hit": 324,
+        "total": 330,
+        "percent": 98.18
+      },
+      "comb": {
+        "hit": 396,
+        "total": 402,
+        "percent": 98.51
+      }
+    },
+    "uncovered_toggle_signals": 6,
+    "uncovered_comb_expressions": 5,
+    "uncovered_lines": 0,
+    "functional": {
+      "model": "cskipa_nearskip",
+      "mux_cross": {
+        "hit": 21,
+        "total": 21,
+        "percent": 100.0
+      },
+      "near_skip": {
+        "hit": 14,
+        "total": 16,
+        "percent": 87.5
+      }
+    }
+  },
+  {
+    "iteration": 2,
+    "pattern_file": "coverage/test_patterns_iter2.json",
+    "pattern_count": 30,
+    "module_level": {
+      "line": {
+        "hit": 16,
+        "total": 16,
+        "percent": 100.0
+      },
+      "toggle_0to1": {
+        "hit": 101,
+        "total": 102,
+        "percent": 99.02
+      },
+      "toggle_1to0": {
+        "hit": 101,
+        "total": 102,
+        "percent": 99.02
+      },
+      "comb": {
+        "hit": 51,
+        "total": 51,
+        "percent": 100.0
+      }
+    },
+    "instance_level": {
+      "line": {
+        "hit": 118,
+        "total": 118,
+        "percent": 100.0
+      },
+      "toggle_0to1": {
+        "hit": 324,
+        "total": 330,
+        "percent": 98.18
+      },
+      "toggle_1to0": {
+        "hit": 324,
+        "total": 330,
+        "percent": 98.18
+      },
+      "comb": {
+        "hit": 396,
+        "total": 402,
+        "percent": 98.51
+      }
+    },
+    "uncovered_toggle_signals": 6,
+    "uncovered_comb_expressions": 5,
+    "uncovered_lines": 0,
+    "functional": {
+      "model": "cskipa_nearskip",
+      "mux_cross": {
+        "hit": 21,
+        "total": 21,
+        "percent": 100.0
+      },
+      "near_skip": {
+        "hit": 16,
+        "total": 16,
+        "percent": 100.0
+      }
+    }
+  }
+]

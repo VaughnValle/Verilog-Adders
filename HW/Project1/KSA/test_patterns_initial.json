@@ -1,0 +1,141 @@
+{
+  "architecture": "KSA",
+  "width": 16,
+  "count": 22,
+  "source": "LLM, no coverage feedback",
+  "prompt": "prompts/patterns_initial_prompt.md",
+  "patterns": [
+    {
+      "id": "I01",
+      "a": "0x0000",
+      "b": "0x0000",
+      "reason": "all zeros: no generate or propagate anywhere, cout=0"
+    },
+    {
+      "id": "I02",
+      "a": "0xFFFF",
+      "b": "0xFFFF",
+      "reason": "all ones: every bit generates, cout=1, tests G terms at every BigCircle level"
+    },
+    {
+      "id": "I03",
+      "a": "0xFFFF",
+      "b": "0x0000",
+      "reason": "all-propagate, no generate: all p-group nets high (p1/p2/p3/p4 spans), cin=0 so no carry, cout=0"
+    },
+    {
+      "id": "I04",
+      "a": "0xFFFF",
+      "b": "0x0001",
+      "reason": "full LSB-to-MSB propagation through the chain g[0] -> g1[1] -> g2 -> g3 -> g4[15] -> sc15 -> cout; cout=1, sum wraps"
+    },
+    {
+      "id": "I05",
+      "a": "0x5555",
+      "b": "0xAAAA",
+      "reason": "alternating bits complementary: all propagate, no carry out"
+    },
+    {
+      "id": "I06",
+      "a": "0xAAAA",
+      "b": "0xAAAA",
+      "reason": "alternating generate on odd bits only, with carries into even bits that do not propagate further; cout=1"
+    },
+    {
+      "id": "I07",
+      "a": "0x5555",
+      "b": "0x5555",
+      "reason": "alternating generate on even bits, carries ripple locally into odd bits, cout=0"
+    },
+    {
+      "id": "I08",
+      "a": "0x0001",
+      "b": "0x0001",
+      "reason": "one-hot at bit 0 generate only, local carry into bit 1 (distance-1 node g1[1])"
+    },
+    {
+      "id": "I09",
+      "a": "0x8000",
+      "b": "0x8000",
+      "reason": "one-hot MSB generate: cout=1 with sum=0, carry only from top bit generate path"
+    },
+    {
+      "id": "I10",
+      "a": "0x8000",
+      "b": "0x0000",
+      "reason": "one-hot MSB single operand, no carry, cout=0"
+    },
+    {
+      "id": "I11",
+      "a": "0x7FFF",
+      "b": "0x0001",
+      "reason": "carry from bit 0 reaches bit 15 sum but not cout (cout=0), tests c[14] into tr15 and boundary with cout"
+    },
+    {
+      "id": "I12",
+      "a": "0x0003",
+      "b": "0x0001",
+      "reason": "generate at bit 0 propagated through bit 1: span [1:0] node used by bc4_9 and bc3_5 lower pair g1[1]/p1[1]"
+    },
+    {
+      "id": "I13",
+      "a": "0x0007",
+      "b": "0x0001",
+      "reason": "carry through span [2:0] (g2[2]), the lower pair read by bc4_10"
+    },
+    {
+      "id": "I14",
+      "a": "0x000F",
+      "b": "0x0001",
+      "reason": "carry through span [3:0] (g2[3]), the lower pair read by bc4_11, carry into bit 4"
+    },
+    {
+      "id": "I15",
+      "a": "0x00FF",
+      "b": "0x0001",
+      "reason": "carry from bit 0 across bits 1-7 into bit 8 via g3[7] and bc4_8 using raw g[0] as lower pair"
+    },
+    {
+      "id": "I16",
+      "a": "0x07FF",
+      "b": "0x0001",
+      "reason": "carry through lower span [10:0] to bit 11, exercising level 3 and level 4 nodes bc4_10 and bc4_11 together"
+    },
+    {
+      "id": "I17",
+      "a": "0x00F0",
+      "b": "0x0010",
+      "reason": "generate at mid bit 4 propagating through bits 5-7 into bit 8: level 3 group spans [7:4] with no lower carry"
+    },
+    {
+      "id": "I18",
+      "a": "0x0100",
+      "b": "0xFF00",
+      "reason": "generate at bit 8 propagating through the upper byte to cout; upper-half group [15:8] while lower half is zero"
+    },
+    {
+      "id": "I19",
+      "a": "0x1234",
+      "b": "0xEDCB",
+      "reason": "complementary operands, all propagate with no generate, random-looking, cout=0"
+    },
+    {
+      "id": "I20",
+      "a": "0xA5C3",
+      "b": "0x3B7D",
+      "reason": "random mixed generate/propagate/kill, carry chains of varying lengths"
+    },
+    {
+      "id": "I21",
+      "a": "0xDEAD",
+      "b": "0xBEEF",
+      "reason": "random pair with cout=1, multiple overlapping group carries across level 2-4 nodes"
+    },
+    {
+      "id": "I22",
+      "a": "0x9E37",
+      "b": "0x79B9",
+      "reason": "random pair with long mixed carry chain crossing the byte boundary"
+    }
+  ]
+}

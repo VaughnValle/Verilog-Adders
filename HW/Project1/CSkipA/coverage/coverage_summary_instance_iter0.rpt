@@ -1,0 +1,121 @@
+                            :::::::::::::::::::::::::::::::::::::::::::::::::::::
+                            ::                                                 ::
+                            ::  Covered -- Verilog Coverage Summarized Report  ::
+                            ::                                                 ::
+                            :::::::::::::::::::::::::::::::::::::::::::::::::::::
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   GENERAL INFORMATION   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+* Report generated from CDD file : build/adder16.cdd
+
+* Reported by                    : Instance
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   LINE COVERAGE RESULTS   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Instance                                           Hit/ Miss/Total    Percent hit
+---------------------------------------------------------------------------------------------------------------------
+  $root                                              0/    0/    0      100%
+  adder16_tb_stimulus.dut                            2/    0/    2      100%
+  adder16_tb_stimulus.dut.rca0                       0/    0/    0      100%
+  adder16_tb_stimulus.dut.rca0.fa0                   5/    0/    5      100%
+  adder16_tb_stimulus.dut.rca0.fa1                   5/    0/    5      100%
+  adder16_tb_stimulus.dut.rca0.fa2                   5/    0/    5      100%
+  adder16_tb_stimulus.dut.rca0.fa3                   5/    0/    5      100%
+  adder16_tb_stimulus.dut.skip0                      9/    0/    9      100%
+  adder16_tb_stimulus.dut.rca1                       0/    0/    0      100%
+  adder16_tb_stimulus.dut.rca1.fa0                   5/    0/    5      100%
+  adder16_tb_stimulus.dut.rca1.fa1                   5/    0/    5      100%
+  adder16_tb_stimulus.dut.rca1.fa2                   5/    0/    5      100%
+  adder16_tb_stimulus.dut.rca1.fa3                   5/    0/    5      100%
+  adder16_tb_stimulus.dut.skip1                      9/    0/    9      100%
+  adder16_tb_stimulus.dut.rca2                       0/    0/    0      100%
+  adder16_tb_stimulus.dut.rca2.fa0                   5/    0/    5      100%
+  adder16_tb_stimulus.dut.rca2.fa1                   5/    0/    5      100%
+  adder16_tb_stimulus.dut.rca2.fa2                   5/    0/    5      100%
+  adder16_tb_stimulus.dut.rca2.fa3                   5/    0/    5      100%
+  adder16_tb_stimulus.dut.skip2                      9/    0/    9      100%
+  adder16_tb_stimulus.dut.rca3                       0/    0/    0      100%
+  adder16_tb_stimulus.dut.rca3.fa0                   5/    0/    5      100%
+  adder16_tb_stimulus.dut.rca3.fa1                   5/    0/    5      100%
+  adder16_tb_stimulus.dut.rca3.fa2                   5/    0/    5      100%
+  adder16_tb_stimulus.dut.rca3.fa3                   5/    0/    5      100%
+  adder16_tb_stimulus.dut.skip3                      9/    0/    9      100%
+---------------------------------------------------------------------------------------------------------------------
+  Accumulated                                      118/    0/  118      100%
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   TOGGLE COVERAGE RESULTS   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                                                           Toggle 0 -> 1                       Toggle 1 -> 0
+Instance                                           Hit/ Miss/Total    Percent hit      Hit/ Miss/Total    Percent hit
+---------------------------------------------------------------------------------------------------------------------
+  $root                                              0/    0/    0      100%             0/    0/    0      100%
+  adder16_tb_stimulus.dut                           57/    1/   58       98%            57/    1/   58       98%
+  adder16_tb_stimulus.dut.rca0                      16/    1/   17       94%            16/    1/   17       94%
+  adder16_tb_stimulus.dut.rca0.fa0                   6/    2/    8       75%             6/    2/    8       75%
+  adder16_tb_stimulus.dut.rca0.fa1                   8/    0/    8      100%             8/    0/    8      100%
+  adder16_tb_stimulus.dut.rca0.fa2                   8/    0/    8      100%             8/    0/    8      100%
+  adder16_tb_stimulus.dut.rca0.fa3                   8/    0/    8      100%             8/    0/    8      100%
+  adder16_tb_stimulus.dut.skip0                     17/    2/   19       89%            17/    2/   19       89%
+  adder16_tb_stimulus.dut.rca1                      17/    0/   17      100%            17/    0/   17      100%
+  adder16_tb_stimulus.dut.rca1.fa0                   8/    0/    8      100%             8/    0/    8      100%
+  adder16_tb_stimulus.dut.rca1.fa1                   8/    0/    8      100%             8/    0/    8      100%
+  adder16_tb_stimulus.dut.rca1.fa2                   8/    0/    8      100%             8/    0/    8      100%
+  adder16_tb_stimulus.dut.rca1.fa3                   8/    0/    8      100%             8/    0/    8      100%
+  adder16_tb_stimulus.dut.skip1                     19/    0/   19      100%            19/    0/   19      100%
+  adder16_tb_stimulus.dut.rca2                      17/    0/   17      100%            17/    0/   17      100%
+  adder16_tb_stimulus.dut.rca2.fa0                   8/    0/    8      100%             8/    0/    8      100%
+  adder16_tb_stimulus.dut.rca2.fa1                   8/    0/    8      100%             8/    0/    8      100%
+  adder16_tb_stimulus.dut.rca2.fa2                   8/    0/    8      100%             8/    0/    8      100%
+  adder16_tb_stimulus.dut.rca2.fa3                   8/    0/    8      100%             8/    0/    8      100%
+  adder16_tb_stimulus.dut.skip2                     19/    0/   19      100%            19/    0/   19      100%
+  adder16_tb_stimulus.dut.rca3                      17/    0/   17      100%            17/    0/   17      100%
+  adder16_tb_stimulus.dut.rca3.fa0                   8/    0/    8      100%             8/    0/    8      100%
+  adder16_tb_stimulus.dut.rca3.fa1                   8/    0/    8      100%             8/    0/    8      100%
+  adder16_tb_stimulus.dut.rca3.fa2                   8/    0/    8      100%             8/    0/    8      100%
+  adder16_tb_stimulus.dut.rca3.fa3                   8/    0/    8      100%             8/    0/    8      100%
+  adder16_tb_stimulus.dut.skip3                     19/    0/   19      100%            19/    0/   19      100%
+---------------------------------------------------------------------------------------------------------------------
+  Accumulated                                      324/    6/  330       98%           324/    6/  330       98%
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   COMBINATIONAL LOGIC COVERAGE RESULTS   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                                                                            Logic Combinations
+Instance                                                              Hit/Miss/Total    Percent hit
+---------------------------------------------------------------------------------------------------------------------
+  $root                                                                 0/   0/   0      100%
+  adder16_tb_stimulus.dut                                               2/   0/   2      100%
+  adder16_tb_stimulus.dut.rca0                                          0/   0/   0      100%
+  adder16_tb_stimulus.dut.rca0.fa0                                     13/   4/  17       76%
+  adder16_tb_stimulus.dut.rca0.fa1                                     17/   0/  17      100%
+  adder16_tb_stimulus.dut.rca0.fa2                                     17/   0/  17      100%
+  adder16_tb_stimulus.dut.rca0.fa3                                     17/   0/  17      100%
+  adder16_tb_stimulus.dut.skip0                                        30/   2/  32       94%
+  adder16_tb_stimulus.dut.rca1                                          0/   0/   0      100%
+  adder16_tb_stimulus.dut.rca1.fa0                                     17/   0/  17      100%
+  adder16_tb_stimulus.dut.rca1.fa1                                     17/   0/  17      100%
+  adder16_tb_stimulus.dut.rca1.fa2                                     17/   0/  17      100%
+  adder16_tb_stimulus.dut.rca1.fa3                                     17/   0/  17      100%
+  adder16_tb_stimulus.dut.skip1                                        32/   0/  32      100%
+  adder16_tb_stimulus.dut.rca2                                          0/   0/   0      100%
+  adder16_tb_stimulus.dut.rca2.fa0                                     17/   0/  17      100%
+  adder16_tb_stimulus.dut.rca2.fa1                                     17/   0/  17      100%
+  adder16_tb_stimulus.dut.rca2.fa2                                     17/   0/  17      100%
+  adder16_tb_stimulus.dut.rca2.fa3                                     17/   0/  17      100%
+  adder16_tb_stimulus.dut.skip2                                        32/   0/  32      100%
+  adder16_tb_stimulus.dut.rca3                                          0/   0/   0      100%
+  adder16_tb_stimulus.dut.rca3.fa0                                     17/   0/  17      100%
+  adder16_tb_stimulus.dut.rca3.fa1                                     17/   0/  17      100%
+  adder16_tb_stimulus.dut.rca3.fa2                                     17/   0/  17      100%
+  adder16_tb_stimulus.dut.rca3.fa3                                     17/   0/  17      100%
+  adder16_tb_stimulus.dut.skip3                                        32/   0/  32      100%
+---------------------------------------------------------------------------------------------------------------------
+  Accumulated                                                         396/   6/ 402       99%
+
+

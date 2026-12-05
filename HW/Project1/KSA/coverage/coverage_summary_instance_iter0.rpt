@@ -1,0 +1,340 @@
+                            :::::::::::::::::::::::::::::::::::::::::::::::::::::
+                            ::                                                 ::
+                            ::  Covered -- Verilog Coverage Summarized Report  ::
+                            ::                                                 ::
+                            :::::::::::::::::::::::::::::::::::::::::::::::::::::
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   GENERAL INFORMATION   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+* Report generated from CDD file : build/adder16.cdd
+
+* Reported by                    : Instance
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   LINE COVERAGE RESULTS   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Instance                                           Hit/ Miss/Total    Percent hit
+---------------------------------------------------------------------------------------------------------------------
+  $root                                              0/    0/    0      100%
+  adder16_tb_stimulus.dut                            2/    0/    2      100%
+  adder16_tb_stimulus.dut.sq0                        2/    0/    2      100%
+  adder16_tb_stimulus.dut.sq1                        2/    0/    2      100%
+  adder16_tb_stimulus.dut.sq2                        2/    0/    2      100%
+  adder16_tb_stimulus.dut.sq3                        2/    0/    2      100%
+  adder16_tb_stimulus.dut.sq4                        2/    0/    2      100%
+  adder16_tb_stimulus.dut.sq5                        2/    0/    2      100%
+  adder16_tb_stimulus.dut.sq6                        2/    0/    2      100%
+  adder16_tb_stimulus.dut.sq7                        2/    0/    2      100%
+  adder16_tb_stimulus.dut.sq8                        2/    0/    2      100%
+  adder16_tb_stimulus.dut.sq9                        2/    0/    2      100%
+  adder16_tb_stimulus.dut.sq10                       2/    0/    2      100%
+  adder16_tb_stimulus.dut.sq11                       2/    0/    2      100%
+  adder16_tb_stimulus.dut.sq12                       2/    0/    2      100%
+  adder16_tb_stimulus.dut.sq13                       2/    0/    2      100%
+  adder16_tb_stimulus.dut.sq14                       2/    0/    2      100%
+  adder16_tb_stimulus.dut.sq15                       2/    0/    2      100%
+  adder16_tb_stimulus.dut.bc1_1                      3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc1_2                      3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc1_3                      3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc1_4                      3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc1_5                      3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc1_6                      3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc1_7                      3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc1_8                      3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc1_9                      3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc1_10                     3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc1_11                     3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc1_12                     3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc1_13                     3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc1_14                     3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc1_15                     3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc2_2                      3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc2_3                      3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc2_4                      3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc2_5                      3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc2_6                      3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc2_7                      3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc2_8                      3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc2_9                      3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc2_10                     3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc2_11                     3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc2_12                     3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc2_13                     3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc2_14                     3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc2_15                     3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc3_4                      3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc3_5                      3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc3_6                      3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc3_7                      3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc3_8                      3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc3_9                      3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc3_10                     3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc3_11                     3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc3_12                     3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc3_13                     3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc3_14                     3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc3_15                     3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc4_8                      3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc4_9                      3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc4_10                     3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc4_11                     3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc4_12                     3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc4_13                     3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc4_14                     3/    0/    3      100%
+  adder16_tb_stimulus.dut.bc4_15                     3/    0/    3      100%
+  adder16_tb_stimulus.dut.sc0                        1/    0/    1      100%
+  adder16_tb_stimulus.dut.sc1                        1/    0/    1      100%
+  adder16_tb_stimulus.dut.sc2                        1/    0/    1      100%
+  adder16_tb_stimulus.dut.sc3                        1/    0/    1      100%
+  adder16_tb_stimulus.dut.sc4                        1/    0/    1      100%
+  adder16_tb_stimulus.dut.sc5                        1/    0/    1      100%
+  adder16_tb_stimulus.dut.sc6                        1/    0/    1      100%
+  adder16_tb_stimulus.dut.sc7                        1/    0/    1      100%
+  adder16_tb_stimulus.dut.sc8                        1/    0/    1      100%
+  adder16_tb_stimulus.dut.sc9                        1/    0/    1      100%
+  adder16_tb_stimulus.dut.sc10                       1/    0/    1      100%
+  adder16_tb_stimulus.dut.sc11                       1/    0/    1      100%
+  adder16_tb_stimulus.dut.sc12                       1/    0/    1      100%
+  adder16_tb_stimulus.dut.sc13                       1/    0/    1      100%
+  adder16_tb_stimulus.dut.sc14                       1/    0/    1      100%
+  adder16_tb_stimulus.dut.sc15                       1/    0/    1      100%
+  adder16_tb_stimulus.dut.tr0                        1/    0/    1      100%
+  adder16_tb_stimulus.dut.tr1                        1/    0/    1      100%
+  adder16_tb_stimulus.dut.tr2                        1/    0/    1      100%
+  adder16_tb_stimulus.dut.tr3                        1/    0/    1      100%
+  adder16_tb_stimulus.dut.tr4                        1/    0/    1      100%
+  adder16_tb_stimulus.dut.tr5                        1/    0/    1      100%
+  adder16_tb_stimulus.dut.tr6                        1/    0/    1      100%
+  adder16_tb_stimulus.dut.tr7                        1/    0/    1      100%
+  adder16_tb_stimulus.dut.tr8                        1/    0/    1      100%
+  adder16_tb_stimulus.dut.tr9                        1/    0/    1      100%
+  adder16_tb_stimulus.dut.tr10                       1/    0/    1      100%
+  adder16_tb_stimulus.dut.tr11                       1/    0/    1      100%
+  adder16_tb_stimulus.dut.tr12                       1/    0/    1      100%
+  adder16_tb_stimulus.dut.tr13                       1/    0/    1      100%
+  adder16_tb_stimulus.dut.tr14                       1/    0/    1      100%
+  adder16_tb_stimulus.dut.tr15                       1/    0/    1      100%
+---------------------------------------------------------------------------------------------------------------------
+  Accumulated                                      213/    0/  213      100%
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   TOGGLE COVERAGE RESULTS   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                                                           Toggle 0 -> 1                       Toggle 1 -> 0
+Instance                                           Hit/ Miss/Total    Percent hit      Hit/ Miss/Total    Percent hit
+---------------------------------------------------------------------------------------------------------------------
+  $root                                              0/    0/    0      100%             0/    0/    0      100%
+  adder16_tb_stimulus.dut                          195/    1/  196       99%           195/    1/  196       99%
+  adder16_tb_stimulus.dut.sq0                        4/    0/    4      100%             4/    0/    4      100%
+  adder16_tb_stimulus.dut.sq1                        4/    0/    4      100%             4/    0/    4      100%
+  adder16_tb_stimulus.dut.sq2                        4/    0/    4      100%             4/    0/    4      100%
+  adder16_tb_stimulus.dut.sq3                        4/    0/    4      100%             4/    0/    4      100%
+  adder16_tb_stimulus.dut.sq4                        4/    0/    4      100%             4/    0/    4      100%
+  adder16_tb_stimulus.dut.sq5                        4/    0/    4      100%             4/    0/    4      100%
+  adder16_tb_stimulus.dut.sq6                        4/    0/    4      100%             4/    0/    4      100%
+  adder16_tb_stimulus.dut.sq7                        4/    0/    4      100%             4/    0/    4      100%
+  adder16_tb_stimulus.dut.sq8                        4/    0/    4      100%             4/    0/    4      100%
+  adder16_tb_stimulus.dut.sq9                        4/    0/    4      100%             4/    0/    4      100%
+  adder16_tb_stimulus.dut.sq10                       4/    0/    4      100%             4/    0/    4      100%
+  adder16_tb_stimulus.dut.sq11                       4/    0/    4      100%             4/    0/    4      100%
+  adder16_tb_stimulus.dut.sq12                       4/    0/    4      100%             4/    0/    4      100%
+  adder16_tb_stimulus.dut.sq13                       4/    0/    4      100%             4/    0/    4      100%
+  adder16_tb_stimulus.dut.sq14                       4/    0/    4      100%             4/    0/    4      100%
+  adder16_tb_stimulus.dut.sq15                       4/    0/    4      100%             4/    0/    4      100%
+  adder16_tb_stimulus.dut.bc1_1                      7/    0/    7      100%             7/    0/    7      100%
+  adder16_tb_stimulus.dut.bc1_2                      6/    1/    7       86%             6/    1/    7       86%
+  adder16_tb_stimulus.dut.bc1_3                      6/    1/    7       86%             6/    1/    7       86%
+  adder16_tb_stimulus.dut.bc1_4                      6/    1/    7       86%             6/    1/    7       86%
+  adder16_tb_stimulus.dut.bc1_5                      7/    0/    7      100%             7/    0/    7      100%
+  adder16_tb_stimulus.dut.bc1_6                      7/    0/    7      100%             7/    0/    7      100%
+  adder16_tb_stimulus.dut.bc1_7                      7/    0/    7      100%             7/    0/    7      100%
+  adder16_tb_stimulus.dut.bc1_8                      6/    1/    7       86%             6/    1/    7       86%
+  adder16_tb_stimulus.dut.bc1_9                      7/    0/    7      100%             7/    0/    7      100%
+  adder16_tb_stimulus.dut.bc1_10                     6/    1/    7       86%             6/    1/    7       86%
+  adder16_tb_stimulus.dut.bc1_11                     6/    1/    7       86%             6/    1/    7       86%
+  adder16_tb_stimulus.dut.bc1_12                     6/    1/    7       86%             6/    1/    7       86%
+  adder16_tb_stimulus.dut.bc1_13                     7/    0/    7      100%             6/    1/    7       86%
+  adder16_tb_stimulus.dut.bc1_14                     6/    1/    7       86%             6/    1/    7       86%
+  adder16_tb_stimulus.dut.bc1_15                     6/    1/    7       86%             6/    1/    7       86%
+  adder16_tb_stimulus.dut.bc2_2                      7/    0/    7      100%             7/    0/    7      100%
+  adder16_tb_stimulus.dut.bc2_3                      7/    0/    7      100%             7/    0/    7      100%
+  adder16_tb_stimulus.dut.bc2_4                      6/    1/    7       86%             6/    1/    7       86%
+  adder16_tb_stimulus.dut.bc2_5                      6/    1/    7       86%             6/    1/    7       86%
+  adder16_tb_stimulus.dut.bc2_6                      7/    0/    7      100%             7/    0/    7      100%
+  adder16_tb_stimulus.dut.bc2_7                      7/    0/    7      100%             7/    0/    7      100%
+  adder16_tb_stimulus.dut.bc2_8                      6/    1/    7       86%             6/    1/    7       86%
+  adder16_tb_stimulus.dut.bc2_9                      6/    1/    7       86%             6/    1/    7       86%
+  adder16_tb_stimulus.dut.bc2_10                     7/    0/    7      100%             7/    0/    7      100%
+  adder16_tb_stimulus.dut.bc2_11                     7/    0/    7      100%             7/    0/    7      100%
+  adder16_tb_stimulus.dut.bc2_12                     6/    1/    7       86%             6/    1/    7       86%
+  adder16_tb_stimulus.dut.bc2_13                     6/    1/    7       86%             6/    1/    7       86%
+  adder16_tb_stimulus.dut.bc2_14                     7/    0/    7      100%             6/    1/    7       86%
+  adder16_tb_stimulus.dut.bc2_15                     7/    0/    7      100%             6/    1/    7       86%
+  adder16_tb_stimulus.dut.bc3_4                      7/    0/    7      100%             7/    0/    7      100%
+  adder16_tb_stimulus.dut.bc3_5                      7/    0/    7      100%             7/    0/    7      100%
+  adder16_tb_stimulus.dut.bc3_6                      7/    0/    7      100%             7/    0/    7      100%
+  adder16_tb_stimulus.dut.bc3_7                      7/    0/    7      100%             7/    0/    7      100%
+  adder16_tb_stimulus.dut.bc3_8                      6/    1/    7       86%             6/    1/    7       86%
+  adder16_tb_stimulus.dut.bc3_9                      6/    1/    7       86%             6/    1/    7       86%
+  adder16_tb_stimulus.dut.bc3_10                     6/    1/    7       86%             6/    1/    7       86%
+  adder16_tb_stimulus.dut.bc3_11                     6/    1/    7       86%             6/    1/    7       86%
+  adder16_tb_stimulus.dut.bc3_12                     7/    0/    7      100%             7/    0/    7      100%
+  adder16_tb_stimulus.dut.bc3_13                     7/    0/    7      100%             7/    0/    7      100%
+  adder16_tb_stimulus.dut.bc3_14                     7/    0/    7      100%             7/    0/    7      100%
+  adder16_tb_stimulus.dut.bc3_15                     7/    0/    7      100%             7/    0/    7      100%
+  adder16_tb_stimulus.dut.bc4_8                      7/    0/    7      100%             7/    0/    7      100%
+  adder16_tb_stimulus.dut.bc4_9                      7/    0/    7      100%             7/    0/    7      100%
+  adder16_tb_stimulus.dut.bc4_10                     7/    0/    7      100%             7/    0/    7      100%
+  adder16_tb_stimulus.dut.bc4_11                     7/    0/    7      100%             7/    0/    7      100%
+  adder16_tb_stimulus.dut.bc4_12                     7/    0/    7      100%             7/    0/    7      100%
+  adder16_tb_stimulus.dut.bc4_13                     7/    0/    7      100%             7/    0/    7      100%
+  adder16_tb_stimulus.dut.bc4_14                     7/    0/    7      100%             7/    0/    7      100%
+  adder16_tb_stimulus.dut.bc4_15                     7/    0/    7      100%             7/    0/    7      100%
+  adder16_tb_stimulus.dut.sc0                        2/    0/    2      100%             2/    0/    2      100%
+  adder16_tb_stimulus.dut.sc1                        2/    0/    2      100%             2/    0/    2      100%
+  adder16_tb_stimulus.dut.sc2                        2/    0/    2      100%             2/    0/    2      100%
+  adder16_tb_stimulus.dut.sc3                        2/    0/    2      100%             2/    0/    2      100%
+  adder16_tb_stimulus.dut.sc4                        2/    0/    2      100%             2/    0/    2      100%
+  adder16_tb_stimulus.dut.sc5                        2/    0/    2      100%             2/    0/    2      100%
+  adder16_tb_stimulus.dut.sc6                        2/    0/    2      100%             2/    0/    2      100%
+  adder16_tb_stimulus.dut.sc7                        2/    0/    2      100%             2/    0/    2      100%
+  adder16_tb_stimulus.dut.sc8                        2/    0/    2      100%             2/    0/    2      100%
+  adder16_tb_stimulus.dut.sc9                        2/    0/    2      100%             2/    0/    2      100%
+  adder16_tb_stimulus.dut.sc10                       2/    0/    2      100%             2/    0/    2      100%
+  adder16_tb_stimulus.dut.sc11                       2/    0/    2      100%             2/    0/    2      100%
+  adder16_tb_stimulus.dut.sc12                       2/    0/    2      100%             2/    0/    2      100%
+  adder16_tb_stimulus.dut.sc13                       2/    0/    2      100%             2/    0/    2      100%
+  adder16_tb_stimulus.dut.sc14                       2/    0/    2      100%             2/    0/    2      100%
+  adder16_tb_stimulus.dut.sc15                       2/    0/    2      100%             2/    0/    2      100%
+  adder16_tb_stimulus.dut.tr0                        2/    1/    3       67%             2/    1/    3       67%
+  adder16_tb_stimulus.dut.tr1                        3/    0/    3      100%             3/    0/    3      100%
+  adder16_tb_stimulus.dut.tr2                        3/    0/    3      100%             3/    0/    3      100%
+  adder16_tb_stimulus.dut.tr3                        3/    0/    3      100%             3/    0/    3      100%
+  adder16_tb_stimulus.dut.tr4                        3/    0/    3      100%             3/    0/    3      100%
+  adder16_tb_stimulus.dut.tr5                        3/    0/    3      100%             3/    0/    3      100%
+  adder16_tb_stimulus.dut.tr6                        3/    0/    3      100%             3/    0/    3      100%
+  adder16_tb_stimulus.dut.tr7                        3/    0/    3      100%             3/    0/    3      100%
+  adder16_tb_stimulus.dut.tr8                        3/    0/    3      100%             3/    0/    3      100%
+  adder16_tb_stimulus.dut.tr9                        3/    0/    3      100%             3/    0/    3      100%
+  adder16_tb_stimulus.dut.tr10                       3/    0/    3      100%             3/    0/    3      100%
+  adder16_tb_stimulus.dut.tr11                       3/    0/    3      100%             3/    0/    3      100%
+  adder16_tb_stimulus.dut.tr12                       3/    0/    3      100%             3/    0/    3      100%
+  adder16_tb_stimulus.dut.tr13                       3/    0/    3      100%             3/    0/    3      100%
+  adder16_tb_stimulus.dut.tr14                       3/    0/    3      100%             3/    0/    3      100%
+  adder16_tb_stimulus.dut.tr15                       3/    0/    3      100%             3/    0/    3      100%
+---------------------------------------------------------------------------------------------------------------------
+  Accumulated                                      662/   21/  683       97%           659/   24/  683       96%
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   COMBINATIONAL LOGIC COVERAGE RESULTS   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                                                                            Logic Combinations
+Instance                                                              Hit/Miss/Total    Percent hit
+---------------------------------------------------------------------------------------------------------------------
+  $root                                                                 0/   0/   0      100%
+  adder16_tb_stimulus.dut                                               2/   0/   2      100%
+  adder16_tb_stimulus.dut.sq0                                           7/   0/   7      100%
+  adder16_tb_stimulus.dut.sq1                                           7/   0/   7      100%
+  adder16_tb_stimulus.dut.sq2                                           7/   0/   7      100%
+  adder16_tb_stimulus.dut.sq3                                           7/   0/   7      100%
+  adder16_tb_stimulus.dut.sq4                                           7/   0/   7      100%
+  adder16_tb_stimulus.dut.sq5                                           7/   0/   7      100%
+  adder16_tb_stimulus.dut.sq6                                           7/   0/   7      100%
+  adder16_tb_stimulus.dut.sq7                                           7/   0/   7      100%
+  adder16_tb_stimulus.dut.sq8                                           7/   0/   7      100%
+  adder16_tb_stimulus.dut.sq9                                           7/   0/   7      100%
+  adder16_tb_stimulus.dut.sq10                                          7/   0/   7      100%
+  adder16_tb_stimulus.dut.sq11                                          7/   0/   7      100%
+  adder16_tb_stimulus.dut.sq12                                          7/   0/   7      100%
+  adder16_tb_stimulus.dut.sq13                                          7/   0/   7      100%
+  adder16_tb_stimulus.dut.sq14                                          7/   0/   7      100%
+  adder16_tb_stimulus.dut.sq15                                          7/   0/   7      100%
+  adder16_tb_stimulus.dut.bc1_1                                         9/   0/   9      100%
+  adder16_tb_stimulus.dut.bc1_2                                         7/   2/   9       78%
+  adder16_tb_stimulus.dut.bc1_3                                         7/   2/   9       78%
+  adder16_tb_stimulus.dut.bc1_4                                         7/   2/   9       78%
+  adder16_tb_stimulus.dut.bc1_5                                         9/   0/   9      100%
+  adder16_tb_stimulus.dut.bc1_6                                         9/   0/   9      100%
+  adder16_tb_stimulus.dut.bc1_7                                         9/   0/   9      100%
+  adder16_tb_stimulus.dut.bc1_8                                         7/   2/   9       78%
+  adder16_tb_stimulus.dut.bc1_9                                         9/   0/   9      100%
+  adder16_tb_stimulus.dut.bc1_10                                        7/   2/   9       78%
+  adder16_tb_stimulus.dut.bc1_11                                        7/   2/   9       78%
+  adder16_tb_stimulus.dut.bc1_12                                        7/   2/   9       78%
+  adder16_tb_stimulus.dut.bc1_13                                        9/   0/   9      100%
+  adder16_tb_stimulus.dut.bc1_14                                        7/   2/   9       78%
+  adder16_tb_stimulus.dut.bc1_15                                        7/   2/   9       78%
+  adder16_tb_stimulus.dut.bc2_2                                         9/   0/   9      100%
+  adder16_tb_stimulus.dut.bc2_3                                         9/   0/   9      100%
+  adder16_tb_stimulus.dut.bc2_4                                         7/   2/   9       78%
+  adder16_tb_stimulus.dut.bc2_5                                         7/   2/   9       78%
+  adder16_tb_stimulus.dut.bc2_6                                         9/   0/   9      100%
+  adder16_tb_stimulus.dut.bc2_7                                         9/   0/   9      100%
+  adder16_tb_stimulus.dut.bc2_8                                         7/   2/   9       78%
+  adder16_tb_stimulus.dut.bc2_9                                         7/   2/   9       78%
+  adder16_tb_stimulus.dut.bc2_10                                        9/   0/   9      100%
+  adder16_tb_stimulus.dut.bc2_11                                        9/   0/   9      100%
+  adder16_tb_stimulus.dut.bc2_12                                        7/   2/   9       78%
+  adder16_tb_stimulus.dut.bc2_13                                        7/   2/   9       78%
+  adder16_tb_stimulus.dut.bc2_14                                        9/   0/   9      100%
+  adder16_tb_stimulus.dut.bc2_15                                        9/   0/   9      100%
+  adder16_tb_stimulus.dut.bc3_4                                         9/   0/   9      100%
+  adder16_tb_stimulus.dut.bc3_5                                         9/   0/   9      100%
+  adder16_tb_stimulus.dut.bc3_6                                         9/   0/   9      100%
+  adder16_tb_stimulus.dut.bc3_7                                         9/   0/   9      100%
+  adder16_tb_stimulus.dut.bc3_8                                         7/   2/   9       78%
+  adder16_tb_stimulus.dut.bc3_9                                         7/   2/   9       78%
+  adder16_tb_stimulus.dut.bc3_10                                        7/   2/   9       78%
+  adder16_tb_stimulus.dut.bc3_11                                        7/   2/   9       78%
+  adder16_tb_stimulus.dut.bc3_12                                        9/   0/   9      100%
+  adder16_tb_stimulus.dut.bc3_13                                        9/   0/   9      100%
+  adder16_tb_stimulus.dut.bc3_14                                        9/   0/   9      100%
+  adder16_tb_stimulus.dut.bc3_15                                        9/   0/   9      100%
+  adder16_tb_stimulus.dut.bc4_8                                         9/   0/   9      100%
+  adder16_tb_stimulus.dut.bc4_9                                         9/   0/   9      100%
+  adder16_tb_stimulus.dut.bc4_10                                        9/   0/   9      100%
+  adder16_tb_stimulus.dut.bc4_11                                        9/   0/   9      100%
+  adder16_tb_stimulus.dut.bc4_12                                        9/   0/   9      100%
+  adder16_tb_stimulus.dut.bc4_13                                        9/   0/   9      100%
+  adder16_tb_stimulus.dut.bc4_14                                        9/   0/   9      100%
+  adder16_tb_stimulus.dut.bc4_15                                        9/   0/   9      100%
+  adder16_tb_stimulus.dut.sc0                                           2/   0/   2      100%
+  adder16_tb_stimulus.dut.sc1                                           2/   0/   2      100%
+  adder16_tb_stimulus.dut.sc2                                           2/   0/   2      100%
+  adder16_tb_stimulus.dut.sc3                                           2/   0/   2      100%
+  adder16_tb_stimulus.dut.sc4                                           2/   0/   2      100%
+  adder16_tb_stimulus.dut.sc5                                           2/   0/   2      100%
+  adder16_tb_stimulus.dut.sc6                                           2/   0/   2      100%
+  adder16_tb_stimulus.dut.sc7                                           2/   0/   2      100%
+  adder16_tb_stimulus.dut.sc8                                           2/   0/   2      100%
+  adder16_tb_stimulus.dut.sc9                                           2/   0/   2      100%
+  adder16_tb_stimulus.dut.sc10                                          2/   0/   2      100%
+  adder16_tb_stimulus.dut.sc11                                          2/   0/   2      100%
+  adder16_tb_stimulus.dut.sc12                                          2/   0/   2      100%
+  adder16_tb_stimulus.dut.sc13                                          2/   0/   2      100%
+  adder16_tb_stimulus.dut.sc14                                          2/   0/   2      100%
+  adder16_tb_stimulus.dut.sc15                                          2/   0/   2      100%
+  adder16_tb_stimulus.dut.tr0                                           2/   2/   4       50%
+  adder16_tb_stimulus.dut.tr1                                           4/   0/   4      100%
+  adder16_tb_stimulus.dut.tr2                                           4/   0/   4      100%
+  adder16_tb_stimulus.dut.tr3                                           4/   0/   4      100%
+  adder16_tb_stimulus.dut.tr4                                           4/   0/   4      100%
+  adder16_tb_stimulus.dut.tr5                                           4/   0/   4      100%
+  adder16_tb_stimulus.dut.tr6                                           4/   0/   4      100%
+  adder16_tb_stimulus.dut.tr7                                           4/   0/   4      100%
+  adder16_tb_stimulus.dut.tr8                                           4/   0/   4      100%
+  adder16_tb_stimulus.dut.tr9                                           4/   0/   4      100%
+  adder16_tb_stimulus.dut.tr10                                          4/   0/   4      100%
+  adder16_tb_stimulus.dut.tr11                                          4/   0/   4      100%
+  adder16_tb_stimulus.dut.tr12                                          4/   0/   4      100%
+  adder16_tb_stimulus.dut.tr13                                          4/   0/   4      100%
+  adder16_tb_stimulus.dut.tr14                                          4/   0/   4      100%
+  adder16_tb_stimulus.dut.tr15                                          4/   0/   4      100%
+---------------------------------------------------------------------------------------------------------------------
+  Accumulated                                                         611/  40/ 651       94%
+
+

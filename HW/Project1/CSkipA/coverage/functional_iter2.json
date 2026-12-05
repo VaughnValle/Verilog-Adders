@@ -1,0 +1,14 @@
+{
+  "mux_cross": {
+    "hit": 21,
+    "total": 21,
+    "percent": 100.0,
+    "missing": []
+  },
+  "near_skip": {
+    "hit": 16,
+    "total": 16,
+    "percent": 100.0,
+    "missing": []
+  }
+}

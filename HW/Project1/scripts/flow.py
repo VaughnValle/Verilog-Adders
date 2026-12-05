@@ -33,6 +33,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))   # for golden_m
 import audit as audit_mod
 import structure_check
 import covparse
+import funccov
 import llm
 import tbgen
 from common import (PROJECT, Arch, extract_json, extract_verilog, load_arch, load_patterns, run,
@@ -292,6 +293,15 @@ def cmd_cov(arch: Arch, args):
     (d / "coverage" / f"uncovered_iter{n}.json").write_text(json.dumps(targets, indent=2))
     lsbs = covparse.declared_lsbs((d / "final_adder16.v").read_text())
     digest = covparse.condense(targets, limit=10_000, lsbs=lsbs)
+    # Optional architecture-specific functional coverage (arch.json "functional_coverage").
+    fc_name = json.loads((d / "arch.json").read_text()).get("functional_coverage")
+    functional = None
+    if fc_name:
+        groups = funccov.MODELS[fc_name](pats)
+        (d / "coverage" / f"functional_iter{n}.json").write_text(json.dumps(groups, indent=2))
+        functional = {g: {k: v[k] for k in ("hit", "total", "percent")} for g, v in groups.items()}
+        fdig = funccov.digest(groups)
+        digest = "\n".join(x for x in (fdig, digest) if x)   # functional targets first
     (d / "coverage" / f"uncovered_iter{n}.txt").write_text(digest + "\n")
     hist_f = d / "coverage" / "coverage_history.json"
     hist = json.loads(hist_f.read_text()) if hist_f.exists() else []
@@ -300,6 +310,8 @@ def cmd_cov(arch: Arch, args):
              "uncovered_toggle_signals": len(targets["toggle"]),
              "uncovered_comb_expressions": len(targets["comb"]),
              "uncovered_lines": len(targets["line"])}
+    if functional:
+        entry["functional"] = {"model": fc_name, **functional}
     hist = [h for h in hist if h["iteration"] != n] + [entry]
     hist.sort(key=lambda h: h["iteration"])
     hist_f.write_text(json.dumps(hist, indent=2))
@@ -310,6 +322,9 @@ def cmd_cov(arch: Arch, args):
               f"tgl1->0 {fmt(mm.get('toggle_1to0'))} | comb {fmt(mm.get('comb'))}")
     print(f"  uncovered: {entry['uncovered_toggle_signals']} toggle signals, "
           f"{entry['uncovered_comb_expressions']} comb sub-expressions")
+    if functional:
+        print("  [function] " + " | ".join(f"{g} {v['percent']:.1f}% ({v['hit']}/{v['total']})"
+                                           for g, v in functional.items()))
 
 
 def cmd_refine(arch: Arch, args):
@@ -324,6 +339,14 @@ def cmd_refine(arch: Arch, args):
         digest = "\n".join(digest_lines[:args.max_targets]) + f"\n... ({len(digest_lines) - args.max_targets} more)"
     hx = lambda v: f"0x{v:0{arch.hexdigits}X}"
     cur = "\n".join(f"{p['id']}: a={hx(p['a'])} b={hx(p['b'])}  # {p.get('reason', '')}" for p in pats)
+    func_note = ""
+    if last.get("functional"):
+        func_note = (f"\nFunctional coverage ({last['functional']['model']}, computed from the operands): "
+                     f"{json.dumps({k: v for k, v in last['functional'].items() if k != 'model'})}\n"
+                     "Lines starting with FUNC are functional-coverage bins that no pattern has hit yet. "
+                     "Each one names the exact operand condition required; hitting them matters more than "
+                     "the structural targets, because each FUNC near-skip bin is the condition under which a "
+                     "specific wiring bug would change the output.\n")
     user = f"""You are improving the test set of a {arch.width}-bit adder using coverage feedback from the Covered tool.
 
 === DESIGN SPECIFICATION (the RTL follows it; instance and signal names below come from the RTL) ===
@@ -335,7 +358,7 @@ consecutive patterns, so the order and the values of neighbouring patterns matte
 {cur}
 
 Current coverage (instance level): {json.dumps(last['instance_level'])}
-
+{func_note}
 Uncovered targets (instance paths are relative to the testbench; `dut` is the {arch.top} instance):
 {digest}
 

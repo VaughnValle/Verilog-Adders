@@ -1,0 +1,217 @@
+{
+  "architecture": "CSkipA",
+  "width": 16,
+  "count": 30,
+  "source": "initial + coverage-guided iterations 1..2",
+  "patterns": [
+    {
+      "id": "I01",
+      "a": "0x0000",
+      "b": "0x0000",
+      "reason": "All zeros: baseline, every block kills (P=0, no generate), cout=0"
+    },
+    {
+      "id": "I02",
+      "a": "0xFFFF",
+      "b": "0xFFFF",
+      "reason": "All ones: every bit generates, every block ripple carry-out is 1, final cout=1"
+    },
+    {
+      "id": "I03",
+      "a": "0xFFFF",
+      "b": "0x0000",
+      "reason": "All bits propagate (P=1 in every block) but block_carry[0]=0, so skip muxes pass 0 via P1Cout and cout stays 0"
+    },
+    {
+      "id": "I04",
+      "a": "0xFFFF",
+      "b": "0x0001",
+      "reason": "Full LSB-to-MSB propagation: block 0 generates, blocks 1-3 have P=1 with cin=1 so skip path (P1Cout) is used in each, cout=1"
+    },
+    {
+      "id": "I05",
+      "a": "0x0001",
+      "b": "0xFFFF",
+      "reason": "Operand-swapped version of full-chain propagation to check symmetry, cout=1"
+    },
+    {
+      "id": "I06",
+      "a": "0xAAAA",
+      "b": "0x5555",
+      "reason": "Alternating bits with complementary operands: every bit propagates in all blocks, no carry-in so no carry anywhere"
+    },
+    {
+      "id": "I07",
+      "a": "0xAAAA",
+      "b": "0x5556",
+      "reason": "Alternating pattern with generate at bit 1 that then propagates upward through all later blocks to cout"
+    },
+    {
+      "id": "I08",
+      "a": "0x5555",
+      "b": "0x5555",
+      "reason": "Alternating bits, generate on even bits only, local carries inside each block with no cross-block propagation chain"
+    },
+    {
+      "id": "I09",
+      "a": "0xAAAA",
+      "b": "0xAAAA",
+      "reason": "Alternating bits, generate on odd bits, top bit generates giving cout=1"
+    },
+    {
+      "id": "I10",
+      "a": "0x000F",
+      "b": "0x0001",
+      "reason": "Block 0 ripples a carry to its top and skip0 passes ripple_cout (P0Cout path); block 1 absorbs it (P=0, no carry out)"
+    },
+    {
+      "id": "I11",
+      "a": "0x00FF",
+      "b": "0x0001",
+      "reason": "Carry generated in block 0 then skipped through block 1 (P1=1, cin=1), absorbed in block 2"
+    },
+    {
+      "id": "I12",
+      "a": "0x0FFF",
+      "b": "0x0001",
+      "reason": "Carry crosses blocks 1 and 2 via skip path, absorbed in block 3, cout=0"
+    },
+    {
+      "id": "I13",
+      "a": "0xFFF0",
+      "b": "0x0010",
+      "reason": "Block 0 has no carry; generate at bit 4 (start of block 1), skipped through blocks 2 and 3 to cout=1"
+    },
+    {
+      "id": "I14",
+      "a": "0x8000",
+      "b": "0x8000",
+      "reason": "Only MSB generates: carry generated inside block 3, reaches cout via skip3 P0Cout path, no lower carries"
+    },
+    {
+      "id": "I15",
+      "a": "0x7FFF",
+      "b": "0x0001",
+      "reason": "Ripple across all bits up to bit 15 with no final carry; block 3 has P=1? and cin=1 but cout=0 check: full chain ending at MSB sum"
+    },
+    {
+      "id": "I16",
+      "a": "0x0001",
+      "b": "0x0002",
+      "reason": "No carry propagation, no generate: independent bits, cout=0"
+    },
+    {
+      "id": "I17",
+      "a": "0x8000",
+      "b": "0x0001",
+      "reason": "One-hot operands at opposite ends, no carries, cout=0"
+    },
+    {
+      "id": "I18",
+      "a": "0x0100",
+      "b": "0x0F00",
+      "reason": "Generate at bit 8 plus propagate through rest of block 2, local carry exits block 2 into block 3 and is absorbed"
+    },
+    {
+      "id": "I19",
+      "a": "0x1234",
+      "b": "0xEDCB",
+      "reason": "Random-looking bitwise-complement pair: P=1 in all blocks with block_carry[0]=0, skip passes 0, cout=0"
+    },
+    {
+      "id": "I20",
+      "a": "0xA5C3",
+      "b": "0x3E7D",
+      "reason": "Random mix of generate/propagate/kill across blocks"
+    },
+    {
+      "id": "I21",
+      "a": "0xDEAD",
+      "b": "0xBEEF",
+      "reason": "Random operands producing mixed block carries and cout=1"
+    },
+    {
+      "id": "I22",
+      "a": "0x0F0F",
+      "b": "0x00F1",
+      "reason": "Block 0 generate then carry skipped through block 1 (P=1), absorbed in block 2"
+    },
+    {
+      "id": "I23",
+      "a": "0x3C5A",
+      "b": "0x96E1",
+      "reason": "Random operands, mixed carries across block boundaries"
+    },
+    {
+      "a": "0xAB57",
+      "b": "0x468A",
+      "targets": [
+        "FUNC near-skip block 0 bit 1",
+        "FUNC near-skip block 1 bit 5",
+        "FUNC near-skip block 2 bit 9",
+        "FUNC near-skip block 3 bit 12"
+      ],
+      "reason": "Block 0 uses a[3:0]=0111 and b[3:0]=1010. Bit 1 is the only non-propagating bit (both 1) and bits 0, 2, 3 propagate. cin=0 and ripple_cout=1, so they differ, and block_carry[1]=1. Block 1 uses a=0101 and b=1000. Bit 5 is the only kill bit (both 0), cin=1 and ripple_cout=0, so block_carry[2]=0. Block 2 uses a=1011 and b=0110. Bit 9 is the only generate bit, cin=0 and ripple_cout=1, so block_carry[3]=1. Block 3 uses a=1010 and b=0100. Bit 12 is the only kill bit (both 0), cin=1 and ripple_cout=0.",
+      "id": "C1_01"
+    },
+    {
+      "a": "0x5555",
+      "b": "0x8E2E",
+      "targets": [
+        "FUNC near-skip block 0 bit 2",
+        "FUNC near-skip block 1 bit 7",
+        "FUNC near-skip block 2 bit 10",
+        "FUNC near-skip block 3 bit 13"
+      ],
+      "reason": "Block 0 uses a=0101 and b=1110. Bit 2 is the only generate bit, bits 0, 1, 3 propagate, cin=0 and ripple_cout=1. Block 1 uses a=0101 and b=0010. Bit 7 is the only kill bit, cin=1 and ripple_cout=0. Block 2 uses a=0101 and b=1110. Bit 10 is the only generate bit, cin=0 and ripple_cout=1, which makes block_carry[3]=1. Block 3 uses a=0101 and b=1000. Bit 13 is the only kill bit, cin=1 and ripple_cout=0.",
+      "id": "C1_02"
+    },
+    {
+      "a": "0x9099",
+      "b": "0x2E0E",
+      "targets": [
+        "FUNC near-skip block 0 bit 3",
+        "FUNC near-skip block 2 bit 11",
+        "FUNC near-skip block 3 bit 14"
+      ],
+      "reason": "Block 0 uses a=1001 and b=1110. Bit 3 is the only generate bit, bits 0, 1, 2 propagate, cin=0 and ripple_cout=1. Block 1 is 0/0 (all kill), which absorbs the carry and gives block_carry[2]=0. Block 2 uses a=1001 and b=1110. Bit 11 is the only generate bit with cin=0, so ripple_cout=1 and block_carry[3]=1. Block 3 uses a=1001 and b=0010. Bit 14 is the only kill bit, cin=1 and ripple_cout=0.",
+      "id": "C1_03"
+    },
+    {
+      "a": "0x0F00",
+      "b": "0x0800",
+      "targets": [
+        "FUNC near-skip block 2 (bits 11:8)"
+      ],
+      "reason": "Block 2 nibbles are a=1111 and b=1000. Bits 8, 9 and 10 propagate (a!=b). Bit 11 is a generate (both 1), so it is the only non-propagating bit. The low 8 bits are 0, so block_carry[2]=0 while ripple_cout[2]=1, and the two differ.",
+      "id": "C2_01"
+    },
+    {
+      "a": "0x07FF",
+      "b": "0x0001",
+      "targets": [
+        "FUNC near-skip block 2 (bits 11:8)"
+      ],
+      "reason": "Block 2 nibbles are a=0111 and b=0000. Bits 8, 9 and 10 propagate. Bit 11 is a kill (both 0), so it is the only non-propagating bit. Blocks 0 and 1 carry through (0xFF+1), so block_carry[2]=1 while ripple_cout[2]=0, and the two differ. This is the kill-type variant.",
+      "id": "C2_02"
+    },
+    {
+      "a": "0x5000",
+      "b": "0xE000",
+      "targets": [
+        "FUNC near-skip block 3 (bits 15:12)"
+      ],
+      "reason": "Block 3 nibbles are a=0101 and b=1110. Bits 12, 13 and 15 propagate. Bit 14 is a generate (both 1), so it is the only non-propagating bit. The low 12 bits are 0, so block_carry[3]=0 while ripple_cout[3]=1, and the two differ.",
+      "id": "C2_03"
+    },
+    {
+      "a": "0x9FFF",
+      "b": "0x2001",
+      "targets": [
+        "FUNC near-skip block 3 (bits 15:12)"
+      ],
+      "reason": "Block 3 nibbles are a=1001 and b=0010. Bits 12, 13 and 15 propagate. Bit 14 is a kill (both 0), so it is the only non-propagating bit. The low 12 bits are FFF+001, so block_carry[3]=1 while ripple_cout[3]=0, and the two differ. This is the kill-type variant.",
+      "id": "C2_04"
+    }
+  ]
+}

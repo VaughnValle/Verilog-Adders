@@ -1,0 +1,251 @@
+{
+  "architecture": "KSA",
+  "width": 16,
+  "count": 31,
+  "source": "initial + coverage-guided iterations 1..2",
+  "patterns": [
+    {
+      "id": "I01",
+      "a": "0x0000",
+      "b": "0x0000",
+      "reason": "all zeros: no generate or propagate anywhere, cout=0"
+    },
+    {
+      "id": "I02",
+      "a": "0xFFFF",
+      "b": "0xFFFF",
+      "reason": "all ones: every bit generates, cout=1, tests G terms at every BigCircle level"
+    },
+    {
+      "id": "I03",
+      "a": "0xFFFF",
+      "b": "0x0000",
+      "reason": "all-propagate, no generate: all p-group nets high (p1/p2/p3/p4 spans), cin=0 so no carry, cout=0"
+    },
+    {
+      "id": "I04",
+      "a": "0xFFFF",
+      "b": "0x0001",
+      "reason": "full LSB-to-MSB propagation through the chain g[0] -> g1[1] -> g2 -> g3 -> g4[15] -> sc15 -> cout; cout=1, sum wraps"
+    },
+    {
+      "id": "I05",
+      "a": "0x5555",
+      "b": "0xAAAA",
+      "reason": "alternating bits complementary: all propagate, no carry out"
+    },
+    {
+      "id": "I06",
+      "a": "0xAAAA",
+      "b": "0xAAAA",
+      "reason": "alternating generate on odd bits only, with carries into even bits that do not propagate further; cout=1"
+    },
+    {
+      "id": "I07",
+      "a": "0x5555",
+      "b": "0x5555",
+      "reason": "alternating generate on even bits, carries ripple locally into odd bits, cout=0"
+    },
+    {
+      "id": "I08",
+      "a": "0x0001",
+      "b": "0x0001",
+      "reason": "one-hot at bit 0 generate only, local carry into bit 1 (distance-1 node g1[1])"
+    },
+    {
+      "id": "I09",
+      "a": "0x8000",
+      "b": "0x8000",
+      "reason": "one-hot MSB generate: cout=1 with sum=0, carry only from top bit generate path"
+    },
+    {
+      "id": "I10",
+      "a": "0x8000",
+      "b": "0x0000",
+      "reason": "one-hot MSB single operand, no carry, cout=0"
+    },
+    {
+      "id": "I11",
+      "a": "0x7FFF",
+      "b": "0x0001",
+      "reason": "carry from bit 0 reaches bit 15 sum but not cout (cout=0), tests c[14] into tr15 and boundary with cout"
+    },
+    {
+      "id": "I12",
+      "a": "0x0003",
+      "b": "0x0001",
+      "reason": "generate at bit 0 propagated through bit 1: span [1:0] node used by bc4_9 and bc3_5 lower pair g1[1]/p1[1]"
+    },
+    {
+      "id": "I13",
+      "a": "0x0007",
+      "b": "0x0001",
+      "reason": "carry through span [2:0] (g2[2]), the lower pair read by bc4_10"
+    },
+    {
+      "id": "I14",
+      "a": "0x000F",
+      "b": "0x0001",
+      "reason": "carry through span [3:0] (g2[3]), the lower pair read by bc4_11, carry into bit 4"
+    },
+    {
+      "id": "I15",
+      "a": "0x00FF",
+      "b": "0x0001",
+      "reason": "carry from bit 0 across bits 1-7 into bit 8 via g3[7] and bc4_8 using raw g[0] as lower pair"
+    },
+    {
+      "id": "I16",
+      "a": "0x07FF",
+      "b": "0x0001",
+      "reason": "carry through lower span [10:0] to bit 11, exercising level 3 and level 4 nodes bc4_10 and bc4_11 together"
+    },
+    {
+      "id": "I17",
+      "a": "0x00F0",
+      "b": "0x0010",
+      "reason": "generate at mid bit 4 propagating through bits 5-7 into bit 8: level 3 group spans [7:4] with no lower carry"
+    },
+    {
+      "id": "I18",
+      "a": "0x0100",
+      "b": "0xFF00",
+      "reason": "generate at bit 8 propagating through the upper byte to cout; upper-half group [15:8] while lower half is zero"
+    },
+    {
+      "id": "I19",
+      "a": "0x1234",
+      "b": "0xEDCB",
+      "reason": "complementary operands, all propagate with no generate, random-looking, cout=0"
+    },
+    {
+      "id": "I20",
+      "a": "0xA5C3",
+      "b": "0x3B7D",
+      "reason": "random mixed generate/propagate/kill, carry chains of varying lengths"
+    },
+    {
+      "id": "I21",
+      "a": "0xDEAD",
+      "b": "0xBEEF",
+      "reason": "random pair with cout=1, multiple overlapping group carries across level 2-4 nodes"
+    },
+    {
+      "id": "I22",
+      "a": "0x9E37",
+      "b": "0x79B9",
+      "reason": "random pair with long mixed carry chain crossing the byte boundary"
+    },
+    {
+      "a": "0xFFFF",
+      "b": "0xAAAA",
+      "targets": [
+        "bc1_2.e",
+        "bc1_4.e",
+        "bc1_8.e",
+        "bc1_10.e",
+        "bc1_12.e",
+        "bc1_14.e",
+        "bc1_<even>.G (-1 combo)",
+        "bc1_<even>.e (11 combo)"
+      ],
+      "reason": "Odd bits generate (a=1,b=1) and even bits propagate (a=1,b=0). For every even i, bc1_i gets Pi=p[i]=1 and GiPrev=g[i-1]=1, so e=1 (combo 11) and G is raised by e alone. This gives the 0->1 toggle on e.",
+      "id": "C1_01"
+    },
+    {
+      "a": "0xFFFF",
+      "b": "0x5555",
+      "targets": [
+        "bc1_3.e",
+        "bc1_11.e",
+        "bc1_13.e",
+        "bc1_15.e",
+        "bc1_<odd>.G (-1 combo)",
+        "bc1_<odd>.e (11 combo)"
+      ],
+      "reason": "Even bits generate and odd bits propagate. For odd i, p[i]=1 and g[i-1]=1, so e=1. Following the previous pattern, the even-node e values fall (1->0). The odd-node e values rise here, and the next pattern drops them, which covers bc1_13.e 1->0.",
+      "id": "C1_02"
+    },
+    {
+      "a": "0xFFFF",
+      "b": "0x6666",
+      "targets": [
+        "bc2_4.e",
+        "bc2_8.e",
+        "bc2_12.e",
+        "bc2_<4,8,12> e 11 combo",
+        "bc2_<4,8,12>.G (-1 combo)"
+      ],
+      "reason": "Each nibble (bit3..0) has b=0110 with a=1111, so bits 3 and 0 propagate and bits 2 and 1 generate. For i=4,8,12: p1[i]=p[i]&p[i-1]=1 (bit0 of the nibble and bit3 below it), and g1[i-2]=1 from the bit-2 generate. So e=Pi&GiPrev=1. The bc1 e nets also toggle back to 0 where this changes them.",
+      "id": "C1_03"
+    },
+    {
+      "a": "0xFFFF",
+      "b": "0xCCCC",
+      "targets": [
+        "bc2_5.e",
+        "bc2_9.e",
+        "bc2_13.e",
+        "bc2_14.e",
+        "bc2_15.e",
+        "bc2_<5,9,13> e 11 combo",
+        "bc2_<5,9,13>.G (-1 combo)"
+      ],
+      "reason": "Each nibble has b=1100 with a=1111, so bits 3 and 2 generate and bits 1 and 0 propagate. For i=5,9,13: p1[i]=p[i]&p[i-1]=1 (bits 1 and 0), and g1[i-2]=g[3]|... =1. So e=1. The next pattern drops bc2_14.e and bc2_15.e (1->0), because the previous pattern left them at 1.",
+      "id": "C1_04"
+    },
+    {
+      "a": "0x01F0",
+      "b": "0x0010",
+      "targets": [
+        "bc3_8.e",
+        "bc3_8.e 11 combo",
+        "bc3_8.G (-1 combo)"
+      ],
+      "reason": "Bit 4 generates and bits 5..8 propagate. p2[8] covers bits 8..5 and equals 1. g2[4] covers span [4:1] and equals 1 from the bit-4 generate. So e=Pi&GiPrev=1 at bc3_8.",
+      "id": "C1_05"
+    },
+    {
+      "a": "0x03E0",
+      "b": "0x0020",
+      "targets": [
+        "bc3_9.e",
+        "bc3_9.e 11 combo",
+        "bc3_9.G (-1 combo)"
+      ],
+      "reason": "Bit 5 generates and bits 6..9 propagate. p2[9]=1 and g2[5] (span [5:2])=1. So e=1 at bc3_9.",
+      "id": "C1_06"
+    },
+    {
+      "a": "0x07C0",
+      "b": "0x0040",
+      "targets": [
+        "bc3_10.e",
+        "bc3_10.e 11 combo",
+        "bc3_10.G (-1 combo)"
+      ],
+      "reason": "Bit 6 generates and bits 7..10 propagate. p2[10]=1 and g2[6] (span [6:3])=1. So e=1 at bc3_10. The bc3_8 and bc3_9 e values fall back to 0, which gives 1->0 toggles.",
+      "id": "C1_07"
+    },
+    {
+      "a": "0x0F80",
+      "b": "0x0080",
+      "targets": [
+        "bc3_11.e",
+        "bc3_11.e 11 combo",
+        "bc3_11.G (-1 combo)"
+      ],
+      "reason": "Bit 7 generates and bits 8..11 propagate. p2[11]=1 and g2[7] (span [7:4])=1. So e=1 at bc3_11. bc3_10.e falls to 0, which gives its 1->0 toggle.",
+      "id": "C1_08"
+    },
+    {
+      "a": "0x0000",
+      "b": "0x0000",
+      "targets": [
+        "adder16_tb_stimulus.dut.bc3_11.e"
+      ],
+      "reason": "C1_08 (a=0x0F80, b=0x0080) leaves bc3_11.e at 1, since p2[11]=1 and g2[7]=1. With a=b=0 every p and g is 0, so e = Pi & GiPrev falls to 0. This gives the missing 1->0 toggle.",
+      "id": "C2_01"
+    }
+  ]
+}

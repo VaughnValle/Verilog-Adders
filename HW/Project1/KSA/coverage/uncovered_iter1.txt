@@ -1,0 +1,4 @@
+TOGGLE adder16_tb_stimulus.dut.cin: never 0->1 bits [0], never 1->0 bits [0]
+TOGGLE adder16_tb_stimulus.dut.bc3_11.e: never 0->1 bits [-], never 1->0 bits [0]
+TOGGLE adder16_tb_stimulus.dut.tr0.CiPrev: never 0->1 bits [0], never 1->0 bits [0]
+COMB   adder16_tb_stimulus.dut.tr0 line 18: `assign Si = Pi ^ CiPrev` sub1 (2/4) missed input combos ['01', '11'] of ['00', '01', '10', '11']
