@@ -1,0 +1,2 @@
+KSA spec-conformance check of KSA/final_adder16.v: instances {'Square': 16, 'BigCircle': 49, 'SmallCircle': 16, 'Triangle': 16}
+PASSED: ports, internal wires, leaf equations, instances and every connection match spec v1

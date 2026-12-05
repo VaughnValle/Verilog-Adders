@@ -1,0 +1,2 @@
+instances: {'Square': 16, 'BigCircle': 49, 'SmallCircle': 16, 'Triangle': 16}
+PASSED

@@ -1,0 +1,5 @@
+$ (cd CSkipA; vvp build/adder16_smoke_prose_only_iter1.vvp)
+SMOKE PASS: 13 vectors
+smoke_verification/adder16_tb_smoke.v:68: $finish called at 130000 (1ps)
+[exit 0]
+

@@ -1,0 +1,15 @@
+instances: {'RCA4': 4, 'SkipLogic': 4}
+module `FA` lacks internal wire(s) ['w0', 'w1', 'w2'] required by the spec
+module `FA`: required equation `assign w0 = a ^ b;` not found
+module `FA`: required equation `assign sum = w0 ^ cin;` not found
+module `FA`: required equation `assign w1 = w0 & cin;` not found
+module `FA`: required equation `assign w2 = a & b;` not found
+module `FA`: required equation `assign cout = w1 | w2;` not found
+module `SkipLogic` lacks internal wire(s) ['nP'] required by the spec
+module `SkipLogic`: required equation `assign nP = ~P;` not found
+module `SkipLogic`: required equation `assign P0Cout = nP & cout;` not found
+module `RCA4` must declare `wire [3:1] c` (spec §4)
+`fa0` connections are {'sum': 'sum[0]', 'cout': 'c1', 'a': 'a[0]', 'b': 'b[0]', 'cin': 'cin'}, spec says {'sum': 'sum[0]', 'cout': 'c[1]', 'a': 'a[0]', 'b': 'b[0]', 'cin': 'cin'}
+`fa1` connections are {'sum': 'sum[1]', 'cout': 'c2', 'a': 'a[1]', 'b': 'b[1]', 'cin': 'c1'}, spec says {'sum': 'sum[1]', 'cout': 'c[2]', 'a': 'a[1]', 'b': 'b[1]', 'cin': 'c[1]'}
+`fa2` connections are {'sum': 'sum[2]', 'cout': 'c3', 'a': 'a[2]', 'b': 'b[2]', 'cin': 'c2'}, spec says {'sum': 'sum[2]', 'cout': 'c[3]', 'a': 'a[2]', 'b': 'b[2]', 'cin': 'c[2]'}
+`fa3` connections are {'sum': 'sum[3]', 'cout': 'cout', 'a': 'a[3]', 'b': 'b[3]', 'cin': 'c3'}, spec says {'sum': 'sum[3]', 'cout': 'cout', 'a': 'a[3]', 'b': 'b[3]', 'cin': 'c[3]'}

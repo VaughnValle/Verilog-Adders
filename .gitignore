@@ -18,3 +18,6 @@ HW/portkey_api.txt
 HW/Project1/**/build/
 __pycache__/
 logs_llm_check/
+
+# Project 1 evidence logs must be committed (overrides the LaTeX *.log rule above)
+!HW/Project1/**/*.log

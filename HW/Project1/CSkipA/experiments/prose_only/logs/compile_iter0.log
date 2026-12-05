@@ -1,0 +1,10 @@
+$ (cd CSkipA; iverilog -g2012 -Wall -s adder16_tb_smoke -o build/adder16_smoke_prose_only_iter0.vvp experiments/prose_only/rtl_iterations/rtl_iter_0.v smoke_verification/adder16_tb_smoke.v)
+warning: Some design elements have no explicit time unit and/or
+       : time precision. This may cause confusing timing results.
+       : Affected design elements are:
+       :   -- module CSkipA16 declared here: experiments/prose_only/rtl_iterations/rtl_iter_0.v:61
+       :   -- module FA declared here: experiments/prose_only/rtl_iterations/rtl_iter_0.v:1
+       :   -- module RCA4 declared here: experiments/prose_only/rtl_iterations/rtl_iter_0.v:44
+       :   -- module SkipLogic declared here: experiments/prose_only/rtl_iterations/rtl_iter_0.v:19
+[exit 0]
+

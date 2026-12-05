@@ -31,6 +31,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))   # for golden_model.py
 
 import audit as audit_mod
+import structure_check
 import covparse
 import llm
 import tbgen
@@ -80,12 +81,15 @@ def cmd_smoke_tb(arch: Arch, _):
     print("wrote", out)
 
 
-def compile_and_smoke(arch: Arch, rtl: Path, n: int) -> dict:
+def compile_and_smoke(arch: Arch, rtl: Path, n: int, out: Path | None = None) -> dict:
+    """Compile + run the FIXED smoke TB. `out` = where logs go (arch dir, or an experiment dir)."""
     d = arch.dir
+    out = out or d
+    tag = "" if out == d else out.name + "_"
     smoke = d / "smoke_verification" / "adder16_tb_smoke.v"
-    vvp = d / "build" / f"adder16_smoke_iter{n}.vvp"
+    vvp = d / "build" / f"adder16_smoke_{tag}iter{n}.vvp"
     vvp.parent.mkdir(exist_ok=True)
-    clog = d / "logs" / f"compile_iter{n}.log"
+    clog = out / "logs" / f"compile_iter{n}.log"
     clog.unlink(missing_ok=True)
     c = run(["iverilog", "-g2012", "-Wall", "-s", "adder16_tb_smoke", "-o", str(vvp.relative_to(d)),
              str(rtl.relative_to(d)), str(smoke.relative_to(d))], clog, d)
@@ -94,28 +98,62 @@ def compile_and_smoke(arch: Arch, rtl: Path, n: int) -> dict:
     if c.returncode:
         res["smoke"] = "not run"
         return res
-    slog = d / "logs" / f"smoke_iter{n}.log"
+    slog = out / "logs" / f"smoke_iter{n}.log"
     slog.unlink(missing_ok=True)
     s = run(["vvp", str(vvp.relative_to(d))], slog, d)
     ok = "SMOKE PASS" in s.stdout and "SMOKE FAIL" not in s.stdout
     res.update({"smoke": "pass" if ok else "fail", "smoke_log": str(slog.relative_to(d)),
                 "smoke_output": s.stdout.strip()})
-    shutil.copy(slog, d / "smoke_verification" / f"smoke_output_iter{n}.log")
+    sdir = d / "smoke_verification" if out == d else out / "smoke_verification"
+    sdir.mkdir(exist_ok=True)
+    shutil.copy(slog, sdir / f"smoke_output_iter{n}.log")
     return res
+
+
+def audit_rtl(arch: Arch, rtl: Path, out: Path, n: int) -> list[str]:
+    """Forbidden-construct audit + spec-conformance check. Returns hard failures (fed to repair)."""
+    report, hard = audit_mod.audit(arch, rtl)
+    (out / "logs" / f"audit_iter{n}.md").write_text(report)
+    conf, counts = structure_check.check(arch.name, rtl)
+    (out / "logs" / f"conformance_iter{n}.log").write_text(
+        f"instances: {counts}\n" + ("PASSED\n" if not conf else "\n".join(conf) + "\n"))
+    if conf:
+        shown = conf[:40]
+        if len(conf) > 40:
+            shown.append(f"... and {len(conf) - 40} more deviations of the same kinds")
+        hard = hard + [f"SPEC CONFORMANCE: {e}" for e in shown]
+    return hard
 
 
 def cmd_rtl(arch: Arch, args):
     d = arch.dir
-    spec = spec_text(arch)
+    # --spec/--tag run a separate, labelled experiment (e.g. a prose-only spec) under
+    # experiments/<tag>/ and never touch final_adder16.v or the main trajectory.
+    spec = (d / args.spec).read_text() if args.spec else spec_text(arch)
+    out = d / "experiments" / args.tag if args.tag else d
+    for sub in ("prompts", "rtl_iterations", "logs"):
+        (out / sub).mkdir(parents=True, exist_ok=True)
     smoke = d / "smoke_verification" / "adder16_tb_smoke.v"
     if not smoke.exists():
         sys.exit("Run `smoke-tb` first: the smoke testbench must exist (and stay fixed) before generation.")
-    traj_f = d / "logs" / "rtl_trajectory.json"
+    traj_f = out / "logs" / "rtl_trajectory.json"
     traj = json.loads(traj_f.read_text()) if traj_f.exists() else []
     n = args.start if args.start is not None else len(traj)
     prev = None
     if n > 0:
         prev = traj[n - 1]
+        if args.reaudit:
+            # Re-check the saved attempt with the current audit (e.g. after adding the
+            # spec-conformance check) and record that this happened.
+            hard = audit_rtl(arch, d / prev["rtl"], out, prev["iter"])
+            prev["audit_hard"] = hard
+            prev["status"] = "PASS" if prev["compile"] == "pass" and prev["smoke"] == "pass" and not hard else "FAIL"
+            prev["reaudit_note"] = "re-audited with scripts/structure_check.py (spec-conformance) before continuing"
+            traj = [t if t["iter"] != prev["iter"] else prev for t in traj]
+            traj_f.write_text(json.dumps(traj, indent=2))
+            print(f"re-audit of iter {prev['iter']}: {len(hard)} hard finding(s) -> {prev['status']}")
+            if prev["status"] == "PASS":
+                return
     while n < args.max_iter:
         if prev is None:
             user = (f"Generate synthesizable Verilog RTL implementing this specification exactly.\n\n"
@@ -126,7 +164,7 @@ def cmd_rtl(arch: Arch, args):
             if prev["compile"] == "fail":
                 kind, evidence = "COMPILATION (Icarus Verilog, iverilog -g2012 -Wall)", prev["compile_output"]
             elif prev.get("audit_hard"):
-                kind, evidence = ("ARCHITECTURE AUDIT (forbidden constructs)",
+                kind, evidence = ("ARCHITECTURE AUDIT (forbidden constructs and conformance to the specification)",
                                   "\n".join(prev["audit_hard"]))
             else:
                 kind, evidence = ("SMOKE SIMULATION (fixed testbench; expected values = a + b)",
@@ -139,18 +177,16 @@ def cmd_rtl(arch: Arch, args):
                     "preserving the specified architecture. The testbench is fixed and must not be "
                     f"worked around.\n\n{interface_rules(arch)}\n\n{OUTPUT_FORMAT}")
         msgs = [{"role": "system", "content": SYSTEM_RTL}, {"role": "user", "content": user}]
-        reply = llm.chat(msgs, d / "prompts" / f"rtl_iter_{n}")
-        rtl = d / "rtl_iterations" / f"rtl_iter_{n}.v"
+        reply = llm.chat(msgs, out / "prompts" / f"rtl_iter_{n}")
+        rtl = out / "rtl_iterations" / f"rtl_iter_{n}.v"
         rtl.write_text(extract_verilog(reply))
         m = re.search(r"CHANGE SUMMARY:\s*(.*)", reply)
         rec = {"iter": n, "rtl": str(rtl.relative_to(d)),
-               "prompt": f"prompts/rtl_iter_{n}_prompt.md", "response": f"prompts/rtl_iter_{n}_response.md",
+               "prompt": str((out / "prompts" / f"rtl_iter_{n}_prompt.md").relative_to(d)),
+               "response": str((out / "prompts" / f"rtl_iter_{n}_response.md").relative_to(d)),
                "change_summary": m.group(1).strip() if m else "", "repairing": prev["iter"] if prev else None}
-        rec.update(compile_and_smoke(arch, rtl, n))
-        hard = []
-        if rec["compile"] == "pass":
-            report, hard = audit_mod.audit(arch, rtl)
-            (d / "logs" / f"audit_iter{n}.md").write_text(report)
+        rec.update(compile_and_smoke(arch, rtl, n, out))
+        hard = audit_rtl(arch, rtl, out, n) if rec["compile"] == "pass" else []
         rec["audit_hard"] = hard
         rec["status"] = ("PASS" if rec["compile"] == "pass" and rec["smoke"] == "pass" and not hard
                          else "FAIL")
@@ -158,8 +194,9 @@ def cmd_rtl(arch: Arch, args):
         traj_f.write_text(json.dumps(traj, indent=2))
         print(f"iter {n}: compile={rec['compile']} smoke={rec['smoke']} audit_hard={len(hard)} -> {rec['status']}")
         if rec["status"] == "PASS":
-            shutil.copy(rtl, d / "final_adder16.v")
-            print(f"accepted rtl_iter_{n}.v -> final_adder16.v  (now do the manual architecture audit)")
+            target = d / "final_adder16.v" if out == d else out / "accepted_rtl.v"
+            shutil.copy(rtl, target)
+            print(f"accepted rtl_iter_{n}.v -> {target.relative_to(d)}  (now do the manual architecture audit)")
             return
         prev, n = rec, n + 1
     print("max iterations reached without a passing design; inspect logs/ and consider a spec revision.")
@@ -442,6 +479,10 @@ def main():
     ap.add_argument("--max-new", type=int, default=12)
     ap.add_argument("--max-targets", type=int, default=150)
     ap.add_argument("--rtl")
+    ap.add_argument("--spec", help="rtl: alternate spec file (relative to the arch dir)")
+    ap.add_argument("--tag", help="rtl: write to experiments/<tag>/ instead of the main flow")
+    ap.add_argument("--reaudit", action="store_true",
+                    help="rtl: re-audit the last saved iteration with the current checks before continuing")
     ap.add_argument("--n", type=int, default=1000)
     ap.add_argument("--seed", type=int, default=2026)
     ap.add_argument("--buggy", default="bug_experiment/buggy_adder16.v")

@@ -50,6 +50,11 @@ python3 test_golden_model.py                      # validate the oracle
 python3 scripts/flow.py smoke-tb A                # fixed smoke TB (already generated)
 python3 scripts/flow.py rtl A                     # Phase III generate/compile/smoke/repair (<=5 iters)
 python3 scripts/flow.py audit A                   # automated part of the architecture audit
+python3 scripts/structure_check.py A              # spec-conformance check (also run inside `rtl`)
+
+# Spec-precision experiment (separate; never touches final_adder16.v)
+python3 scripts/make_prose_spec.py A              # strip code blocks + tables from spec v1
+python3 scripts/flow.py rtl A --spec experiments/prose_only/adder16_spec_prose_only.md --tag prose_only
 python3 scripts/flow.py patterns A                # Phase IV initial LLM patterns
 python3 scripts/flow.py cov A --iter 0            # Phase V baseline coverage
 python3 scripts/flow.py refine A --iter 1         # Phase V coverage-guided round 1 (repeat 2..5)

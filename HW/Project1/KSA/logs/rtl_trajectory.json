@@ -1,0 +1,19 @@
+[
+  {
+    "iter": 0,
+    "rtl": "rtl_iterations/rtl_iter_0.v",
+    "prompt": "prompts/rtl_iter_0_prompt.md",
+    "response": "prompts/rtl_iter_0_response.md",
+    "change_summary": "I wrote `KSA16` as a four-level Kogge\u2013Stone adder with all 49 `BigCircle` instances written out explicitly. The lower-pair sources follow the \"most recent level\" rule from \u00a75, and the leaf cells use the specified bitwise `assign` equations. I have not simulated or synthesized it.",
+    "repairing": null,
+    "compile": "pass",
+    "compile_log": "logs/compile_iter0.log",
+    "compile_output": "warning: Some design elements have no explicit time unit and/or\n       : time precision. This may cause confusing timing results.\n       : Affected design elements are:\n       :   -- module BigCircle declared here: rtl_iterations/rtl_iter_0.v:6\n       :   -- module KSA16 declared here: rtl_iterations/rtl_iter_0.v:21\n       :   -- module SmallCircle declared here: rtl_iterations/rtl_iter_0.v:13\n       :   -- module Square declared here: rtl_iterations/rtl_iter_0.v:1\n       :   -- module Triangle declared here: rtl_iterations/rtl_iter_0.v:17",
+    "smoke": "pass",
+    "smoke_log": "logs/smoke_iter0.log",
+    "smoke_output": "SMOKE PASS: 13 vectors\nsmoke_verification/adder16_tb_smoke.v:68: $finish called at 130000 (1ps)",
+    "audit_hard": [],
+    "status": "PASS",
+    "reaudit_note": "re-audited with scripts/structure_check.py (spec-conformance) before continuing"
+  }
+]
