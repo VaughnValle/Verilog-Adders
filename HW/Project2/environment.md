@@ -23,10 +23,9 @@ Every baseline and candidate in this series uses exactly the configuration below
 | Source | https://raw.githubusercontent.com/The-OpenROAD-Project/OpenROAD-flow-scripts/master/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib |
 | Units | time `1ns` in the file; ABC reports delay in **ps**; capacitance **fF**; area **um^2** (sum of cell areas) |
 
-The local OpenROAD-flow-scripts copy matches the frozen S1 hash. The course archive
-`NangateOpenCellLibrary_typical.zip` was unavailable for comparison. Compare the SHA-256 of its
-extracted Liberty file with this value. A different library requires a separate experiment series
-with fresh measurements of both baselines and all candidates.
+The local OpenROAD-flow-scripts copy matches the frozen S1 hash. The Liberty file extracted from the
+course archive `NangateOpenCellLibrary_typical.zip` has the same SHA-256 and is byte-identical
+(`cmp`), so every S1 measurement used the course library.
 
 ## ABC settings
 

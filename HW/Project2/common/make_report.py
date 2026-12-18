@@ -201,8 +201,8 @@ are stored in every `result.json`.
 - One library corner, one width (16 bits), one ABC script and `-D` setting; ABC `stime` delay is an
   estimate, not signoff timing; no power analysis.
 - Search budget: 5 proposals per track; LLM sampling not controllable (raw responses saved).
-- Library copy from OpenROAD-flow-scripts; SHA-256 must be compared with the course copy
-  (`common/resynth_all.py` re-runs everything for a new copy).
+- Library copy from OpenROAD-flow-scripts; byte-identical to the course archive's Liberty file
+  (same SHA-256). `common/resynth_all.py` would re-run everything for a different copy.
 - Architecture guard is heuristic; topology labels come from measured prefix cell counts/depth.
 
 > ✍️ Lessons learned (3–5 bullets in your own words).

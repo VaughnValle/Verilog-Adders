@@ -316,9 +316,9 @@ one ABC target. ABC delay estimates exclude routed interconnect and do not estab
 Power was outside the experiment. Five proposals per track cannot establish an optimum. The saved
 responses make the measurements reproducible even if a new model run proposes different RTL.
 
-The local library matches the recorded OpenROAD-flow-scripts SHA-256. The instructor’s archive
-was unavailable for comparison. If the hashes differ, both baselines and all proposals need a
-separate measurement series using the course copy.
+The local library matches the recorded OpenROAD-flow-scripts SHA-256. The Liberty file in the
+instructor’s archive has the same SHA-256 and is byte-identical, so every measurement used the
+course library.
 
 ### Lessons
 
