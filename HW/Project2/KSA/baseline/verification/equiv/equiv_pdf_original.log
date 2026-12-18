@@ -1,0 +1,2785 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.66 (git sha1 86f2ddebc-dirty, g++ 16.1.1 -march=x86-64-v3 -mtune=haswell -O3 -fno-plt -fexceptions -fstack-clash-protection -fcf-protection -mpclmul -ffile-prefix-map=/startdir/src=/usr/src/debug/yosys -fPIC -O3) [startdir/yosys at makepkg]
+
+-- Executing script file `KSA/baseline/verification/equiv/equiv_run_pdf_original.ys' --
+
+1. Executing Verilog-2005 frontend: KSA/baseline/adder16_baseline.v
+Parsing SystemVerilog input from `KSA/baseline/adder16_baseline.v' to AST representation.
+Generating RTLIL representation for module `\Square'.
+Generating RTLIL representation for module `\BigCircle'.
+Generating RTLIL representation for module `\SmallCircle'.
+Generating RTLIL representation for module `\Triangle'.
+Generating RTLIL representation for module `\KSA16'.
+Successfully finished Verilog frontend.
+
+2. Executing PREP pass.
+
+2.1. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1.1. Analyzing design hierarchy..
+Top module:  \KSA16
+Used module:     \Triangle
+Used module:     \SmallCircle
+Used module:     \BigCircle
+Used module:     \Square
+
+2.1.2. Analyzing design hierarchy..
+Top module:  \KSA16
+Used module:     \Triangle
+Used module:     \SmallCircle
+Used module:     \BigCircle
+Used module:     \Square
+Removed 0 unused modules.
+
+2.2. Executing PROC pass (convert processes to netlists).
+
+2.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+2.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+2.2.4. Executing PROC_INIT pass (extract init attributes).
+
+2.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+2.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+2.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+2.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+2.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module KSA16.
+Optimizing module Triangle.
+Optimizing module SmallCircle.
+Optimizing module BigCircle.
+Optimizing module Square.
+
+2.3. Executing FLATTEN pass (flatten design).
+Deleting now unused module Triangle.
+Deleting now unused module SmallCircle.
+Deleting now unused module BigCircle.
+Deleting now unused module Square.
+<suppressed ~97 debug messages>
+
+2.4. Executing FUTURE pass.
+
+2.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module KSA16.
+<suppressed ~1 debug messages>
+
+2.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \KSA16..
+Removed 15 unused cells and 222 unused wires.
+<suppressed ~43 debug messages>
+
+2.7. Executing CHECK pass (checking for obvious problems).
+Checking module KSA16...
+Found and reported 0 problems.
+
+2.8. Executing OPT pass (performing simple optimizations).
+
+2.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module KSA16.
+
+2.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\KSA16'.
+Computing hashes of 276 cells of `\KSA16'.
+Finding duplicate cells in `\KSA16'.
+Removed a total of 0 cells.
+
+2.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \KSA16..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+2.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \KSA16.
+Performed a total of 0 changes.
+
+2.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\KSA16'.
+Computing hashes of 276 cells of `\KSA16'.
+Finding duplicate cells in `\KSA16'.
+Removed a total of 0 cells.
+
+2.8.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \KSA16..
+
+2.8.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module KSA16.
+
+2.8.8. Finished fast OPT passes. (There is nothing left to do.)
+
+2.9. Executing WREDUCE pass (reducing word size of cells).
+
+2.10. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \KSA16..
+
+2.11. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+2.12. Executing OPT pass (performing simple optimizations).
+
+2.12.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module KSA16.
+
+2.12.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\KSA16'.
+Computing hashes of 276 cells of `\KSA16'.
+Finding duplicate cells in `\KSA16'.
+Removed a total of 0 cells.
+
+2.12.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \KSA16..
+
+2.12.4. Finished fast OPT passes.
+
+2.13. Executing SORT pass.
+
+2.14. Printing statistics.
+
+=== KSA16 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      476 wires
+      649 wire bits
+      476 public wires
+      649 public wire bits
+        4 ports
+       49 port bits
+      276 cells
+       99   $and
+       49   $or
+       97   $scopeinfo
+       31   $xor
+
+2.15. Executing CHECK pass (checking for obvious problems).
+Checking module KSA16...
+Found and reported 0 problems.
+Renaming module KSA16 to gold.
+
+3. Executing Verilog-2005 frontend: KSA/baseline/adder16_baseline.v
+Parsing SystemVerilog input from `KSA/baseline/adder16_baseline.v' to AST representation.
+Generating RTLIL representation for module `\Square'.
+Generating RTLIL representation for module `\BigCircle'.
+Generating RTLIL representation for module `\SmallCircle'.
+Generating RTLIL representation for module `\Triangle'.
+Generating RTLIL representation for module `\KSA16'.
+Successfully finished Verilog frontend.
+
+4. Executing PREP pass.
+
+4.1. Executing HIERARCHY pass (managing design hierarchy).
+
+4.1.1. Analyzing design hierarchy..
+Top module:  \KSA16
+Used module:     \Triangle
+Used module:     \SmallCircle
+Used module:     \BigCircle
+Used module:     \Square
+
+4.1.2. Analyzing design hierarchy..
+Top module:  \KSA16
+Used module:     \Triangle
+Used module:     \SmallCircle
+Used module:     \BigCircle
+Used module:     \Square
+Removed 0 unused modules.
+
+4.2. Executing PROC pass (convert processes to netlists).
+
+4.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+4.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+4.2.4. Executing PROC_INIT pass (extract init attributes).
+
+4.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+4.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+4.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+4.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+4.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+4.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+4.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module KSA16.
+Optimizing module Triangle.
+Optimizing module SmallCircle.
+Optimizing module BigCircle.
+Optimizing module Square.
+
+4.3. Executing FLATTEN pass (flatten design).
+Deleting now unused module Triangle.
+Deleting now unused module SmallCircle.
+Deleting now unused module BigCircle.
+Deleting now unused module Square.
+<suppressed ~97 debug messages>
+
+4.4. Executing FUTURE pass.
+
+4.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module KSA16.
+<suppressed ~1 debug messages>
+
+4.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \KSA16..
+Removed 15 unused cells and 222 unused wires.
+<suppressed ~43 debug messages>
+
+4.7. Executing CHECK pass (checking for obvious problems).
+Checking module KSA16...
+Found and reported 0 problems.
+
+4.8. Executing OPT pass (performing simple optimizations).
+
+4.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module KSA16.
+
+4.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\KSA16'.
+Computing hashes of 276 cells of `\KSA16'.
+Finding duplicate cells in `\KSA16'.
+Removed a total of 0 cells.
+
+4.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \KSA16..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+4.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \KSA16.
+Performed a total of 0 changes.
+
+4.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\KSA16'.
+Computing hashes of 276 cells of `\KSA16'.
+Finding duplicate cells in `\KSA16'.
+Removed a total of 0 cells.
+
+4.8.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \KSA16..
+
+4.8.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module KSA16.
+
+4.8.8. Finished fast OPT passes. (There is nothing left to do.)
+
+4.9. Executing WREDUCE pass (reducing word size of cells).
+
+4.10. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \KSA16..
+
+4.11. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+4.12. Executing OPT pass (performing simple optimizations).
+
+4.12.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module KSA16.
+
+4.12.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\KSA16'.
+Computing hashes of 276 cells of `\KSA16'.
+Finding duplicate cells in `\KSA16'.
+Removed a total of 0 cells.
+
+4.12.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \KSA16..
+
+4.12.4. Finished fast OPT passes.
+
+4.13. Executing SORT pass.
+
+4.14. Printing statistics.
+
+=== KSA16 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      476 wires
+      649 wire bits
+      476 public wires
+      649 public wire bits
+        4 ports
+       49 port bits
+      276 cells
+       99   $and
+       49   $or
+       97   $scopeinfo
+       31   $xor
+
+4.15. Executing CHECK pass (checking for obvious problems).
+Checking module KSA16...
+Found and reported 0 problems.
+Renaming module KSA16 to gate.
+
+5. Executing EQUIV_MAKE pass (creating equiv checking module).
+Presumably equivalent wires: a_gold (\a_gold), a_gate (\a_gate) -> a
+Presumably equivalent wires: b_gold (\b_gold), b_gate (\b_gate) -> b
+Presumably equivalent wires: bc1_1.G_gold (\bc2_3.GiPrev_gold), bc1_1.G_gate (\bc2_3.GiPrev_gate) -> bc1_1.G
+Presumably equivalent wires: bc1_1.Gi_gold (\bc1_1.Gi_gold), bc1_1.Gi_gate (\bc1_1.Gi_gate) -> bc1_1.Gi
+Presumably equivalent wires: bc1_1.GiPrev_gold (\bc1_1.GiPrev_gold), bc1_1.GiPrev_gate (\bc1_1.GiPrev_gate) -> bc1_1.GiPrev
+Presumably equivalent wires: bc1_1.Pi_gold (\bc1_1.Pi_gold), bc1_1.Pi_gate (\bc1_1.Pi_gate) -> bc1_1.Pi
+Presumably equivalent wires: bc1_1.PiPrev_gold (\bc1_1.PiPrev_gold), bc1_1.PiPrev_gate (\bc1_1.PiPrev_gate) -> bc1_1.PiPrev
+Presumably equivalent wires: bc1_1.e_gold (\bc1_1.e_gold), bc1_1.e_gate (\bc1_1.e_gate) -> bc1_1.e
+Presumably equivalent wires: bc1_10.G_gold (\bc2_10.Gi_gold), bc1_10.G_gate (\bc2_10.Gi_gate) -> bc1_10.G
+Presumably equivalent wires: bc1_10.Gi_gold (\bc1_10.Gi_gold), bc1_10.Gi_gate (\bc1_10.Gi_gate) -> bc1_10.Gi
+Presumably equivalent wires: bc1_10.GiPrev_gold (\bc1_10.GiPrev_gold), bc1_10.GiPrev_gate (\bc1_10.GiPrev_gate) -> bc1_10.GiPrev
+Presumably equivalent wires: bc1_10.P_gold (\bc2_10.Pi_gold), bc1_10.P_gate (\bc2_10.Pi_gate) -> bc1_10.P
+Presumably equivalent wires: bc1_10.Pi_gold (\bc1_10.Pi_gold), bc1_10.Pi_gate (\bc1_10.Pi_gate) -> bc1_10.Pi
+Presumably equivalent wires: bc1_10.PiPrev_gold (\bc1_10.PiPrev_gold), bc1_10.PiPrev_gate (\bc1_10.PiPrev_gate) -> bc1_10.PiPrev
+Presumably equivalent wires: bc1_10.e_gold (\bc1_10.e_gold), bc1_10.e_gate (\bc1_10.e_gate) -> bc1_10.e
+Presumably equivalent wires: bc1_11.G_gold (\bc2_11.Gi_gold), bc1_11.G_gate (\bc2_11.Gi_gate) -> bc1_11.G
+Presumably equivalent wires: bc1_11.Gi_gold (\bc1_11.Gi_gold), bc1_11.Gi_gate (\bc1_11.Gi_gate) -> bc1_11.Gi
+Presumably equivalent wires: bc1_11.GiPrev_gold (\bc1_10.Gi_gold), bc1_11.GiPrev_gate (\bc1_10.Gi_gate) -> bc1_11.GiPrev
+Presumably equivalent wires: bc1_11.P_gold (\bc2_11.Pi_gold), bc1_11.P_gate (\bc2_11.Pi_gate) -> bc1_11.P
+Presumably equivalent wires: bc1_11.Pi_gold (\bc1_11.Pi_gold), bc1_11.Pi_gate (\bc1_11.Pi_gate) -> bc1_11.Pi
+Presumably equivalent wires: bc1_11.PiPrev_gold (\bc1_10.Pi_gold), bc1_11.PiPrev_gate (\bc1_10.Pi_gate) -> bc1_11.PiPrev
+Presumably equivalent wires: bc1_11.e_gold (\bc1_11.e_gold), bc1_11.e_gate (\bc1_11.e_gate) -> bc1_11.e
+Presumably equivalent wires: bc1_12.G_gold (\bc2_12.Gi_gold), bc1_12.G_gate (\bc2_12.Gi_gate) -> bc1_12.G
+Presumably equivalent wires: bc1_12.Gi_gold (\bc1_12.Gi_gold), bc1_12.Gi_gate (\bc1_12.Gi_gate) -> bc1_12.Gi
+Presumably equivalent wires: bc1_12.GiPrev_gold (\bc1_11.Gi_gold), bc1_12.GiPrev_gate (\bc1_11.Gi_gate) -> bc1_12.GiPrev
+Presumably equivalent wires: bc1_12.P_gold (\bc2_12.Pi_gold), bc1_12.P_gate (\bc2_12.Pi_gate) -> bc1_12.P
+Presumably equivalent wires: bc1_12.Pi_gold (\bc1_12.Pi_gold), bc1_12.Pi_gate (\bc1_12.Pi_gate) -> bc1_12.Pi
+Presumably equivalent wires: bc1_12.PiPrev_gold (\bc1_11.Pi_gold), bc1_12.PiPrev_gate (\bc1_11.Pi_gate) -> bc1_12.PiPrev
+Presumably equivalent wires: bc1_12.e_gold (\bc1_12.e_gold), bc1_12.e_gate (\bc1_12.e_gate) -> bc1_12.e
+Presumably equivalent wires: bc1_13.G_gold (\bc2_13.Gi_gold), bc1_13.G_gate (\bc2_13.Gi_gate) -> bc1_13.G
+Presumably equivalent wires: bc1_13.Gi_gold (\bc1_13.Gi_gold), bc1_13.Gi_gate (\bc1_13.Gi_gate) -> bc1_13.Gi
+Presumably equivalent wires: bc1_13.GiPrev_gold (\bc1_12.Gi_gold), bc1_13.GiPrev_gate (\bc1_12.Gi_gate) -> bc1_13.GiPrev
+Presumably equivalent wires: bc1_13.P_gold (\bc2_13.Pi_gold), bc1_13.P_gate (\bc2_13.Pi_gate) -> bc1_13.P
+Presumably equivalent wires: bc1_13.Pi_gold (\bc1_13.Pi_gold), bc1_13.Pi_gate (\bc1_13.Pi_gate) -> bc1_13.Pi
+Presumably equivalent wires: bc1_13.PiPrev_gold (\bc1_12.Pi_gold), bc1_13.PiPrev_gate (\bc1_12.Pi_gate) -> bc1_13.PiPrev
+Presumably equivalent wires: bc1_13.e_gold (\bc1_13.e_gold), bc1_13.e_gate (\bc1_13.e_gate) -> bc1_13.e
+Presumably equivalent wires: bc1_14.G_gold (\bc2_14.Gi_gold), bc1_14.G_gate (\bc2_14.Gi_gate) -> bc1_14.G
+Presumably equivalent wires: bc1_14.Gi_gold (\bc1_14.Gi_gold), bc1_14.Gi_gate (\bc1_14.Gi_gate) -> bc1_14.Gi
+Presumably equivalent wires: bc1_14.GiPrev_gold (\bc1_13.Gi_gold), bc1_14.GiPrev_gate (\bc1_13.Gi_gate) -> bc1_14.GiPrev
+Presumably equivalent wires: bc1_14.P_gold (\bc2_14.Pi_gold), bc1_14.P_gate (\bc2_14.Pi_gate) -> bc1_14.P
+Presumably equivalent wires: bc1_14.Pi_gold (\bc1_14.Pi_gold), bc1_14.Pi_gate (\bc1_14.Pi_gate) -> bc1_14.Pi
+Presumably equivalent wires: bc1_14.PiPrev_gold (\bc1_13.Pi_gold), bc1_14.PiPrev_gate (\bc1_13.Pi_gate) -> bc1_14.PiPrev
+Presumably equivalent wires: bc1_14.e_gold (\bc1_14.e_gold), bc1_14.e_gate (\bc1_14.e_gate) -> bc1_14.e
+Presumably equivalent wires: bc1_15.G_gold (\bc2_15.Gi_gold), bc1_15.G_gate (\bc2_15.Gi_gate) -> bc1_15.G
+Presumably equivalent wires: bc1_15.Gi_gold (\bc1_15.Gi_gold), bc1_15.Gi_gate (\bc1_15.Gi_gate) -> bc1_15.Gi
+Presumably equivalent wires: bc1_15.GiPrev_gold (\bc1_14.Gi_gold), bc1_15.GiPrev_gate (\bc1_14.Gi_gate) -> bc1_15.GiPrev
+Presumably equivalent wires: bc1_15.P_gold (\bc2_15.Pi_gold), bc1_15.P_gate (\bc2_15.Pi_gate) -> bc1_15.P
+Presumably equivalent wires: bc1_15.Pi_gold (\bc1_15.Pi_gold), bc1_15.Pi_gate (\bc1_15.Pi_gate) -> bc1_15.Pi
+Presumably equivalent wires: bc1_15.PiPrev_gold (\bc1_14.Pi_gold), bc1_15.PiPrev_gate (\bc1_14.Pi_gate) -> bc1_15.PiPrev
+Presumably equivalent wires: bc1_15.e_gold (\bc1_15.e_gold), bc1_15.e_gate (\bc1_15.e_gate) -> bc1_15.e
+Presumably equivalent wires: bc1_2.G_gold (\bc2_2.Gi_gold), bc1_2.G_gate (\bc2_2.Gi_gate) -> bc1_2.G
+Presumably equivalent wires: bc1_2.Gi_gold (\bc1_2.Gi_gold), bc1_2.Gi_gate (\bc1_2.Gi_gate) -> bc1_2.Gi
+Presumably equivalent wires: bc1_2.GiPrev_gold (\bc1_1.Gi_gold), bc1_2.GiPrev_gate (\bc1_1.Gi_gate) -> bc1_2.GiPrev
+Presumably equivalent wires: bc1_2.P_gold (\bc2_2.Pi_gold), bc1_2.P_gate (\bc2_2.Pi_gate) -> bc1_2.P
+Presumably equivalent wires: bc1_2.Pi_gold (\bc1_2.Pi_gold), bc1_2.Pi_gate (\bc1_2.Pi_gate) -> bc1_2.Pi
+Presumably equivalent wires: bc1_2.PiPrev_gold (\bc1_1.Pi_gold), bc1_2.PiPrev_gate (\bc1_1.Pi_gate) -> bc1_2.PiPrev
+Presumably equivalent wires: bc1_2.e_gold (\bc1_2.e_gold), bc1_2.e_gate (\bc1_2.e_gate) -> bc1_2.e
+Presumably equivalent wires: bc1_3.G_gold (\bc2_3.Gi_gold), bc1_3.G_gate (\bc2_3.Gi_gate) -> bc1_3.G
+Presumably equivalent wires: bc1_3.Gi_gold (\bc1_3.Gi_gold), bc1_3.Gi_gate (\bc1_3.Gi_gate) -> bc1_3.Gi
+Presumably equivalent wires: bc1_3.GiPrev_gold (\bc1_2.Gi_gold), bc1_3.GiPrev_gate (\bc1_2.Gi_gate) -> bc1_3.GiPrev
+Presumably equivalent wires: bc1_3.P_gold (\bc2_3.Pi_gold), bc1_3.P_gate (\bc2_3.Pi_gate) -> bc1_3.P
+Presumably equivalent wires: bc1_3.Pi_gold (\bc1_3.Pi_gold), bc1_3.Pi_gate (\bc1_3.Pi_gate) -> bc1_3.Pi
+Presumably equivalent wires: bc1_3.PiPrev_gold (\bc1_2.Pi_gold), bc1_3.PiPrev_gate (\bc1_2.Pi_gate) -> bc1_3.PiPrev
+Presumably equivalent wires: bc1_3.e_gold (\bc1_3.e_gold), bc1_3.e_gate (\bc1_3.e_gate) -> bc1_3.e
+Presumably equivalent wires: bc1_4.G_gold (\bc2_4.Gi_gold), bc1_4.G_gate (\bc2_4.Gi_gate) -> bc1_4.G
+Presumably equivalent wires: bc1_4.Gi_gold (\bc1_4.Gi_gold), bc1_4.Gi_gate (\bc1_4.Gi_gate) -> bc1_4.Gi
+Presumably equivalent wires: bc1_4.GiPrev_gold (\bc1_3.Gi_gold), bc1_4.GiPrev_gate (\bc1_3.Gi_gate) -> bc1_4.GiPrev
+Presumably equivalent wires: bc1_4.P_gold (\bc2_4.Pi_gold), bc1_4.P_gate (\bc2_4.Pi_gate) -> bc1_4.P
+Presumably equivalent wires: bc1_4.Pi_gold (\bc1_4.Pi_gold), bc1_4.Pi_gate (\bc1_4.Pi_gate) -> bc1_4.Pi
+Presumably equivalent wires: bc1_4.PiPrev_gold (\bc1_3.Pi_gold), bc1_4.PiPrev_gate (\bc1_3.Pi_gate) -> bc1_4.PiPrev
+Presumably equivalent wires: bc1_4.e_gold (\bc1_4.e_gold), bc1_4.e_gate (\bc1_4.e_gate) -> bc1_4.e
+Presumably equivalent wires: bc1_5.G_gold (\bc2_5.Gi_gold), bc1_5.G_gate (\bc2_5.Gi_gate) -> bc1_5.G
+Presumably equivalent wires: bc1_5.Gi_gold (\bc1_5.Gi_gold), bc1_5.Gi_gate (\bc1_5.Gi_gate) -> bc1_5.Gi
+Presumably equivalent wires: bc1_5.GiPrev_gold (\bc1_4.Gi_gold), bc1_5.GiPrev_gate (\bc1_4.Gi_gate) -> bc1_5.GiPrev
+Presumably equivalent wires: bc1_5.P_gold (\bc2_5.Pi_gold), bc1_5.P_gate (\bc2_5.Pi_gate) -> bc1_5.P
+Presumably equivalent wires: bc1_5.Pi_gold (\bc1_5.Pi_gold), bc1_5.Pi_gate (\bc1_5.Pi_gate) -> bc1_5.Pi
+Presumably equivalent wires: bc1_5.PiPrev_gold (\bc1_4.Pi_gold), bc1_5.PiPrev_gate (\bc1_4.Pi_gate) -> bc1_5.PiPrev
+Presumably equivalent wires: bc1_5.e_gold (\bc1_5.e_gold), bc1_5.e_gate (\bc1_5.e_gate) -> bc1_5.e
+Presumably equivalent wires: bc1_6.G_gold (\bc2_6.Gi_gold), bc1_6.G_gate (\bc2_6.Gi_gate) -> bc1_6.G
+Presumably equivalent wires: bc1_6.Gi_gold (\bc1_6.Gi_gold), bc1_6.Gi_gate (\bc1_6.Gi_gate) -> bc1_6.Gi
+Presumably equivalent wires: bc1_6.GiPrev_gold (\bc1_5.Gi_gold), bc1_6.GiPrev_gate (\bc1_5.Gi_gate) -> bc1_6.GiPrev
+Presumably equivalent wires: bc1_6.P_gold (\bc2_6.Pi_gold), bc1_6.P_gate (\bc2_6.Pi_gate) -> bc1_6.P
+Presumably equivalent wires: bc1_6.Pi_gold (\bc1_6.Pi_gold), bc1_6.Pi_gate (\bc1_6.Pi_gate) -> bc1_6.Pi
+Presumably equivalent wires: bc1_6.PiPrev_gold (\bc1_5.Pi_gold), bc1_6.PiPrev_gate (\bc1_5.Pi_gate) -> bc1_6.PiPrev
+Presumably equivalent wires: bc1_6.e_gold (\bc1_6.e_gold), bc1_6.e_gate (\bc1_6.e_gate) -> bc1_6.e
+Presumably equivalent wires: bc1_7.G_gold (\bc2_7.Gi_gold), bc1_7.G_gate (\bc2_7.Gi_gate) -> bc1_7.G
+Presumably equivalent wires: bc1_7.Gi_gold (\bc1_7.Gi_gold), bc1_7.Gi_gate (\bc1_7.Gi_gate) -> bc1_7.Gi
+Presumably equivalent wires: bc1_7.GiPrev_gold (\bc1_6.Gi_gold), bc1_7.GiPrev_gate (\bc1_6.Gi_gate) -> bc1_7.GiPrev
+Presumably equivalent wires: bc1_7.P_gold (\bc2_7.Pi_gold), bc1_7.P_gate (\bc2_7.Pi_gate) -> bc1_7.P
+Presumably equivalent wires: bc1_7.Pi_gold (\bc1_7.Pi_gold), bc1_7.Pi_gate (\bc1_7.Pi_gate) -> bc1_7.Pi
+Presumably equivalent wires: bc1_7.PiPrev_gold (\bc1_6.Pi_gold), bc1_7.PiPrev_gate (\bc1_6.Pi_gate) -> bc1_7.PiPrev
+Presumably equivalent wires: bc1_7.e_gold (\bc1_7.e_gold), bc1_7.e_gate (\bc1_7.e_gate) -> bc1_7.e
+Presumably equivalent wires: bc1_8.G_gold (\bc2_10.GiPrev_gold), bc1_8.G_gate (\bc2_10.GiPrev_gate) -> bc1_8.G
+Presumably equivalent wires: bc1_8.Gi_gold (\bc1_8.Gi_gold), bc1_8.Gi_gate (\bc1_8.Gi_gate) -> bc1_8.Gi
+Presumably equivalent wires: bc1_8.GiPrev_gold (\bc1_7.Gi_gold), bc1_8.GiPrev_gate (\bc1_7.Gi_gate) -> bc1_8.GiPrev
+Presumably equivalent wires: bc1_8.P_gold (\bc2_10.PiPrev_gold), bc1_8.P_gate (\bc2_10.PiPrev_gate) -> bc1_8.P
+Presumably equivalent wires: bc1_8.Pi_gold (\bc1_8.Pi_gold), bc1_8.Pi_gate (\bc1_8.Pi_gate) -> bc1_8.Pi
+Presumably equivalent wires: bc1_8.PiPrev_gold (\bc1_7.Pi_gold), bc1_8.PiPrev_gate (\bc1_7.Pi_gate) -> bc1_8.PiPrev
+Presumably equivalent wires: bc1_8.e_gold (\bc1_8.e_gold), bc1_8.e_gate (\bc1_8.e_gate) -> bc1_8.e
+Presumably equivalent wires: bc1_9.G_gold (\bc2_11.GiPrev_gold), bc1_9.G_gate (\bc2_11.GiPrev_gate) -> bc1_9.G
+Presumably equivalent wires: bc1_9.Gi_gold (\bc1_10.GiPrev_gold), bc1_9.Gi_gate (\bc1_10.GiPrev_gate) -> bc1_9.Gi
+Presumably equivalent wires: bc1_9.GiPrev_gold (\bc1_8.Gi_gold), bc1_9.GiPrev_gate (\bc1_8.Gi_gate) -> bc1_9.GiPrev
+Presumably equivalent wires: bc1_9.P_gold (\bc2_11.PiPrev_gold), bc1_9.P_gate (\bc2_11.PiPrev_gate) -> bc1_9.P
+Presumably equivalent wires: bc1_9.Pi_gold (\bc1_10.PiPrev_gold), bc1_9.Pi_gate (\bc1_10.PiPrev_gate) -> bc1_9.Pi
+Presumably equivalent wires: bc1_9.PiPrev_gold (\bc1_8.Pi_gold), bc1_9.PiPrev_gate (\bc1_8.Pi_gate) -> bc1_9.PiPrev
+Presumably equivalent wires: bc1_9.e_gold (\bc1_9.e_gold), bc1_9.e_gate (\bc1_9.e_gate) -> bc1_9.e
+Presumably equivalent wires: bc2_10.G_gold (\bc3_10.Gi_gold), bc2_10.G_gate (\bc3_10.Gi_gate) -> bc2_10.G
+Presumably equivalent wires: bc2_10.Gi_gold (\bc2_10.Gi_gold), bc2_10.Gi_gate (\bc2_10.Gi_gate) -> bc2_10.Gi
+Presumably equivalent wires: bc2_10.GiPrev_gold (\bc2_10.GiPrev_gold), bc2_10.GiPrev_gate (\bc2_10.GiPrev_gate) -> bc2_10.GiPrev
+Presumably equivalent wires: bc2_10.P_gold (\bc3_10.Pi_gold), bc2_10.P_gate (\bc3_10.Pi_gate) -> bc2_10.P
+Presumably equivalent wires: bc2_10.Pi_gold (\bc2_10.Pi_gold), bc2_10.Pi_gate (\bc2_10.Pi_gate) -> bc2_10.Pi
+Presumably equivalent wires: bc2_10.PiPrev_gold (\bc2_10.PiPrev_gold), bc2_10.PiPrev_gate (\bc2_10.PiPrev_gate) -> bc2_10.PiPrev
+Presumably equivalent wires: bc2_10.e_gold (\bc2_10.e_gold), bc2_10.e_gate (\bc2_10.e_gate) -> bc2_10.e
+Presumably equivalent wires: bc2_11.G_gold (\bc3_11.Gi_gold), bc2_11.G_gate (\bc3_11.Gi_gate) -> bc2_11.G
+Presumably equivalent wires: bc2_11.Gi_gold (\bc2_11.Gi_gold), bc2_11.Gi_gate (\bc2_11.Gi_gate) -> bc2_11.Gi
+Presumably equivalent wires: bc2_11.GiPrev_gold (\bc2_11.GiPrev_gold), bc2_11.GiPrev_gate (\bc2_11.GiPrev_gate) -> bc2_11.GiPrev
+Presumably equivalent wires: bc2_11.P_gold (\bc3_11.Pi_gold), bc2_11.P_gate (\bc3_11.Pi_gate) -> bc2_11.P
+Presumably equivalent wires: bc2_11.Pi_gold (\bc2_11.Pi_gold), bc2_11.Pi_gate (\bc2_11.Pi_gate) -> bc2_11.Pi
+Presumably equivalent wires: bc2_11.PiPrev_gold (\bc2_11.PiPrev_gold), bc2_11.PiPrev_gate (\bc2_11.PiPrev_gate) -> bc2_11.PiPrev
+Presumably equivalent wires: bc2_11.e_gold (\bc2_11.e_gold), bc2_11.e_gate (\bc2_11.e_gate) -> bc2_11.e
+Presumably equivalent wires: bc2_12.G_gold (\bc3_12.Gi_gold), bc2_12.G_gate (\bc3_12.Gi_gate) -> bc2_12.G
+Presumably equivalent wires: bc2_12.Gi_gold (\bc2_12.Gi_gold), bc2_12.Gi_gate (\bc2_12.Gi_gate) -> bc2_12.Gi
+Presumably equivalent wires: bc2_12.GiPrev_gold (\bc2_10.Gi_gold), bc2_12.GiPrev_gate (\bc2_10.Gi_gate) -> bc2_12.GiPrev
+Presumably equivalent wires: bc2_12.P_gold (\bc3_12.Pi_gold), bc2_12.P_gate (\bc3_12.Pi_gate) -> bc2_12.P
+Presumably equivalent wires: bc2_12.Pi_gold (\bc2_12.Pi_gold), bc2_12.Pi_gate (\bc2_12.Pi_gate) -> bc2_12.Pi
+Presumably equivalent wires: bc2_12.PiPrev_gold (\bc2_10.Pi_gold), bc2_12.PiPrev_gate (\bc2_10.Pi_gate) -> bc2_12.PiPrev
+Presumably equivalent wires: bc2_12.e_gold (\bc2_12.e_gold), bc2_12.e_gate (\bc2_12.e_gate) -> bc2_12.e
+Presumably equivalent wires: bc2_13.G_gold (\bc3_13.Gi_gold), bc2_13.G_gate (\bc3_13.Gi_gate) -> bc2_13.G
+Presumably equivalent wires: bc2_13.Gi_gold (\bc2_13.Gi_gold), bc2_13.Gi_gate (\bc2_13.Gi_gate) -> bc2_13.Gi
+Presumably equivalent wires: bc2_13.GiPrev_gold (\bc2_11.Gi_gold), bc2_13.GiPrev_gate (\bc2_11.Gi_gate) -> bc2_13.GiPrev
+Presumably equivalent wires: bc2_13.P_gold (\bc3_13.Pi_gold), bc2_13.P_gate (\bc3_13.Pi_gate) -> bc2_13.P
+Presumably equivalent wires: bc2_13.Pi_gold (\bc2_13.Pi_gold), bc2_13.Pi_gate (\bc2_13.Pi_gate) -> bc2_13.Pi
+Presumably equivalent wires: bc2_13.PiPrev_gold (\bc2_11.Pi_gold), bc2_13.PiPrev_gate (\bc2_11.Pi_gate) -> bc2_13.PiPrev
+Presumably equivalent wires: bc2_13.e_gold (\bc2_13.e_gold), bc2_13.e_gate (\bc2_13.e_gate) -> bc2_13.e
+Presumably equivalent wires: bc2_14.G_gold (\bc3_14.Gi_gold), bc2_14.G_gate (\bc3_14.Gi_gate) -> bc2_14.G
+Presumably equivalent wires: bc2_14.Gi_gold (\bc2_14.Gi_gold), bc2_14.Gi_gate (\bc2_14.Gi_gate) -> bc2_14.Gi
+Presumably equivalent wires: bc2_14.GiPrev_gold (\bc2_12.Gi_gold), bc2_14.GiPrev_gate (\bc2_12.Gi_gate) -> bc2_14.GiPrev
+Presumably equivalent wires: bc2_14.P_gold (\bc3_14.Pi_gold), bc2_14.P_gate (\bc3_14.Pi_gate) -> bc2_14.P
+Presumably equivalent wires: bc2_14.Pi_gold (\bc2_14.Pi_gold), bc2_14.Pi_gate (\bc2_14.Pi_gate) -> bc2_14.Pi
+Presumably equivalent wires: bc2_14.PiPrev_gold (\bc2_12.Pi_gold), bc2_14.PiPrev_gate (\bc2_12.Pi_gate) -> bc2_14.PiPrev
+Presumably equivalent wires: bc2_14.e_gold (\bc2_14.e_gold), bc2_14.e_gate (\bc2_14.e_gate) -> bc2_14.e
+Presumably equivalent wires: bc2_15.G_gold (\bc3_15.Gi_gold), bc2_15.G_gate (\bc3_15.Gi_gate) -> bc2_15.G
+Presumably equivalent wires: bc2_15.Gi_gold (\bc2_15.Gi_gold), bc2_15.Gi_gate (\bc2_15.Gi_gate) -> bc2_15.Gi
+Presumably equivalent wires: bc2_15.GiPrev_gold (\bc2_13.Gi_gold), bc2_15.GiPrev_gate (\bc2_13.Gi_gate) -> bc2_15.GiPrev
+Presumably equivalent wires: bc2_15.P_gold (\bc3_15.Pi_gold), bc2_15.P_gate (\bc3_15.Pi_gate) -> bc2_15.P
+Presumably equivalent wires: bc2_15.Pi_gold (\bc2_15.Pi_gold), bc2_15.Pi_gate (\bc2_15.Pi_gate) -> bc2_15.Pi
+Presumably equivalent wires: bc2_15.PiPrev_gold (\bc2_13.Pi_gold), bc2_15.PiPrev_gate (\bc2_13.Pi_gate) -> bc2_15.PiPrev
+Presumably equivalent wires: bc2_15.e_gold (\bc2_15.e_gold), bc2_15.e_gate (\bc2_15.e_gate) -> bc2_15.e
+Presumably equivalent wires: bc2_2.G_gold (\bc3_6.GiPrev_gold), bc2_2.G_gate (\bc3_6.GiPrev_gate) -> bc2_2.G
+Presumably equivalent wires: bc2_2.Gi_gold (\bc2_2.Gi_gold), bc2_2.Gi_gate (\bc2_2.Gi_gate) -> bc2_2.Gi
+Presumably equivalent wires: bc2_2.GiPrev_gold (\bc1_1.GiPrev_gold), bc2_2.GiPrev_gate (\bc1_1.GiPrev_gate) -> bc2_2.GiPrev
+Presumably equivalent wires: bc2_2.Pi_gold (\bc2_2.Pi_gold), bc2_2.Pi_gate (\bc2_2.Pi_gate) -> bc2_2.Pi
+Presumably equivalent wires: bc2_2.PiPrev_gold (\bc1_1.PiPrev_gold), bc2_2.PiPrev_gate (\bc1_1.PiPrev_gate) -> bc2_2.PiPrev
+Presumably equivalent wires: bc2_2.e_gold (\bc2_2.e_gold), bc2_2.e_gate (\bc2_2.e_gate) -> bc2_2.e
+Presumably equivalent wires: bc2_3.G_gold (\bc3_7.GiPrev_gold), bc2_3.G_gate (\bc3_7.GiPrev_gate) -> bc2_3.G
+Presumably equivalent wires: bc2_3.Gi_gold (\bc2_3.Gi_gold), bc2_3.Gi_gate (\bc2_3.Gi_gate) -> bc2_3.Gi
+Presumably equivalent wires: bc2_3.GiPrev_gold (\bc2_3.GiPrev_gold), bc2_3.GiPrev_gate (\bc2_3.GiPrev_gate) -> bc2_3.GiPrev
+Presumably equivalent wires: bc2_3.Pi_gold (\bc2_3.Pi_gold), bc2_3.Pi_gate (\bc2_3.Pi_gate) -> bc2_3.Pi
+Presumably equivalent wires: bc2_3.e_gold (\bc2_3.e_gold), bc2_3.e_gate (\bc2_3.e_gate) -> bc2_3.e
+Presumably equivalent wires: bc2_4.G_gold (\bc3_4.Gi_gold), bc2_4.G_gate (\bc3_4.Gi_gate) -> bc2_4.G
+Presumably equivalent wires: bc2_4.Gi_gold (\bc2_4.Gi_gold), bc2_4.Gi_gate (\bc2_4.Gi_gate) -> bc2_4.Gi
+Presumably equivalent wires: bc2_4.GiPrev_gold (\bc2_2.Gi_gold), bc2_4.GiPrev_gate (\bc2_2.Gi_gate) -> bc2_4.GiPrev
+Presumably equivalent wires: bc2_4.P_gold (\bc3_4.Pi_gold), bc2_4.P_gate (\bc3_4.Pi_gate) -> bc2_4.P
+Presumably equivalent wires: bc2_4.Pi_gold (\bc2_4.Pi_gold), bc2_4.Pi_gate (\bc2_4.Pi_gate) -> bc2_4.Pi
+Presumably equivalent wires: bc2_4.PiPrev_gold (\bc2_2.Pi_gold), bc2_4.PiPrev_gate (\bc2_2.Pi_gate) -> bc2_4.PiPrev
+Presumably equivalent wires: bc2_4.e_gold (\bc2_4.e_gold), bc2_4.e_gate (\bc2_4.e_gate) -> bc2_4.e
+Presumably equivalent wires: bc2_5.G_gold (\bc3_5.Gi_gold), bc2_5.G_gate (\bc3_5.Gi_gate) -> bc2_5.G
+Presumably equivalent wires: bc2_5.Gi_gold (\bc2_5.Gi_gold), bc2_5.Gi_gate (\bc2_5.Gi_gate) -> bc2_5.Gi
+Presumably equivalent wires: bc2_5.GiPrev_gold (\bc2_3.Gi_gold), bc2_5.GiPrev_gate (\bc2_3.Gi_gate) -> bc2_5.GiPrev
+Presumably equivalent wires: bc2_5.P_gold (\bc3_5.Pi_gold), bc2_5.P_gate (\bc3_5.Pi_gate) -> bc2_5.P
+Presumably equivalent wires: bc2_5.Pi_gold (\bc2_5.Pi_gold), bc2_5.Pi_gate (\bc2_5.Pi_gate) -> bc2_5.Pi
+Presumably equivalent wires: bc2_5.PiPrev_gold (\bc2_3.Pi_gold), bc2_5.PiPrev_gate (\bc2_3.Pi_gate) -> bc2_5.PiPrev
+Presumably equivalent wires: bc2_5.e_gold (\bc2_5.e_gold), bc2_5.e_gate (\bc2_5.e_gate) -> bc2_5.e
+Presumably equivalent wires: bc2_6.G_gold (\bc3_10.GiPrev_gold), bc2_6.G_gate (\bc3_10.GiPrev_gate) -> bc2_6.G
+Presumably equivalent wires: bc2_6.Gi_gold (\bc2_6.Gi_gold), bc2_6.Gi_gate (\bc2_6.Gi_gate) -> bc2_6.Gi
+Presumably equivalent wires: bc2_6.GiPrev_gold (\bc2_4.Gi_gold), bc2_6.GiPrev_gate (\bc2_4.Gi_gate) -> bc2_6.GiPrev
+Presumably equivalent wires: bc2_6.P_gold (\bc3_10.PiPrev_gold), bc2_6.P_gate (\bc3_10.PiPrev_gate) -> bc2_6.P
+Presumably equivalent wires: bc2_6.Pi_gold (\bc2_6.Pi_gold), bc2_6.Pi_gate (\bc2_6.Pi_gate) -> bc2_6.Pi
+Presumably equivalent wires: bc2_6.PiPrev_gold (\bc2_4.Pi_gold), bc2_6.PiPrev_gate (\bc2_4.Pi_gate) -> bc2_6.PiPrev
+Presumably equivalent wires: bc2_6.e_gold (\bc2_6.e_gold), bc2_6.e_gate (\bc2_6.e_gate) -> bc2_6.e
+Presumably equivalent wires: bc2_7.G_gold (\bc3_11.GiPrev_gold), bc2_7.G_gate (\bc3_11.GiPrev_gate) -> bc2_7.G
+Presumably equivalent wires: bc2_7.Gi_gold (\bc2_7.Gi_gold), bc2_7.Gi_gate (\bc2_7.Gi_gate) -> bc2_7.Gi
+Presumably equivalent wires: bc2_7.GiPrev_gold (\bc2_5.Gi_gold), bc2_7.GiPrev_gate (\bc2_5.Gi_gate) -> bc2_7.GiPrev
+Presumably equivalent wires: bc2_7.P_gold (\bc3_11.PiPrev_gold), bc2_7.P_gate (\bc3_11.PiPrev_gate) -> bc2_7.P
+Presumably equivalent wires: bc2_7.Pi_gold (\bc2_7.Pi_gold), bc2_7.Pi_gate (\bc2_7.Pi_gate) -> bc2_7.Pi
+Presumably equivalent wires: bc2_7.PiPrev_gold (\bc2_5.Pi_gold), bc2_7.PiPrev_gate (\bc2_5.Pi_gate) -> bc2_7.PiPrev
+Presumably equivalent wires: bc2_7.e_gold (\bc2_7.e_gold), bc2_7.e_gate (\bc2_7.e_gate) -> bc2_7.e
+Presumably equivalent wires: bc2_8.G_gold (\bc3_12.GiPrev_gold), bc2_8.G_gate (\bc3_12.GiPrev_gate) -> bc2_8.G
+Presumably equivalent wires: bc2_8.Gi_gold (\bc2_10.GiPrev_gold), bc2_8.Gi_gate (\bc2_10.GiPrev_gate) -> bc2_8.Gi
+Presumably equivalent wires: bc2_8.GiPrev_gold (\bc2_6.Gi_gold), bc2_8.GiPrev_gate (\bc2_6.Gi_gate) -> bc2_8.GiPrev
+Presumably equivalent wires: bc2_8.P_gold (\bc3_12.PiPrev_gold), bc2_8.P_gate (\bc3_12.PiPrev_gate) -> bc2_8.P
+Presumably equivalent wires: bc2_8.Pi_gold (\bc2_10.PiPrev_gold), bc2_8.Pi_gate (\bc2_10.PiPrev_gate) -> bc2_8.Pi
+Presumably equivalent wires: bc2_8.PiPrev_gold (\bc2_6.Pi_gold), bc2_8.PiPrev_gate (\bc2_6.Pi_gate) -> bc2_8.PiPrev
+Presumably equivalent wires: bc2_8.e_gold (\bc2_8.e_gold), bc2_8.e_gate (\bc2_8.e_gate) -> bc2_8.e
+Presumably equivalent wires: bc2_9.G_gold (\bc3_13.GiPrev_gold), bc2_9.G_gate (\bc3_13.GiPrev_gate) -> bc2_9.G
+Presumably equivalent wires: bc2_9.Gi_gold (\bc2_11.GiPrev_gold), bc2_9.Gi_gate (\bc2_11.GiPrev_gate) -> bc2_9.Gi
+Presumably equivalent wires: bc2_9.GiPrev_gold (\bc2_7.Gi_gold), bc2_9.GiPrev_gate (\bc2_7.Gi_gate) -> bc2_9.GiPrev
+Presumably equivalent wires: bc2_9.P_gold (\bc3_13.PiPrev_gold), bc2_9.P_gate (\bc3_13.PiPrev_gate) -> bc2_9.P
+Presumably equivalent wires: bc2_9.Pi_gold (\bc2_11.PiPrev_gold), bc2_9.Pi_gate (\bc2_11.PiPrev_gate) -> bc2_9.Pi
+Presumably equivalent wires: bc2_9.PiPrev_gold (\bc2_7.Pi_gold), bc2_9.PiPrev_gate (\bc2_7.Pi_gate) -> bc2_9.PiPrev
+Presumably equivalent wires: bc2_9.e_gold (\bc2_9.e_gold), bc2_9.e_gate (\bc2_9.e_gate) -> bc2_9.e
+Presumably equivalent wires: bc3_10.G_gold (\bc4_10.Gi_gold), bc3_10.G_gate (\bc4_10.Gi_gate) -> bc3_10.G
+Presumably equivalent wires: bc3_10.Gi_gold (\bc3_10.Gi_gold), bc3_10.Gi_gate (\bc3_10.Gi_gate) -> bc3_10.Gi
+Presumably equivalent wires: bc3_10.GiPrev_gold (\bc3_10.GiPrev_gold), bc3_10.GiPrev_gate (\bc3_10.GiPrev_gate) -> bc3_10.GiPrev
+Presumably equivalent wires: bc3_10.P_gold (\bc4_10.Pi_gold), bc3_10.P_gate (\bc4_10.Pi_gate) -> bc3_10.P
+Presumably equivalent wires: bc3_10.Pi_gold (\bc3_10.Pi_gold), bc3_10.Pi_gate (\bc3_10.Pi_gate) -> bc3_10.Pi
+Presumably equivalent wires: bc3_10.PiPrev_gold (\bc3_10.PiPrev_gold), bc3_10.PiPrev_gate (\bc3_10.PiPrev_gate) -> bc3_10.PiPrev
+Presumably equivalent wires: bc3_10.e_gold (\bc3_10.e_gold), bc3_10.e_gate (\bc3_10.e_gate) -> bc3_10.e
+Presumably equivalent wires: bc3_11.G_gold (\bc4_11.Gi_gold), bc3_11.G_gate (\bc4_11.Gi_gate) -> bc3_11.G
+Presumably equivalent wires: bc3_11.Gi_gold (\bc3_11.Gi_gold), bc3_11.Gi_gate (\bc3_11.Gi_gate) -> bc3_11.Gi
+Presumably equivalent wires: bc3_11.GiPrev_gold (\bc3_11.GiPrev_gold), bc3_11.GiPrev_gate (\bc3_11.GiPrev_gate) -> bc3_11.GiPrev
+Presumably equivalent wires: bc3_11.P_gold (\bc4_11.Pi_gold), bc3_11.P_gate (\bc4_11.Pi_gate) -> bc3_11.P
+Presumably equivalent wires: bc3_11.Pi_gold (\bc3_11.Pi_gold), bc3_11.Pi_gate (\bc3_11.Pi_gate) -> bc3_11.Pi
+Presumably equivalent wires: bc3_11.PiPrev_gold (\bc3_11.PiPrev_gold), bc3_11.PiPrev_gate (\bc3_11.PiPrev_gate) -> bc3_11.PiPrev
+Presumably equivalent wires: bc3_11.e_gold (\bc3_11.e_gold), bc3_11.e_gate (\bc3_11.e_gate) -> bc3_11.e
+Presumably equivalent wires: bc3_12.G_gold (\bc4_12.Gi_gold), bc3_12.G_gate (\bc4_12.Gi_gate) -> bc3_12.G
+Presumably equivalent wires: bc3_12.Gi_gold (\bc3_12.Gi_gold), bc3_12.Gi_gate (\bc3_12.Gi_gate) -> bc3_12.Gi
+Presumably equivalent wires: bc3_12.GiPrev_gold (\bc3_12.GiPrev_gold), bc3_12.GiPrev_gate (\bc3_12.GiPrev_gate) -> bc3_12.GiPrev
+Presumably equivalent wires: bc3_12.P_gold (\bc4_12.Pi_gold), bc3_12.P_gate (\bc4_12.Pi_gate) -> bc3_12.P
+Presumably equivalent wires: bc3_12.Pi_gold (\bc3_12.Pi_gold), bc3_12.Pi_gate (\bc3_12.Pi_gate) -> bc3_12.Pi
+Presumably equivalent wires: bc3_12.PiPrev_gold (\bc3_12.PiPrev_gold), bc3_12.PiPrev_gate (\bc3_12.PiPrev_gate) -> bc3_12.PiPrev
+Presumably equivalent wires: bc3_12.e_gold (\bc3_12.e_gold), bc3_12.e_gate (\bc3_12.e_gate) -> bc3_12.e
+Presumably equivalent wires: bc3_13.G_gold (\bc4_13.Gi_gold), bc3_13.G_gate (\bc4_13.Gi_gate) -> bc3_13.G
+Presumably equivalent wires: bc3_13.Gi_gold (\bc3_13.Gi_gold), bc3_13.Gi_gate (\bc3_13.Gi_gate) -> bc3_13.Gi
+Presumably equivalent wires: bc3_13.GiPrev_gold (\bc3_13.GiPrev_gold), bc3_13.GiPrev_gate (\bc3_13.GiPrev_gate) -> bc3_13.GiPrev
+Presumably equivalent wires: bc3_13.P_gold (\bc4_13.Pi_gold), bc3_13.P_gate (\bc4_13.Pi_gate) -> bc3_13.P
+Presumably equivalent wires: bc3_13.Pi_gold (\bc3_13.Pi_gold), bc3_13.Pi_gate (\bc3_13.Pi_gate) -> bc3_13.Pi
+Presumably equivalent wires: bc3_13.PiPrev_gold (\bc3_13.PiPrev_gold), bc3_13.PiPrev_gate (\bc3_13.PiPrev_gate) -> bc3_13.PiPrev
+Presumably equivalent wires: bc3_13.e_gold (\bc3_13.e_gold), bc3_13.e_gate (\bc3_13.e_gate) -> bc3_13.e
+Presumably equivalent wires: bc3_14.G_gold (\bc4_14.Gi_gold), bc3_14.G_gate (\bc4_14.Gi_gate) -> bc3_14.G
+Presumably equivalent wires: bc3_14.Gi_gold (\bc3_14.Gi_gold), bc3_14.Gi_gate (\bc3_14.Gi_gate) -> bc3_14.Gi
+Presumably equivalent wires: bc3_14.GiPrev_gold (\bc3_10.Gi_gold), bc3_14.GiPrev_gate (\bc3_10.Gi_gate) -> bc3_14.GiPrev
+Presumably equivalent wires: bc3_14.P_gold (\bc4_14.Pi_gold), bc3_14.P_gate (\bc4_14.Pi_gate) -> bc3_14.P
+Presumably equivalent wires: bc3_14.Pi_gold (\bc3_14.Pi_gold), bc3_14.Pi_gate (\bc3_14.Pi_gate) -> bc3_14.Pi
+Presumably equivalent wires: bc3_14.PiPrev_gold (\bc3_10.Pi_gold), bc3_14.PiPrev_gate (\bc3_10.Pi_gate) -> bc3_14.PiPrev
+Presumably equivalent wires: bc3_14.e_gold (\bc3_14.e_gold), bc3_14.e_gate (\bc3_14.e_gate) -> bc3_14.e
+Presumably equivalent wires: bc3_15.G_gold (\bc4_15.Gi_gold), bc3_15.G_gate (\bc4_15.Gi_gate) -> bc3_15.G
+Presumably equivalent wires: bc3_15.Gi_gold (\bc3_15.Gi_gold), bc3_15.Gi_gate (\bc3_15.Gi_gate) -> bc3_15.Gi
+Presumably equivalent wires: bc3_15.GiPrev_gold (\bc3_11.Gi_gold), bc3_15.GiPrev_gate (\bc3_11.Gi_gate) -> bc3_15.GiPrev
+Presumably equivalent wires: bc3_15.P_gold (\bc4_15.Pi_gold), bc3_15.P_gate (\bc4_15.Pi_gate) -> bc3_15.P
+Presumably equivalent wires: bc3_15.Pi_gold (\bc3_15.Pi_gold), bc3_15.Pi_gate (\bc3_15.Pi_gate) -> bc3_15.Pi
+Presumably equivalent wires: bc3_15.PiPrev_gold (\bc3_11.Pi_gold), bc3_15.PiPrev_gate (\bc3_11.Pi_gate) -> bc3_15.PiPrev
+Presumably equivalent wires: bc3_15.e_gold (\bc3_15.e_gold), bc3_15.e_gate (\bc3_15.e_gate) -> bc3_15.e
+Presumably equivalent wires: bc3_4.G_gold (\bc4_12.GiPrev_gold), bc3_4.G_gate (\bc4_12.GiPrev_gate) -> bc3_4.G
+Presumably equivalent wires: bc3_4.Gi_gold (\bc3_4.Gi_gold), bc3_4.Gi_gate (\bc3_4.Gi_gate) -> bc3_4.Gi
+Presumably equivalent wires: bc3_4.GiPrev_gold (\bc1_1.GiPrev_gold), bc3_4.GiPrev_gate (\bc1_1.GiPrev_gate) -> bc3_4.GiPrev
+Presumably equivalent wires: bc3_4.Pi_gold (\bc3_4.Pi_gold), bc3_4.Pi_gate (\bc3_4.Pi_gate) -> bc3_4.Pi
+Presumably equivalent wires: bc3_4.PiPrev_gold (\bc1_1.PiPrev_gold), bc3_4.PiPrev_gate (\bc1_1.PiPrev_gate) -> bc3_4.PiPrev
+Presumably equivalent wires: bc3_4.e_gold (\bc3_4.e_gold), bc3_4.e_gate (\bc3_4.e_gate) -> bc3_4.e
+Presumably equivalent wires: bc3_5.G_gold (\bc4_13.GiPrev_gold), bc3_5.G_gate (\bc4_13.GiPrev_gate) -> bc3_5.G
+Presumably equivalent wires: bc3_5.Gi_gold (\bc3_5.Gi_gold), bc3_5.Gi_gate (\bc3_5.Gi_gate) -> bc3_5.Gi
+Presumably equivalent wires: bc3_5.GiPrev_gold (\bc2_3.GiPrev_gold), bc3_5.GiPrev_gate (\bc2_3.GiPrev_gate) -> bc3_5.GiPrev
+Presumably equivalent wires: bc3_5.Pi_gold (\bc3_5.Pi_gold), bc3_5.Pi_gate (\bc3_5.Pi_gate) -> bc3_5.Pi
+Presumably equivalent wires: bc3_5.e_gold (\bc3_5.e_gold), bc3_5.e_gate (\bc3_5.e_gate) -> bc3_5.e
+Presumably equivalent wires: bc3_6.G_gold (\bc4_14.GiPrev_gold), bc3_6.G_gate (\bc4_14.GiPrev_gate) -> bc3_6.G
+Presumably equivalent wires: bc3_6.Gi_gold (\bc3_10.GiPrev_gold), bc3_6.Gi_gate (\bc3_10.GiPrev_gate) -> bc3_6.Gi
+Presumably equivalent wires: bc3_6.GiPrev_gold (\bc3_6.GiPrev_gold), bc3_6.GiPrev_gate (\bc3_6.GiPrev_gate) -> bc3_6.GiPrev
+Presumably equivalent wires: bc3_6.Pi_gold (\bc3_10.PiPrev_gold), bc3_6.Pi_gate (\bc3_10.PiPrev_gate) -> bc3_6.Pi
+Presumably equivalent wires: bc3_6.e_gold (\bc3_6.e_gold), bc3_6.e_gate (\bc3_6.e_gate) -> bc3_6.e
+Presumably equivalent wires: bc3_7.G_gold (\bc4_15.GiPrev_gold), bc3_7.G_gate (\bc4_15.GiPrev_gate) -> bc3_7.G
+Presumably equivalent wires: bc3_7.Gi_gold (\bc3_11.GiPrev_gold), bc3_7.Gi_gate (\bc3_11.GiPrev_gate) -> bc3_7.Gi
+Presumably equivalent wires: bc3_7.GiPrev_gold (\bc3_7.GiPrev_gold), bc3_7.GiPrev_gate (\bc3_7.GiPrev_gate) -> bc3_7.GiPrev
+Presumably equivalent wires: bc3_7.Pi_gold (\bc3_11.PiPrev_gold), bc3_7.Pi_gate (\bc3_11.PiPrev_gate) -> bc3_7.Pi
+Presumably equivalent wires: bc3_7.e_gold (\bc3_7.e_gold), bc3_7.e_gate (\bc3_7.e_gate) -> bc3_7.e
+Presumably equivalent wires: bc3_8.G_gold (\bc4_8.Gi_gold), bc3_8.G_gate (\bc4_8.Gi_gate) -> bc3_8.G
+Presumably equivalent wires: bc3_8.Gi_gold (\bc3_12.GiPrev_gold), bc3_8.Gi_gate (\bc3_12.GiPrev_gate) -> bc3_8.Gi
+Presumably equivalent wires: bc3_8.GiPrev_gold (\bc3_4.Gi_gold), bc3_8.GiPrev_gate (\bc3_4.Gi_gate) -> bc3_8.GiPrev
+Presumably equivalent wires: bc3_8.P_gold (\bc4_8.Pi_gold), bc3_8.P_gate (\bc4_8.Pi_gate) -> bc3_8.P
+Presumably equivalent wires: bc3_8.Pi_gold (\bc3_12.PiPrev_gold), bc3_8.Pi_gate (\bc3_12.PiPrev_gate) -> bc3_8.Pi
+Presumably equivalent wires: bc3_8.PiPrev_gold (\bc3_4.Pi_gold), bc3_8.PiPrev_gate (\bc3_4.Pi_gate) -> bc3_8.PiPrev
+Presumably equivalent wires: bc3_8.e_gold (\bc3_8.e_gold), bc3_8.e_gate (\bc3_8.e_gate) -> bc3_8.e
+Presumably equivalent wires: bc3_9.G_gold (\bc4_9.Gi_gold), bc3_9.G_gate (\bc4_9.Gi_gate) -> bc3_9.G
+Presumably equivalent wires: bc3_9.Gi_gold (\bc3_13.GiPrev_gold), bc3_9.Gi_gate (\bc3_13.GiPrev_gate) -> bc3_9.Gi
+Presumably equivalent wires: bc3_9.GiPrev_gold (\bc3_5.Gi_gold), bc3_9.GiPrev_gate (\bc3_5.Gi_gate) -> bc3_9.GiPrev
+Presumably equivalent wires: bc3_9.P_gold (\bc4_9.Pi_gold), bc3_9.P_gate (\bc4_9.Pi_gate) -> bc3_9.P
+Presumably equivalent wires: bc3_9.Pi_gold (\bc3_13.PiPrev_gold), bc3_9.Pi_gate (\bc3_13.PiPrev_gate) -> bc3_9.Pi
+Presumably equivalent wires: bc3_9.PiPrev_gold (\bc3_5.Pi_gold), bc3_9.PiPrev_gate (\bc3_5.Pi_gate) -> bc3_9.PiPrev
+Presumably equivalent wires: bc3_9.e_gold (\bc3_9.e_gold), bc3_9.e_gate (\bc3_9.e_gate) -> bc3_9.e
+Presumably equivalent wires: bc4_10.G_gold (\tr11.CiPrev_gold), bc4_10.G_gate (\tr11.CiPrev_gate) -> bc4_10.G
+Presumably equivalent wires: bc4_10.Gi_gold (\bc4_10.Gi_gold), bc4_10.Gi_gate (\bc4_10.Gi_gate) -> bc4_10.Gi
+Presumably equivalent wires: bc4_10.GiPrev_gold (\bc3_6.GiPrev_gold), bc4_10.GiPrev_gate (\bc3_6.GiPrev_gate) -> bc4_10.GiPrev
+Presumably equivalent wires: bc4_10.Pi_gold (\bc4_10.Pi_gold), bc4_10.Pi_gate (\bc4_10.Pi_gate) -> bc4_10.Pi
+Presumably equivalent wires: bc4_10.e_gold (\bc4_10.e_gold), bc4_10.e_gate (\bc4_10.e_gate) -> bc4_10.e
+Presumably equivalent wires: bc4_11.G_gold (\tr12.CiPrev_gold), bc4_11.G_gate (\tr12.CiPrev_gate) -> bc4_11.G
+Presumably equivalent wires: bc4_11.Gi_gold (\bc4_11.Gi_gold), bc4_11.Gi_gate (\bc4_11.Gi_gate) -> bc4_11.Gi
+Presumably equivalent wires: bc4_11.GiPrev_gold (\bc3_7.GiPrev_gold), bc4_11.GiPrev_gate (\bc3_7.GiPrev_gate) -> bc4_11.GiPrev
+Presumably equivalent wires: bc4_11.Pi_gold (\bc4_11.Pi_gold), bc4_11.Pi_gate (\bc4_11.Pi_gate) -> bc4_11.Pi
+Presumably equivalent wires: bc4_11.e_gold (\bc4_11.e_gold), bc4_11.e_gate (\bc4_11.e_gate) -> bc4_11.e
+Presumably equivalent wires: bc4_12.G_gold (\tr13.CiPrev_gold), bc4_12.G_gate (\tr13.CiPrev_gate) -> bc4_12.G
+Presumably equivalent wires: bc4_12.Gi_gold (\bc4_12.Gi_gold), bc4_12.Gi_gate (\bc4_12.Gi_gate) -> bc4_12.Gi
+Presumably equivalent wires: bc4_12.GiPrev_gold (\bc4_12.GiPrev_gold), bc4_12.GiPrev_gate (\bc4_12.GiPrev_gate) -> bc4_12.GiPrev
+Presumably equivalent wires: bc4_12.Pi_gold (\bc4_12.Pi_gold), bc4_12.Pi_gate (\bc4_12.Pi_gate) -> bc4_12.Pi
+Presumably equivalent wires: bc4_12.e_gold (\bc4_12.e_gold), bc4_12.e_gate (\bc4_12.e_gate) -> bc4_12.e
+Presumably equivalent wires: bc4_13.G_gold (\tr14.CiPrev_gold), bc4_13.G_gate (\tr14.CiPrev_gate) -> bc4_13.G
+Presumably equivalent wires: bc4_13.Gi_gold (\bc4_13.Gi_gold), bc4_13.Gi_gate (\bc4_13.Gi_gate) -> bc4_13.Gi
+Presumably equivalent wires: bc4_13.GiPrev_gold (\bc4_13.GiPrev_gold), bc4_13.GiPrev_gate (\bc4_13.GiPrev_gate) -> bc4_13.GiPrev
+Presumably equivalent wires: bc4_13.Pi_gold (\bc4_13.Pi_gold), bc4_13.Pi_gate (\bc4_13.Pi_gate) -> bc4_13.Pi
+Presumably equivalent wires: bc4_13.e_gold (\bc4_13.e_gold), bc4_13.e_gate (\bc4_13.e_gate) -> bc4_13.e
+Presumably equivalent wires: bc4_14.G_gold (\tr15.CiPrev_gold), bc4_14.G_gate (\tr15.CiPrev_gate) -> bc4_14.G
+Presumably equivalent wires: bc4_14.Gi_gold (\bc4_14.Gi_gold), bc4_14.Gi_gate (\bc4_14.Gi_gate) -> bc4_14.Gi
+Presumably equivalent wires: bc4_14.GiPrev_gold (\bc4_14.GiPrev_gold), bc4_14.GiPrev_gate (\bc4_14.GiPrev_gate) -> bc4_14.GiPrev
+Presumably equivalent wires: bc4_14.Pi_gold (\bc4_14.Pi_gold), bc4_14.Pi_gate (\bc4_14.Pi_gate) -> bc4_14.Pi
+Presumably equivalent wires: bc4_14.e_gold (\bc4_14.e_gold), bc4_14.e_gate (\bc4_14.e_gate) -> bc4_14.e
+Presumably equivalent wires: bc4_15.G_gold (\cout_gold), bc4_15.G_gate (\cout_gate) -> bc4_15.G
+Presumably equivalent wires: bc4_15.Gi_gold (\bc4_15.Gi_gold), bc4_15.Gi_gate (\bc4_15.Gi_gate) -> bc4_15.Gi
+Presumably equivalent wires: bc4_15.GiPrev_gold (\bc4_15.GiPrev_gold), bc4_15.GiPrev_gate (\bc4_15.GiPrev_gate) -> bc4_15.GiPrev
+Presumably equivalent wires: bc4_15.Pi_gold (\bc4_15.Pi_gold), bc4_15.Pi_gate (\bc4_15.Pi_gate) -> bc4_15.Pi
+Presumably equivalent wires: bc4_15.e_gold (\bc4_15.e_gold), bc4_15.e_gate (\bc4_15.e_gate) -> bc4_15.e
+Presumably equivalent wires: bc4_8.G_gold (\tr9.CiPrev_gold), bc4_8.G_gate (\tr9.CiPrev_gate) -> bc4_8.G
+Presumably equivalent wires: bc4_8.Gi_gold (\bc4_8.Gi_gold), bc4_8.Gi_gate (\bc4_8.Gi_gate) -> bc4_8.Gi
+Presumably equivalent wires: bc4_8.GiPrev_gold (\bc1_1.GiPrev_gold), bc4_8.GiPrev_gate (\bc1_1.GiPrev_gate) -> bc4_8.GiPrev
+Presumably equivalent wires: bc4_8.Pi_gold (\bc4_8.Pi_gold), bc4_8.Pi_gate (\bc4_8.Pi_gate) -> bc4_8.Pi
+Presumably equivalent wires: bc4_8.PiPrev_gold (\bc1_1.PiPrev_gold), bc4_8.PiPrev_gate (\bc1_1.PiPrev_gate) -> bc4_8.PiPrev
+Presumably equivalent wires: bc4_8.e_gold (\bc4_8.e_gold), bc4_8.e_gate (\bc4_8.e_gate) -> bc4_8.e
+Presumably equivalent wires: bc4_9.G_gold (\tr10.CiPrev_gold), bc4_9.G_gate (\tr10.CiPrev_gate) -> bc4_9.G
+Presumably equivalent wires: bc4_9.Gi_gold (\bc4_9.Gi_gold), bc4_9.Gi_gate (\bc4_9.Gi_gate) -> bc4_9.Gi
+Presumably equivalent wires: bc4_9.GiPrev_gold (\bc2_3.GiPrev_gold), bc4_9.GiPrev_gate (\bc2_3.GiPrev_gate) -> bc4_9.GiPrev
+Presumably equivalent wires: bc4_9.Pi_gold (\bc4_9.Pi_gold), bc4_9.Pi_gate (\bc4_9.Pi_gate) -> bc4_9.Pi
+Presumably equivalent wires: bc4_9.e_gold (\bc4_9.e_gold), bc4_9.e_gate (\bc4_9.e_gate) -> bc4_9.e
+Presumably equivalent wires: c_gold ({ \cout_gold \tr15.CiPrev_gold \tr14.CiPrev_gold \tr13.CiPrev_gold \tr12.CiPrev_gold \tr11.CiPrev_gold \tr10.CiPrev_gold \tr9.CiPrev_gold \bc4_15.GiPrev_gold \bc4_14.GiPrev_gold \bc4_13.GiPrev_gold \bc4_12.GiPrev_gold \bc3_7.GiPrev_gold \bc3_6.GiPrev_gold \bc2_3.GiPrev_gold \bc1_1.GiPrev_gold }), c_gate ({ \cout_gate \tr15.CiPrev_gate \tr14.CiPrev_gate \tr13.CiPrev_gate \tr12.CiPrev_gate \tr11.CiPrev_gate \tr10.CiPrev_gate \tr9.CiPrev_gate \bc4_15.GiPrev_gate \bc4_14.GiPrev_gate \bc4_13.GiPrev_gate \bc4_12.GiPrev_gate \bc3_7.GiPrev_gate \bc3_6.GiPrev_gate \bc2_3.GiPrev_gate \bc1_1.GiPrev_gate }) -> c
+Presumably equivalent wires: cin_gold (1'0), cin_gate (1'0) -> cin
+Presumably equivalent wires: cout_gold (\cout_gold), cout_gate (\cout_gate) -> cout
+Presumably equivalent wires: g_gold ({ \bc1_15.Gi_gold \bc1_14.Gi_gold \bc1_13.Gi_gold \bc1_12.Gi_gold \bc1_11.Gi_gold \bc1_10.Gi_gold \bc1_10.GiPrev_gold \bc1_8.Gi_gold \bc1_7.Gi_gold \bc1_6.Gi_gold \bc1_5.Gi_gold \bc1_4.Gi_gold \bc1_3.Gi_gold \bc1_2.Gi_gold \bc1_1.Gi_gold \bc1_1.GiPrev_gold }), g_gate ({ \bc1_15.Gi_gate \bc1_14.Gi_gate \bc1_13.Gi_gate \bc1_12.Gi_gate \bc1_11.Gi_gate \bc1_10.Gi_gate \bc1_10.GiPrev_gate \bc1_8.Gi_gate \bc1_7.Gi_gate \bc1_6.Gi_gate \bc1_5.Gi_gate \bc1_4.Gi_gate \bc1_3.Gi_gate \bc1_2.Gi_gate \bc1_1.Gi_gate \bc1_1.GiPrev_gate }) -> g
+Presumably equivalent wires: g1_gold ({ \bc2_15.Gi_gold \bc2_14.Gi_gold \bc2_13.Gi_gold \bc2_12.Gi_gold \bc2_11.Gi_gold \bc2_10.Gi_gold \bc2_11.GiPrev_gold \bc2_10.GiPrev_gold \bc2_7.Gi_gold \bc2_6.Gi_gold \bc2_5.Gi_gold \bc2_4.Gi_gold \bc2_3.Gi_gold \bc2_2.Gi_gold \bc2_3.GiPrev_gold }), g1_gate ({ \bc2_15.Gi_gate \bc2_14.Gi_gate \bc2_13.Gi_gate \bc2_12.Gi_gate \bc2_11.Gi_gate \bc2_10.Gi_gate \bc2_11.GiPrev_gate \bc2_10.GiPrev_gate \bc2_7.Gi_gate \bc2_6.Gi_gate \bc2_5.Gi_gate \bc2_4.Gi_gate \bc2_3.Gi_gate \bc2_2.Gi_gate \bc2_3.GiPrev_gate }) -> g1
+Presumably equivalent wires: g2_gold ({ \bc3_15.Gi_gold \bc3_14.Gi_gold \bc3_13.Gi_gold \bc3_12.Gi_gold \bc3_11.Gi_gold \bc3_10.Gi_gold \bc3_13.GiPrev_gold \bc3_12.GiPrev_gold \bc3_11.GiPrev_gold \bc3_10.GiPrev_gold \bc3_5.Gi_gold \bc3_4.Gi_gold \bc3_7.GiPrev_gold \bc3_6.GiPrev_gold }), g2_gate ({ \bc3_15.Gi_gate \bc3_14.Gi_gate \bc3_13.Gi_gate \bc3_12.Gi_gate \bc3_11.Gi_gate \bc3_10.Gi_gate \bc3_13.GiPrev_gate \bc3_12.GiPrev_gate \bc3_11.GiPrev_gate \bc3_10.GiPrev_gate \bc3_5.Gi_gate \bc3_4.Gi_gate \bc3_7.GiPrev_gate \bc3_6.GiPrev_gate }) -> g2
+Presumably equivalent wires: g3_gold ({ \bc4_15.Gi_gold \bc4_14.Gi_gold \bc4_13.Gi_gold \bc4_12.Gi_gold \bc4_11.Gi_gold \bc4_10.Gi_gold \bc4_9.Gi_gold \bc4_8.Gi_gold \bc4_15.GiPrev_gold \bc4_14.GiPrev_gold \bc4_13.GiPrev_gold \bc4_12.GiPrev_gold }), g3_gate ({ \bc4_15.Gi_gate \bc4_14.Gi_gate \bc4_13.Gi_gate \bc4_12.Gi_gate \bc4_11.Gi_gate \bc4_10.Gi_gate \bc4_9.Gi_gate \bc4_8.Gi_gate \bc4_15.GiPrev_gate \bc4_14.GiPrev_gate \bc4_13.GiPrev_gate \bc4_12.GiPrev_gate }) -> g3
+Presumably equivalent wires: g4_gold ({ \cout_gold \tr15.CiPrev_gold \tr14.CiPrev_gold \tr13.CiPrev_gold \tr12.CiPrev_gold \tr11.CiPrev_gold \tr10.CiPrev_gold \tr9.CiPrev_gold }), g4_gate ({ \cout_gate \tr15.CiPrev_gate \tr14.CiPrev_gate \tr13.CiPrev_gate \tr12.CiPrev_gate \tr11.CiPrev_gate \tr10.CiPrev_gate \tr9.CiPrev_gate }) -> g4
+Presumably equivalent wires: p_gold ({ \bc1_15.Pi_gold \bc1_14.Pi_gold \bc1_13.Pi_gold \bc1_12.Pi_gold \bc1_11.Pi_gold \bc1_10.Pi_gold \bc1_10.PiPrev_gold \bc1_8.Pi_gold \bc1_7.Pi_gold \bc1_6.Pi_gold \bc1_5.Pi_gold \bc1_4.Pi_gold \bc1_3.Pi_gold \bc1_2.Pi_gold \bc1_1.Pi_gold \bc1_1.PiPrev_gold }), p_gate ({ \bc1_15.Pi_gate \bc1_14.Pi_gate \bc1_13.Pi_gate \bc1_12.Pi_gate \bc1_11.Pi_gate \bc1_10.Pi_gate \bc1_10.PiPrev_gate \bc1_8.Pi_gate \bc1_7.Pi_gate \bc1_6.Pi_gate \bc1_5.Pi_gate \bc1_4.Pi_gate \bc1_3.Pi_gate \bc1_2.Pi_gate \bc1_1.Pi_gate \bc1_1.PiPrev_gate }) -> p
+Presumably equivalent wires: p1_gold ({ \bc2_15.Pi_gold \bc2_14.Pi_gold \bc2_13.Pi_gold \bc2_12.Pi_gold \bc2_11.Pi_gold \bc2_10.Pi_gold \bc2_11.PiPrev_gold \bc2_10.PiPrev_gold \bc2_7.Pi_gold \bc2_6.Pi_gold \bc2_5.Pi_gold \bc2_4.Pi_gold \bc2_3.Pi_gold \bc2_2.Pi_gold \p1_gold [0] }), p1_gate ({ \bc2_15.Pi_gate \bc2_14.Pi_gate \bc2_13.Pi_gate \bc2_12.Pi_gate \bc2_11.Pi_gate \bc2_10.Pi_gate \bc2_11.PiPrev_gate \bc2_10.PiPrev_gate \bc2_7.Pi_gate \bc2_6.Pi_gate \bc2_5.Pi_gate \bc2_4.Pi_gate \bc2_3.Pi_gate \bc2_2.Pi_gate \p1_gate [0] }) -> p1
+  Skipping signal bit p1_gold [0]: undriven on gold side.
+Presumably equivalent wires: p2_gold ({ \bc3_15.Pi_gold \bc3_14.Pi_gold \bc3_13.Pi_gold \bc3_12.Pi_gold \bc3_11.Pi_gold \bc3_10.Pi_gold \bc3_13.PiPrev_gold \bc3_12.PiPrev_gold \bc3_11.PiPrev_gold \bc3_10.PiPrev_gold \bc3_5.Pi_gold \bc3_4.Pi_gold \p2_gold [1:0] }), p2_gate ({ \bc3_15.Pi_gate \bc3_14.Pi_gate \bc3_13.Pi_gate \bc3_12.Pi_gate \bc3_11.Pi_gate \bc3_10.Pi_gate \bc3_13.PiPrev_gate \bc3_12.PiPrev_gate \bc3_11.PiPrev_gate \bc3_10.PiPrev_gate \bc3_5.Pi_gate \bc3_4.Pi_gate \p2_gate [1:0] }) -> p2
+  Skipping signal bit p2_gold [0]: undriven on gold side.
+  Skipping signal bit p2_gold [1]: undriven on gold side.
+Presumably equivalent wires: p3_gold ({ \bc4_15.Pi_gold \bc4_14.Pi_gold \bc4_13.Pi_gold \bc4_12.Pi_gold \bc4_11.Pi_gold \bc4_10.Pi_gold \bc4_9.Pi_gold \bc4_8.Pi_gold \p3_gold [3:0] }), p3_gate ({ \bc4_15.Pi_gate \bc4_14.Pi_gate \bc4_13.Pi_gate \bc4_12.Pi_gate \bc4_11.Pi_gate \bc4_10.Pi_gate \bc4_9.Pi_gate \bc4_8.Pi_gate \p3_gate [3:0] }) -> p3
+  Skipping signal bit p3_gold [0]: undriven on gold side.
+  Skipping signal bit p3_gold [1]: undriven on gold side.
+  Skipping signal bit p3_gold [2]: undriven on gold side.
+  Skipping signal bit p3_gold [3]: undriven on gold side.
+Presumably equivalent wires: sc0.Ci_gold (\bc1_1.GiPrev_gold), sc0.Ci_gate (\bc1_1.GiPrev_gate) -> sc0.Ci
+Presumably equivalent wires: sc0.Gi_gold (\bc1_1.GiPrev_gold), sc0.Gi_gate (\bc1_1.GiPrev_gate) -> sc0.Gi
+Presumably equivalent wires: sc1.Ci_gold (\bc2_3.GiPrev_gold), sc1.Ci_gate (\bc2_3.GiPrev_gate) -> sc1.Ci
+Presumably equivalent wires: sc1.Gi_gold (\bc2_3.GiPrev_gold), sc1.Gi_gate (\bc2_3.GiPrev_gate) -> sc1.Gi
+Presumably equivalent wires: sc10.Ci_gold (\tr11.CiPrev_gold), sc10.Ci_gate (\tr11.CiPrev_gate) -> sc10.Ci
+Presumably equivalent wires: sc10.Gi_gold (\tr11.CiPrev_gold), sc10.Gi_gate (\tr11.CiPrev_gate) -> sc10.Gi
+Presumably equivalent wires: sc11.Ci_gold (\tr12.CiPrev_gold), sc11.Ci_gate (\tr12.CiPrev_gate) -> sc11.Ci
+Presumably equivalent wires: sc11.Gi_gold (\tr12.CiPrev_gold), sc11.Gi_gate (\tr12.CiPrev_gate) -> sc11.Gi
+Presumably equivalent wires: sc12.Ci_gold (\tr13.CiPrev_gold), sc12.Ci_gate (\tr13.CiPrev_gate) -> sc12.Ci
+Presumably equivalent wires: sc12.Gi_gold (\tr13.CiPrev_gold), sc12.Gi_gate (\tr13.CiPrev_gate) -> sc12.Gi
+Presumably equivalent wires: sc13.Ci_gold (\tr14.CiPrev_gold), sc13.Ci_gate (\tr14.CiPrev_gate) -> sc13.Ci
+Presumably equivalent wires: sc13.Gi_gold (\tr14.CiPrev_gold), sc13.Gi_gate (\tr14.CiPrev_gate) -> sc13.Gi
+Presumably equivalent wires: sc14.Ci_gold (\tr15.CiPrev_gold), sc14.Ci_gate (\tr15.CiPrev_gate) -> sc14.Ci
+Presumably equivalent wires: sc14.Gi_gold (\tr15.CiPrev_gold), sc14.Gi_gate (\tr15.CiPrev_gate) -> sc14.Gi
+Presumably equivalent wires: sc15.Ci_gold (\cout_gold), sc15.Ci_gate (\cout_gate) -> sc15.Ci
+Presumably equivalent wires: sc15.Gi_gold (\cout_gold), sc15.Gi_gate (\cout_gate) -> sc15.Gi
+Presumably equivalent wires: sc2.Ci_gold (\bc3_6.GiPrev_gold), sc2.Ci_gate (\bc3_6.GiPrev_gate) -> sc2.Ci
+Presumably equivalent wires: sc2.Gi_gold (\bc3_6.GiPrev_gold), sc2.Gi_gate (\bc3_6.GiPrev_gate) -> sc2.Gi
+Presumably equivalent wires: sc3.Ci_gold (\bc3_7.GiPrev_gold), sc3.Ci_gate (\bc3_7.GiPrev_gate) -> sc3.Ci
+Presumably equivalent wires: sc3.Gi_gold (\bc3_7.GiPrev_gold), sc3.Gi_gate (\bc3_7.GiPrev_gate) -> sc3.Gi
+Presumably equivalent wires: sc4.Ci_gold (\bc4_12.GiPrev_gold), sc4.Ci_gate (\bc4_12.GiPrev_gate) -> sc4.Ci
+Presumably equivalent wires: sc4.Gi_gold (\bc4_12.GiPrev_gold), sc4.Gi_gate (\bc4_12.GiPrev_gate) -> sc4.Gi
+Presumably equivalent wires: sc5.Ci_gold (\bc4_13.GiPrev_gold), sc5.Ci_gate (\bc4_13.GiPrev_gate) -> sc5.Ci
+Presumably equivalent wires: sc5.Gi_gold (\bc4_13.GiPrev_gold), sc5.Gi_gate (\bc4_13.GiPrev_gate) -> sc5.Gi
+Presumably equivalent wires: sc6.Ci_gold (\bc4_14.GiPrev_gold), sc6.Ci_gate (\bc4_14.GiPrev_gate) -> sc6.Ci
+Presumably equivalent wires: sc6.Gi_gold (\bc4_14.GiPrev_gold), sc6.Gi_gate (\bc4_14.GiPrev_gate) -> sc6.Gi
+Presumably equivalent wires: sc7.Ci_gold (\bc4_15.GiPrev_gold), sc7.Ci_gate (\bc4_15.GiPrev_gate) -> sc7.Ci
+Presumably equivalent wires: sc7.Gi_gold (\bc4_15.GiPrev_gold), sc7.Gi_gate (\bc4_15.GiPrev_gate) -> sc7.Gi
+Presumably equivalent wires: sc8.Ci_gold (\tr9.CiPrev_gold), sc8.Ci_gate (\tr9.CiPrev_gate) -> sc8.Ci
+Presumably equivalent wires: sc8.Gi_gold (\tr9.CiPrev_gold), sc8.Gi_gate (\tr9.CiPrev_gate) -> sc8.Gi
+Presumably equivalent wires: sc9.Ci_gold (\tr10.CiPrev_gold), sc9.Ci_gate (\tr10.CiPrev_gate) -> sc9.Ci
+Presumably equivalent wires: sc9.Gi_gold (\tr10.CiPrev_gold), sc9.Gi_gate (\tr10.CiPrev_gate) -> sc9.Gi
+Presumably equivalent wires: sq0.Ai_gold (\a_gold [0]), sq0.Ai_gate (\a_gate [0]) -> sq0.Ai
+Presumably equivalent wires: sq0.Bi_gold (\b_gold [0]), sq0.Bi_gate (\b_gate [0]) -> sq0.Bi
+Presumably equivalent wires: sq0.G_gold (\bc1_1.GiPrev_gold), sq0.G_gate (\bc1_1.GiPrev_gate) -> sq0.G
+Presumably equivalent wires: sq0.P_gold (\bc1_1.PiPrev_gold), sq0.P_gate (\bc1_1.PiPrev_gate) -> sq0.P
+Presumably equivalent wires: sq1.Ai_gold (\a_gold [1]), sq1.Ai_gate (\a_gate [1]) -> sq1.Ai
+Presumably equivalent wires: sq1.Bi_gold (\b_gold [1]), sq1.Bi_gate (\b_gate [1]) -> sq1.Bi
+Presumably equivalent wires: sq1.G_gold (\bc1_1.Gi_gold), sq1.G_gate (\bc1_1.Gi_gate) -> sq1.G
+Presumably equivalent wires: sq1.P_gold (\bc1_1.Pi_gold), sq1.P_gate (\bc1_1.Pi_gate) -> sq1.P
+Presumably equivalent wires: sq10.Ai_gold (\a_gold [10]), sq10.Ai_gate (\a_gate [10]) -> sq10.Ai
+Presumably equivalent wires: sq10.Bi_gold (\b_gold [10]), sq10.Bi_gate (\b_gate [10]) -> sq10.Bi
+Presumably equivalent wires: sq10.G_gold (\bc1_10.Gi_gold), sq10.G_gate (\bc1_10.Gi_gate) -> sq10.G
+Presumably equivalent wires: sq10.P_gold (\bc1_10.Pi_gold), sq10.P_gate (\bc1_10.Pi_gate) -> sq10.P
+Presumably equivalent wires: sq11.Ai_gold (\a_gold [11]), sq11.Ai_gate (\a_gate [11]) -> sq11.Ai
+Presumably equivalent wires: sq11.Bi_gold (\b_gold [11]), sq11.Bi_gate (\b_gate [11]) -> sq11.Bi
+Presumably equivalent wires: sq11.G_gold (\bc1_11.Gi_gold), sq11.G_gate (\bc1_11.Gi_gate) -> sq11.G
+Presumably equivalent wires: sq11.P_gold (\bc1_11.Pi_gold), sq11.P_gate (\bc1_11.Pi_gate) -> sq11.P
+Presumably equivalent wires: sq12.Ai_gold (\a_gold [12]), sq12.Ai_gate (\a_gate [12]) -> sq12.Ai
+Presumably equivalent wires: sq12.Bi_gold (\b_gold [12]), sq12.Bi_gate (\b_gate [12]) -> sq12.Bi
+Presumably equivalent wires: sq12.G_gold (\bc1_12.Gi_gold), sq12.G_gate (\bc1_12.Gi_gate) -> sq12.G
+Presumably equivalent wires: sq12.P_gold (\bc1_12.Pi_gold), sq12.P_gate (\bc1_12.Pi_gate) -> sq12.P
+Presumably equivalent wires: sq13.Ai_gold (\a_gold [13]), sq13.Ai_gate (\a_gate [13]) -> sq13.Ai
+Presumably equivalent wires: sq13.Bi_gold (\b_gold [13]), sq13.Bi_gate (\b_gate [13]) -> sq13.Bi
+Presumably equivalent wires: sq13.G_gold (\bc1_13.Gi_gold), sq13.G_gate (\bc1_13.Gi_gate) -> sq13.G
+Presumably equivalent wires: sq13.P_gold (\bc1_13.Pi_gold), sq13.P_gate (\bc1_13.Pi_gate) -> sq13.P
+Presumably equivalent wires: sq14.Ai_gold (\a_gold [14]), sq14.Ai_gate (\a_gate [14]) -> sq14.Ai
+Presumably equivalent wires: sq14.Bi_gold (\b_gold [14]), sq14.Bi_gate (\b_gate [14]) -> sq14.Bi
+Presumably equivalent wires: sq14.G_gold (\bc1_14.Gi_gold), sq14.G_gate (\bc1_14.Gi_gate) -> sq14.G
+Presumably equivalent wires: sq14.P_gold (\bc1_14.Pi_gold), sq14.P_gate (\bc1_14.Pi_gate) -> sq14.P
+Presumably equivalent wires: sq15.Ai_gold (\a_gold [15]), sq15.Ai_gate (\a_gate [15]) -> sq15.Ai
+Presumably equivalent wires: sq15.Bi_gold (\b_gold [15]), sq15.Bi_gate (\b_gate [15]) -> sq15.Bi
+Presumably equivalent wires: sq15.G_gold (\bc1_15.Gi_gold), sq15.G_gate (\bc1_15.Gi_gate) -> sq15.G
+Presumably equivalent wires: sq15.P_gold (\bc1_15.Pi_gold), sq15.P_gate (\bc1_15.Pi_gate) -> sq15.P
+Presumably equivalent wires: sq2.Ai_gold (\a_gold [2]), sq2.Ai_gate (\a_gate [2]) -> sq2.Ai
+Presumably equivalent wires: sq2.Bi_gold (\b_gold [2]), sq2.Bi_gate (\b_gate [2]) -> sq2.Bi
+Presumably equivalent wires: sq2.G_gold (\bc1_2.Gi_gold), sq2.G_gate (\bc1_2.Gi_gate) -> sq2.G
+Presumably equivalent wires: sq2.P_gold (\bc1_2.Pi_gold), sq2.P_gate (\bc1_2.Pi_gate) -> sq2.P
+Presumably equivalent wires: sq3.Ai_gold (\a_gold [3]), sq3.Ai_gate (\a_gate [3]) -> sq3.Ai
+Presumably equivalent wires: sq3.Bi_gold (\b_gold [3]), sq3.Bi_gate (\b_gate [3]) -> sq3.Bi
+Presumably equivalent wires: sq3.G_gold (\bc1_3.Gi_gold), sq3.G_gate (\bc1_3.Gi_gate) -> sq3.G
+Presumably equivalent wires: sq3.P_gold (\bc1_3.Pi_gold), sq3.P_gate (\bc1_3.Pi_gate) -> sq3.P
+Presumably equivalent wires: sq4.Ai_gold (\a_gold [4]), sq4.Ai_gate (\a_gate [4]) -> sq4.Ai
+Presumably equivalent wires: sq4.Bi_gold (\b_gold [4]), sq4.Bi_gate (\b_gate [4]) -> sq4.Bi
+Presumably equivalent wires: sq4.G_gold (\bc1_4.Gi_gold), sq4.G_gate (\bc1_4.Gi_gate) -> sq4.G
+Presumably equivalent wires: sq4.P_gold (\bc1_4.Pi_gold), sq4.P_gate (\bc1_4.Pi_gate) -> sq4.P
+Presumably equivalent wires: sq5.Ai_gold (\a_gold [5]), sq5.Ai_gate (\a_gate [5]) -> sq5.Ai
+Presumably equivalent wires: sq5.Bi_gold (\b_gold [5]), sq5.Bi_gate (\b_gate [5]) -> sq5.Bi
+Presumably equivalent wires: sq5.G_gold (\bc1_5.Gi_gold), sq5.G_gate (\bc1_5.Gi_gate) -> sq5.G
+Presumably equivalent wires: sq5.P_gold (\bc1_5.Pi_gold), sq5.P_gate (\bc1_5.Pi_gate) -> sq5.P
+Presumably equivalent wires: sq6.Ai_gold (\a_gold [6]), sq6.Ai_gate (\a_gate [6]) -> sq6.Ai
+Presumably equivalent wires: sq6.Bi_gold (\b_gold [6]), sq6.Bi_gate (\b_gate [6]) -> sq6.Bi
+Presumably equivalent wires: sq6.G_gold (\bc1_6.Gi_gold), sq6.G_gate (\bc1_6.Gi_gate) -> sq6.G
+Presumably equivalent wires: sq6.P_gold (\bc1_6.Pi_gold), sq6.P_gate (\bc1_6.Pi_gate) -> sq6.P
+Presumably equivalent wires: sq7.Ai_gold (\a_gold [7]), sq7.Ai_gate (\a_gate [7]) -> sq7.Ai
+Presumably equivalent wires: sq7.Bi_gold (\b_gold [7]), sq7.Bi_gate (\b_gate [7]) -> sq7.Bi
+Presumably equivalent wires: sq7.G_gold (\bc1_7.Gi_gold), sq7.G_gate (\bc1_7.Gi_gate) -> sq7.G
+Presumably equivalent wires: sq7.P_gold (\bc1_7.Pi_gold), sq7.P_gate (\bc1_7.Pi_gate) -> sq7.P
+Presumably equivalent wires: sq8.Ai_gold (\a_gold [8]), sq8.Ai_gate (\a_gate [8]) -> sq8.Ai
+Presumably equivalent wires: sq8.Bi_gold (\b_gold [8]), sq8.Bi_gate (\b_gate [8]) -> sq8.Bi
+Presumably equivalent wires: sq8.G_gold (\bc1_8.Gi_gold), sq8.G_gate (\bc1_8.Gi_gate) -> sq8.G
+Presumably equivalent wires: sq8.P_gold (\bc1_8.Pi_gold), sq8.P_gate (\bc1_8.Pi_gate) -> sq8.P
+Presumably equivalent wires: sq9.Ai_gold (\a_gold [9]), sq9.Ai_gate (\a_gate [9]) -> sq9.Ai
+Presumably equivalent wires: sq9.Bi_gold (\b_gold [9]), sq9.Bi_gate (\b_gate [9]) -> sq9.Bi
+Presumably equivalent wires: sq9.G_gold (\bc1_10.GiPrev_gold), sq9.G_gate (\bc1_10.GiPrev_gate) -> sq9.G
+Presumably equivalent wires: sq9.P_gold (\bc1_10.PiPrev_gold), sq9.P_gate (\bc1_10.PiPrev_gate) -> sq9.P
+Presumably equivalent wires: sum_gold ({ \tr15.Si_gold \tr14.Si_gold \tr13.Si_gold \tr12.Si_gold \tr11.Si_gold \tr10.Si_gold \tr9.Si_gold \tr8.Si_gold \tr7.Si_gold \tr6.Si_gold \tr5.Si_gold \tr4.Si_gold \tr3.Si_gold \tr2.Si_gold \tr1.Si_gold \bc1_1.PiPrev_gold }), sum_gate ({ \tr15.Si_gate \tr14.Si_gate \tr13.Si_gate \tr12.Si_gate \tr11.Si_gate \tr10.Si_gate \tr9.Si_gate \tr8.Si_gate \tr7.Si_gate \tr6.Si_gate \tr5.Si_gate \tr4.Si_gate \tr3.Si_gate \tr2.Si_gate \tr1.Si_gate \bc1_1.PiPrev_gate }) -> sum
+Presumably equivalent wires: tr0.CiPrev_gold (1'0), tr0.CiPrev_gate (1'0) -> tr0.CiPrev
+Presumably equivalent wires: tr0.Pi_gold (\bc1_1.PiPrev_gold), tr0.Pi_gate (\bc1_1.PiPrev_gate) -> tr0.Pi
+Presumably equivalent wires: tr0.Si_gold (\bc1_1.PiPrev_gold), tr0.Si_gate (\bc1_1.PiPrev_gate) -> tr0.Si
+Presumably equivalent wires: tr1.CiPrev_gold (\bc1_1.GiPrev_gold), tr1.CiPrev_gate (\bc1_1.GiPrev_gate) -> tr1.CiPrev
+Presumably equivalent wires: tr1.Pi_gold (\bc1_1.Pi_gold), tr1.Pi_gate (\bc1_1.Pi_gate) -> tr1.Pi
+Presumably equivalent wires: tr1.Si_gold (\tr1.Si_gold), tr1.Si_gate (\tr1.Si_gate) -> tr1.Si
+Presumably equivalent wires: tr10.CiPrev_gold (\tr10.CiPrev_gold), tr10.CiPrev_gate (\tr10.CiPrev_gate) -> tr10.CiPrev
+Presumably equivalent wires: tr10.Pi_gold (\bc1_10.Pi_gold), tr10.Pi_gate (\bc1_10.Pi_gate) -> tr10.Pi
+Presumably equivalent wires: tr10.Si_gold (\tr10.Si_gold), tr10.Si_gate (\tr10.Si_gate) -> tr10.Si
+Presumably equivalent wires: tr11.CiPrev_gold (\tr11.CiPrev_gold), tr11.CiPrev_gate (\tr11.CiPrev_gate) -> tr11.CiPrev
+Presumably equivalent wires: tr11.Pi_gold (\bc1_11.Pi_gold), tr11.Pi_gate (\bc1_11.Pi_gate) -> tr11.Pi
+Presumably equivalent wires: tr11.Si_gold (\tr11.Si_gold), tr11.Si_gate (\tr11.Si_gate) -> tr11.Si
+Presumably equivalent wires: tr12.CiPrev_gold (\tr12.CiPrev_gold), tr12.CiPrev_gate (\tr12.CiPrev_gate) -> tr12.CiPrev
+Presumably equivalent wires: tr12.Pi_gold (\bc1_12.Pi_gold), tr12.Pi_gate (\bc1_12.Pi_gate) -> tr12.Pi
+Presumably equivalent wires: tr12.Si_gold (\tr12.Si_gold), tr12.Si_gate (\tr12.Si_gate) -> tr12.Si
+Presumably equivalent wires: tr13.CiPrev_gold (\tr13.CiPrev_gold), tr13.CiPrev_gate (\tr13.CiPrev_gate) -> tr13.CiPrev
+Presumably equivalent wires: tr13.Pi_gold (\bc1_13.Pi_gold), tr13.Pi_gate (\bc1_13.Pi_gate) -> tr13.Pi
+Presumably equivalent wires: tr13.Si_gold (\tr13.Si_gold), tr13.Si_gate (\tr13.Si_gate) -> tr13.Si
+Presumably equivalent wires: tr14.CiPrev_gold (\tr14.CiPrev_gold), tr14.CiPrev_gate (\tr14.CiPrev_gate) -> tr14.CiPrev
+Presumably equivalent wires: tr14.Pi_gold (\bc1_14.Pi_gold), tr14.Pi_gate (\bc1_14.Pi_gate) -> tr14.Pi
+Presumably equivalent wires: tr14.Si_gold (\tr14.Si_gold), tr14.Si_gate (\tr14.Si_gate) -> tr14.Si
+Presumably equivalent wires: tr15.CiPrev_gold (\tr15.CiPrev_gold), tr15.CiPrev_gate (\tr15.CiPrev_gate) -> tr15.CiPrev
+Presumably equivalent wires: tr15.Pi_gold (\bc1_15.Pi_gold), tr15.Pi_gate (\bc1_15.Pi_gate) -> tr15.Pi
+Presumably equivalent wires: tr15.Si_gold (\tr15.Si_gold), tr15.Si_gate (\tr15.Si_gate) -> tr15.Si
+Presumably equivalent wires: tr2.CiPrev_gold (\bc2_3.GiPrev_gold), tr2.CiPrev_gate (\bc2_3.GiPrev_gate) -> tr2.CiPrev
+Presumably equivalent wires: tr2.Pi_gold (\bc1_2.Pi_gold), tr2.Pi_gate (\bc1_2.Pi_gate) -> tr2.Pi
+Presumably equivalent wires: tr2.Si_gold (\tr2.Si_gold), tr2.Si_gate (\tr2.Si_gate) -> tr2.Si
+Presumably equivalent wires: tr3.CiPrev_gold (\bc3_6.GiPrev_gold), tr3.CiPrev_gate (\bc3_6.GiPrev_gate) -> tr3.CiPrev
+Presumably equivalent wires: tr3.Pi_gold (\bc1_3.Pi_gold), tr3.Pi_gate (\bc1_3.Pi_gate) -> tr3.Pi
+Presumably equivalent wires: tr3.Si_gold (\tr3.Si_gold), tr3.Si_gate (\tr3.Si_gate) -> tr3.Si
+Presumably equivalent wires: tr4.CiPrev_gold (\bc3_7.GiPrev_gold), tr4.CiPrev_gate (\bc3_7.GiPrev_gate) -> tr4.CiPrev
+Presumably equivalent wires: tr4.Pi_gold (\bc1_4.Pi_gold), tr4.Pi_gate (\bc1_4.Pi_gate) -> tr4.Pi
+Presumably equivalent wires: tr4.Si_gold (\tr4.Si_gold), tr4.Si_gate (\tr4.Si_gate) -> tr4.Si
+Presumably equivalent wires: tr5.CiPrev_gold (\bc4_12.GiPrev_gold), tr5.CiPrev_gate (\bc4_12.GiPrev_gate) -> tr5.CiPrev
+Presumably equivalent wires: tr5.Pi_gold (\bc1_5.Pi_gold), tr5.Pi_gate (\bc1_5.Pi_gate) -> tr5.Pi
+Presumably equivalent wires: tr5.Si_gold (\tr5.Si_gold), tr5.Si_gate (\tr5.Si_gate) -> tr5.Si
+Presumably equivalent wires: tr6.CiPrev_gold (\bc4_13.GiPrev_gold), tr6.CiPrev_gate (\bc4_13.GiPrev_gate) -> tr6.CiPrev
+Presumably equivalent wires: tr6.Pi_gold (\bc1_6.Pi_gold), tr6.Pi_gate (\bc1_6.Pi_gate) -> tr6.Pi
+Presumably equivalent wires: tr6.Si_gold (\tr6.Si_gold), tr6.Si_gate (\tr6.Si_gate) -> tr6.Si
+Presumably equivalent wires: tr7.CiPrev_gold (\bc4_14.GiPrev_gold), tr7.CiPrev_gate (\bc4_14.GiPrev_gate) -> tr7.CiPrev
+Presumably equivalent wires: tr7.Pi_gold (\bc1_7.Pi_gold), tr7.Pi_gate (\bc1_7.Pi_gate) -> tr7.Pi
+Presumably equivalent wires: tr7.Si_gold (\tr7.Si_gold), tr7.Si_gate (\tr7.Si_gate) -> tr7.Si
+Presumably equivalent wires: tr8.CiPrev_gold (\bc4_15.GiPrev_gold), tr8.CiPrev_gate (\bc4_15.GiPrev_gate) -> tr8.CiPrev
+Presumably equivalent wires: tr8.Pi_gold (\bc1_8.Pi_gold), tr8.Pi_gate (\bc1_8.Pi_gate) -> tr8.Pi
+Presumably equivalent wires: tr8.Si_gold (\tr8.Si_gold), tr8.Si_gate (\tr8.Si_gate) -> tr8.Si
+Presumably equivalent wires: tr9.CiPrev_gold (\tr9.CiPrev_gold), tr9.CiPrev_gate (\tr9.CiPrev_gate) -> tr9.CiPrev
+Presumably equivalent wires: tr9.Pi_gold (\bc1_10.PiPrev_gold), tr9.Pi_gate (\bc1_10.PiPrev_gate) -> tr9.Pi
+Presumably equivalent wires: tr9.Si_gold (\tr9.Si_gold), tr9.Si_gate (\tr9.Si_gate) -> tr9.Si
+Changing input A of cell $flatten\bc1_1.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc1_1.Gi_gate -> \bc1_1.Gi
+Changing input B of cell $flatten\bc1_1.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc1_1.e_gate -> \bc1_1.e
+Changing input A of cell $flatten\bc1_10.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc1_10.Pi_gate -> \bc1_10.Pi
+Changing input B of cell $flatten\bc1_10.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc1_10.PiPrev_gate -> \bc1_10.PiPrev
+Changing input A of cell $flatten\bc1_10.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc1_10.Pi_gate -> \bc1_10.Pi
+Changing input B of cell $flatten\bc1_10.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc1_10.GiPrev_gate -> \bc1_10.GiPrev
+Changing input A of cell $flatten\bc1_10.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc1_10.Gi_gate -> \bc1_10.Gi
+Changing input B of cell $flatten\bc1_10.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc1_10.e_gate -> \bc1_10.e
+Changing input A of cell $flatten\bc1_11.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc1_11.Pi_gate -> \bc1_11.Pi
+Changing input B of cell $flatten\bc1_11.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc1_10.Pi_gate -> \bc1_10.Pi
+Changing input A of cell $flatten\bc1_11.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc1_11.Pi_gate -> \bc1_11.Pi
+Changing input B of cell $flatten\bc1_11.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc1_10.Gi_gate -> \bc1_10.Gi
+Changing input A of cell $flatten\bc1_11.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc1_11.Gi_gate -> \bc1_11.Gi
+Changing input B of cell $flatten\bc1_11.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc1_11.e_gate -> \bc1_11.e
+Changing input A of cell $flatten\bc1_12.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc1_12.Pi_gate -> \bc1_12.Pi
+Changing input B of cell $flatten\bc1_12.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc1_11.Pi_gate -> \bc1_11.Pi
+Changing input A of cell $flatten\bc1_12.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc1_12.Pi_gate -> \bc1_12.Pi
+Changing input B of cell $flatten\bc1_12.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc1_11.Gi_gate -> \bc1_11.Gi
+Changing input A of cell $flatten\bc1_12.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc1_12.Gi_gate -> \bc1_12.Gi
+Changing input B of cell $flatten\bc1_12.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc1_12.e_gate -> \bc1_12.e
+Changing input A of cell $flatten\bc1_13.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc1_13.Pi_gate -> \bc1_13.Pi
+Changing input B of cell $flatten\bc1_13.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc1_12.Pi_gate -> \bc1_12.Pi
+Changing input A of cell $flatten\bc1_13.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc1_13.Pi_gate -> \bc1_13.Pi
+Changing input B of cell $flatten\bc1_13.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc1_12.Gi_gate -> \bc1_12.Gi
+Changing input A of cell $flatten\bc1_13.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc1_13.Gi_gate -> \bc1_13.Gi
+Changing input B of cell $flatten\bc1_13.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc1_13.e_gate -> \bc1_13.e
+Changing input A of cell $flatten\bc1_14.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc1_14.Pi_gate -> \bc1_14.Pi
+Changing input B of cell $flatten\bc1_14.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc1_13.Pi_gate -> \bc1_13.Pi
+Changing input A of cell $flatten\bc1_14.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc1_14.Pi_gate -> \bc1_14.Pi
+Changing input B of cell $flatten\bc1_14.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc1_13.Gi_gate -> \bc1_13.Gi
+Changing input A of cell $flatten\bc1_14.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc1_14.Gi_gate -> \bc1_14.Gi
+Changing input B of cell $flatten\bc1_14.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc1_14.e_gate -> \bc1_14.e
+Changing input A of cell $flatten\bc1_15.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc1_15.Pi_gate -> \bc1_15.Pi
+Changing input B of cell $flatten\bc1_15.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc1_14.Pi_gate -> \bc1_14.Pi
+Changing input A of cell $flatten\bc1_15.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc1_15.Pi_gate -> \bc1_15.Pi
+Changing input B of cell $flatten\bc1_15.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc1_14.Gi_gate -> \bc1_14.Gi
+Changing input A of cell $flatten\bc1_15.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc1_15.Gi_gate -> \bc1_15.Gi
+Changing input B of cell $flatten\bc1_15.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc1_15.e_gate -> \bc1_15.e
+Changing input A of cell $flatten\bc1_2.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc1_2.Pi_gate -> \bc1_2.Pi
+Changing input B of cell $flatten\bc1_2.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc1_1.Pi_gate -> \bc1_1.Pi
+Changing input A of cell $flatten\bc1_2.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc1_2.Pi_gate -> \bc1_2.Pi
+Changing input B of cell $flatten\bc1_2.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc1_1.Gi_gate -> \bc1_1.Gi
+Changing input A of cell $flatten\bc1_2.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc1_2.Gi_gate -> \bc1_2.Gi
+Changing input B of cell $flatten\bc1_2.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc1_2.e_gate -> \bc1_2.e
+Changing input A of cell $flatten\bc1_3.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc1_3.Pi_gate -> \bc1_3.Pi
+Changing input B of cell $flatten\bc1_3.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc1_2.Pi_gate -> \bc1_2.Pi
+Changing input A of cell $flatten\bc1_3.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc1_3.Pi_gate -> \bc1_3.Pi
+Changing input B of cell $flatten\bc1_3.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc1_2.Gi_gate -> \bc1_2.Gi
+Changing input A of cell $flatten\bc1_3.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc1_3.Gi_gate -> \bc1_3.Gi
+Changing input B of cell $flatten\bc1_3.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc1_3.e_gate -> \bc1_3.e
+Changing input A of cell $flatten\bc1_4.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc1_4.Pi_gate -> \bc1_4.Pi
+Changing input B of cell $flatten\bc1_4.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc1_3.Pi_gate -> \bc1_3.Pi
+Changing input A of cell $flatten\bc1_4.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc1_4.Pi_gate -> \bc1_4.Pi
+Changing input B of cell $flatten\bc1_4.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc1_3.Gi_gate -> \bc1_3.Gi
+Changing input A of cell $flatten\bc1_4.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc1_4.Gi_gate -> \bc1_4.Gi
+Changing input B of cell $flatten\bc1_4.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc1_4.e_gate -> \bc1_4.e
+Changing input A of cell $flatten\bc1_5.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc1_5.Pi_gate -> \bc1_5.Pi
+Changing input B of cell $flatten\bc1_5.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc1_4.Pi_gate -> \bc1_4.Pi
+Changing input A of cell $flatten\bc1_5.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc1_5.Pi_gate -> \bc1_5.Pi
+Changing input B of cell $flatten\bc1_5.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc1_4.Gi_gate -> \bc1_4.Gi
+Changing input A of cell $flatten\bc1_5.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc1_5.Gi_gate -> \bc1_5.Gi
+Changing input B of cell $flatten\bc1_5.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc1_5.e_gate -> \bc1_5.e
+Changing input A of cell $flatten\bc1_6.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc1_6.Pi_gate -> \bc1_6.Pi
+Changing input B of cell $flatten\bc1_6.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc1_5.Pi_gate -> \bc1_5.Pi
+Changing input A of cell $flatten\bc1_6.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc1_6.Pi_gate -> \bc1_6.Pi
+Changing input B of cell $flatten\bc1_6.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc1_5.Gi_gate -> \bc1_5.Gi
+Changing input A of cell $flatten\bc1_6.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc1_6.Gi_gate -> \bc1_6.Gi
+Changing input B of cell $flatten\bc1_6.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc1_6.e_gate -> \bc1_6.e
+Changing input A of cell $flatten\bc1_7.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc1_7.Pi_gate -> \bc1_7.Pi
+Changing input B of cell $flatten\bc1_7.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc1_6.Pi_gate -> \bc1_6.Pi
+Changing input A of cell $flatten\bc1_7.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc1_7.Pi_gate -> \bc1_7.Pi
+Changing input B of cell $flatten\bc1_7.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc1_6.Gi_gate -> \bc1_6.Gi
+Changing input A of cell $flatten\bc1_7.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc1_7.Gi_gate -> \bc1_7.Gi
+Changing input B of cell $flatten\bc1_7.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc1_7.e_gate -> \bc1_7.e
+Changing input A of cell $flatten\bc1_8.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc1_8.Pi_gate -> \bc1_8.Pi
+Changing input B of cell $flatten\bc1_8.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc1_7.Pi_gate -> \bc1_7.Pi
+Changing input A of cell $flatten\bc1_8.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc1_8.Pi_gate -> \bc1_8.Pi
+Changing input B of cell $flatten\bc1_8.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc1_7.Gi_gate -> \bc1_7.Gi
+Changing input A of cell $flatten\bc1_8.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc1_8.Gi_gate -> \bc1_8.Gi
+Changing input B of cell $flatten\bc1_8.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc1_8.e_gate -> \bc1_8.e
+Changing input A of cell $flatten\bc1_9.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc1_10.PiPrev_gate -> \bc1_10.PiPrev
+Changing input B of cell $flatten\bc1_9.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc1_8.Pi_gate -> \bc1_8.Pi
+Changing input A of cell $flatten\bc1_9.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc1_10.PiPrev_gate -> \bc1_10.PiPrev
+Changing input B of cell $flatten\bc1_9.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc1_8.Gi_gate -> \bc1_8.Gi
+Changing input A of cell $flatten\bc1_9.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc1_10.GiPrev_gate -> \bc1_10.GiPrev
+Changing input B of cell $flatten\bc1_9.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc1_9.e_gate -> \bc1_9.e
+Changing input A of cell $flatten\bc2_10.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc2_10.Pi_gate -> \bc2_10.Pi
+Changing input B of cell $flatten\bc2_10.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc2_10.PiPrev_gate -> \bc2_10.PiPrev
+Changing input A of cell $flatten\bc2_10.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc2_10.Pi_gate -> \bc2_10.Pi
+Changing input B of cell $flatten\bc2_10.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc2_10.GiPrev_gate -> \bc2_10.GiPrev
+Changing input A of cell $flatten\bc2_10.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc2_10.Gi_gate -> \bc2_10.Gi
+Changing input B of cell $flatten\bc2_10.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc2_10.e_gate -> \bc2_10.e
+Changing input A of cell $flatten\bc2_11.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc2_11.Pi_gate -> \bc2_11.Pi
+Changing input B of cell $flatten\bc2_11.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc2_11.PiPrev_gate -> \bc2_11.PiPrev
+Changing input A of cell $flatten\bc2_11.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc2_11.Pi_gate -> \bc2_11.Pi
+Changing input B of cell $flatten\bc2_11.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc2_11.GiPrev_gate -> \bc2_11.GiPrev
+Changing input A of cell $flatten\bc2_11.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc2_11.Gi_gate -> \bc2_11.Gi
+Changing input B of cell $flatten\bc2_11.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc2_11.e_gate -> \bc2_11.e
+Changing input A of cell $flatten\bc2_12.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc2_12.Pi_gate -> \bc2_12.Pi
+Changing input B of cell $flatten\bc2_12.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc2_10.Pi_gate -> \bc2_10.Pi
+Changing input A of cell $flatten\bc2_12.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc2_12.Pi_gate -> \bc2_12.Pi
+Changing input B of cell $flatten\bc2_12.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc2_10.Gi_gate -> \bc2_10.Gi
+Changing input A of cell $flatten\bc2_12.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc2_12.Gi_gate -> \bc2_12.Gi
+Changing input B of cell $flatten\bc2_12.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc2_12.e_gate -> \bc2_12.e
+Changing input A of cell $flatten\bc2_13.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc2_13.Pi_gate -> \bc2_13.Pi
+Changing input B of cell $flatten\bc2_13.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc2_11.Pi_gate -> \bc2_11.Pi
+Changing input A of cell $flatten\bc2_13.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc2_13.Pi_gate -> \bc2_13.Pi
+Changing input B of cell $flatten\bc2_13.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc2_11.Gi_gate -> \bc2_11.Gi
+Changing input A of cell $flatten\bc2_13.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc2_13.Gi_gate -> \bc2_13.Gi
+Changing input B of cell $flatten\bc2_13.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc2_13.e_gate -> \bc2_13.e
+Changing input A of cell $flatten\bc2_14.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc2_14.Pi_gate -> \bc2_14.Pi
+Changing input B of cell $flatten\bc2_14.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc2_12.Pi_gate -> \bc2_12.Pi
+Changing input A of cell $flatten\bc2_14.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc2_14.Pi_gate -> \bc2_14.Pi
+Changing input B of cell $flatten\bc2_14.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc2_12.Gi_gate -> \bc2_12.Gi
+Changing input A of cell $flatten\bc2_14.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc2_14.Gi_gate -> \bc2_14.Gi
+Changing input B of cell $flatten\bc2_14.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc2_14.e_gate -> \bc2_14.e
+Changing input A of cell $flatten\bc2_15.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc2_15.Pi_gate -> \bc2_15.Pi
+Changing input B of cell $flatten\bc2_15.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc2_13.Pi_gate -> \bc2_13.Pi
+Changing input A of cell $flatten\bc2_15.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc2_15.Pi_gate -> \bc2_15.Pi
+Changing input B of cell $flatten\bc2_15.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc2_13.Gi_gate -> \bc2_13.Gi
+Changing input A of cell $flatten\bc2_15.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc2_15.Gi_gate -> \bc2_15.Gi
+Changing input B of cell $flatten\bc2_15.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc2_15.e_gate -> \bc2_15.e
+Changing input A of cell $flatten\bc2_2.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc2_2.Pi_gate -> \bc2_2.Pi
+Changing input B of cell $flatten\bc2_2.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc1_1.GiPrev_gate -> \bc1_1.GiPrev
+Changing input A of cell $flatten\bc2_2.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc2_2.Gi_gate -> \bc2_2.Gi
+Changing input B of cell $flatten\bc2_2.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc2_2.e_gate -> \bc2_2.e
+Changing input A of cell $flatten\bc2_3.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc2_3.Pi_gate -> \bc2_3.Pi
+Changing input B of cell $flatten\bc2_3.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc2_3.GiPrev_gate -> \bc2_3.GiPrev
+Changing input A of cell $flatten\bc2_3.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc2_3.Gi_gate -> \bc2_3.Gi
+Changing input B of cell $flatten\bc2_3.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc2_3.e_gate -> \bc2_3.e
+Changing input A of cell $flatten\bc2_4.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc2_4.Pi_gate -> \bc2_4.Pi
+Changing input B of cell $flatten\bc2_4.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc2_2.Pi_gate -> \bc2_2.Pi
+Changing input A of cell $flatten\bc2_4.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc2_4.Pi_gate -> \bc2_4.Pi
+Changing input B of cell $flatten\bc2_4.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc2_2.Gi_gate -> \bc2_2.Gi
+Changing input A of cell $flatten\bc2_4.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc2_4.Gi_gate -> \bc2_4.Gi
+Changing input B of cell $flatten\bc2_4.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc2_4.e_gate -> \bc2_4.e
+Changing input A of cell $flatten\bc2_5.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc2_5.Pi_gate -> \bc2_5.Pi
+Changing input B of cell $flatten\bc2_5.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc2_3.Pi_gate -> \bc2_3.Pi
+Changing input A of cell $flatten\bc2_5.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc2_5.Pi_gate -> \bc2_5.Pi
+Changing input B of cell $flatten\bc2_5.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc2_3.Gi_gate -> \bc2_3.Gi
+Changing input A of cell $flatten\bc2_5.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc2_5.Gi_gate -> \bc2_5.Gi
+Changing input B of cell $flatten\bc2_5.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc2_5.e_gate -> \bc2_5.e
+Changing input A of cell $flatten\bc2_6.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc2_6.Pi_gate -> \bc2_6.Pi
+Changing input B of cell $flatten\bc2_6.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc2_4.Pi_gate -> \bc2_4.Pi
+Changing input A of cell $flatten\bc2_6.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc2_6.Pi_gate -> \bc2_6.Pi
+Changing input B of cell $flatten\bc2_6.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc2_4.Gi_gate -> \bc2_4.Gi
+Changing input A of cell $flatten\bc2_6.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc2_6.Gi_gate -> \bc2_6.Gi
+Changing input B of cell $flatten\bc2_6.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc2_6.e_gate -> \bc2_6.e
+Changing input A of cell $flatten\bc2_7.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc2_7.Pi_gate -> \bc2_7.Pi
+Changing input B of cell $flatten\bc2_7.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc2_5.Pi_gate -> \bc2_5.Pi
+Changing input A of cell $flatten\bc2_7.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc2_7.Pi_gate -> \bc2_7.Pi
+Changing input B of cell $flatten\bc2_7.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc2_5.Gi_gate -> \bc2_5.Gi
+Changing input A of cell $flatten\bc2_7.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc2_7.Gi_gate -> \bc2_7.Gi
+Changing input B of cell $flatten\bc2_7.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc2_7.e_gate -> \bc2_7.e
+Changing input A of cell $flatten\bc2_8.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc2_10.PiPrev_gate -> \bc2_10.PiPrev
+Changing input B of cell $flatten\bc2_8.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc2_6.Pi_gate -> \bc2_6.Pi
+Changing input A of cell $flatten\bc2_8.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc2_10.PiPrev_gate -> \bc2_10.PiPrev
+Changing input B of cell $flatten\bc2_8.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc2_6.Gi_gate -> \bc2_6.Gi
+Changing input A of cell $flatten\bc2_8.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc2_10.GiPrev_gate -> \bc2_10.GiPrev
+Changing input B of cell $flatten\bc2_8.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc2_8.e_gate -> \bc2_8.e
+Changing input A of cell $flatten\bc2_9.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc2_11.PiPrev_gate -> \bc2_11.PiPrev
+Changing input B of cell $flatten\bc2_9.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc2_7.Pi_gate -> \bc2_7.Pi
+Changing input A of cell $flatten\bc2_9.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc2_11.PiPrev_gate -> \bc2_11.PiPrev
+Changing input B of cell $flatten\bc2_9.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc2_7.Gi_gate -> \bc2_7.Gi
+Changing input A of cell $flatten\bc2_9.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc2_11.GiPrev_gate -> \bc2_11.GiPrev
+Changing input B of cell $flatten\bc2_9.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc2_9.e_gate -> \bc2_9.e
+Changing input A of cell $flatten\bc3_10.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc3_10.Pi_gate -> \bc3_10.Pi
+Changing input B of cell $flatten\bc3_10.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc3_10.PiPrev_gate -> \bc3_10.PiPrev
+Changing input A of cell $flatten\bc3_10.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc3_10.Pi_gate -> \bc3_10.Pi
+Changing input B of cell $flatten\bc3_10.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc3_10.GiPrev_gate -> \bc3_10.GiPrev
+Changing input A of cell $flatten\bc3_10.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc3_10.Gi_gate -> \bc3_10.Gi
+Changing input B of cell $flatten\bc3_10.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc3_10.e_gate -> \bc3_10.e
+Changing input A of cell $flatten\bc3_11.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc3_11.Pi_gate -> \bc3_11.Pi
+Changing input B of cell $flatten\bc3_11.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc3_11.PiPrev_gate -> \bc3_11.PiPrev
+Changing input A of cell $flatten\bc3_11.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc3_11.Pi_gate -> \bc3_11.Pi
+Changing input B of cell $flatten\bc3_11.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc3_11.GiPrev_gate -> \bc3_11.GiPrev
+Changing input A of cell $flatten\bc3_11.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc3_11.Gi_gate -> \bc3_11.Gi
+Changing input B of cell $flatten\bc3_11.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc3_11.e_gate -> \bc3_11.e
+Changing input A of cell $flatten\bc3_12.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc3_12.Pi_gate -> \bc3_12.Pi
+Changing input B of cell $flatten\bc3_12.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc3_12.PiPrev_gate -> \bc3_12.PiPrev
+Changing input A of cell $flatten\bc3_12.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc3_12.Pi_gate -> \bc3_12.Pi
+Changing input B of cell $flatten\bc3_12.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc3_12.GiPrev_gate -> \bc3_12.GiPrev
+Changing input A of cell $flatten\bc3_12.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc3_12.Gi_gate -> \bc3_12.Gi
+Changing input B of cell $flatten\bc3_12.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc3_12.e_gate -> \bc3_12.e
+Changing input A of cell $flatten\bc3_13.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc3_13.Pi_gate -> \bc3_13.Pi
+Changing input B of cell $flatten\bc3_13.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc3_13.PiPrev_gate -> \bc3_13.PiPrev
+Changing input A of cell $flatten\bc3_13.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc3_13.Pi_gate -> \bc3_13.Pi
+Changing input B of cell $flatten\bc3_13.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc3_13.GiPrev_gate -> \bc3_13.GiPrev
+Changing input A of cell $flatten\bc3_13.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc3_13.Gi_gate -> \bc3_13.Gi
+Changing input B of cell $flatten\bc3_13.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc3_13.e_gate -> \bc3_13.e
+Changing input A of cell $flatten\bc3_14.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc3_14.Pi_gate -> \bc3_14.Pi
+Changing input B of cell $flatten\bc3_14.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc3_10.Pi_gate -> \bc3_10.Pi
+Changing input A of cell $flatten\bc3_14.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc3_14.Pi_gate -> \bc3_14.Pi
+Changing input B of cell $flatten\bc3_14.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc3_10.Gi_gate -> \bc3_10.Gi
+Changing input A of cell $flatten\bc3_14.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc3_14.Gi_gate -> \bc3_14.Gi
+Changing input B of cell $flatten\bc3_14.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc3_14.e_gate -> \bc3_14.e
+Changing input A of cell $flatten\bc3_15.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc3_15.Pi_gate -> \bc3_15.Pi
+Changing input B of cell $flatten\bc3_15.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc3_11.Pi_gate -> \bc3_11.Pi
+Changing input A of cell $flatten\bc3_15.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc3_15.Pi_gate -> \bc3_15.Pi
+Changing input B of cell $flatten\bc3_15.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc3_11.Gi_gate -> \bc3_11.Gi
+Changing input A of cell $flatten\bc3_15.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc3_15.Gi_gate -> \bc3_15.Gi
+Changing input B of cell $flatten\bc3_15.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc3_15.e_gate -> \bc3_15.e
+Changing input A of cell $flatten\bc3_4.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc3_4.Pi_gate -> \bc3_4.Pi
+Changing input B of cell $flatten\bc3_4.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc1_1.GiPrev_gate -> \bc1_1.GiPrev
+Changing input A of cell $flatten\bc3_4.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc3_4.Gi_gate -> \bc3_4.Gi
+Changing input B of cell $flatten\bc3_4.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc3_4.e_gate -> \bc3_4.e
+Changing input A of cell $flatten\bc3_5.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc3_5.Pi_gate -> \bc3_5.Pi
+Changing input B of cell $flatten\bc3_5.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc2_3.GiPrev_gate -> \bc2_3.GiPrev
+Changing input A of cell $flatten\bc3_5.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc3_5.Gi_gate -> \bc3_5.Gi
+Changing input B of cell $flatten\bc3_5.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc3_5.e_gate -> \bc3_5.e
+Changing input A of cell $flatten\bc3_6.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc3_10.PiPrev_gate -> \bc3_10.PiPrev
+Changing input B of cell $flatten\bc3_6.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc3_6.GiPrev_gate -> \bc3_6.GiPrev
+Changing input A of cell $flatten\bc3_6.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc3_10.GiPrev_gate -> \bc3_10.GiPrev
+Changing input B of cell $flatten\bc3_6.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc3_6.e_gate -> \bc3_6.e
+Changing input A of cell $flatten\bc3_7.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc3_11.PiPrev_gate -> \bc3_11.PiPrev
+Changing input B of cell $flatten\bc3_7.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc3_7.GiPrev_gate -> \bc3_7.GiPrev
+Changing input A of cell $flatten\bc3_7.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc3_11.GiPrev_gate -> \bc3_11.GiPrev
+Changing input B of cell $flatten\bc3_7.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc3_7.e_gate -> \bc3_7.e
+Changing input A of cell $flatten\bc3_8.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc3_12.PiPrev_gate -> \bc3_12.PiPrev
+Changing input B of cell $flatten\bc3_8.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc3_4.Pi_gate -> \bc3_4.Pi
+Changing input A of cell $flatten\bc3_8.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc3_12.PiPrev_gate -> \bc3_12.PiPrev
+Changing input B of cell $flatten\bc3_8.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc3_4.Gi_gate -> \bc3_4.Gi
+Changing input A of cell $flatten\bc3_8.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc3_12.GiPrev_gate -> \bc3_12.GiPrev
+Changing input B of cell $flatten\bc3_8.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc3_8.e_gate -> \bc3_8.e
+Changing input A of cell $flatten\bc3_9.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc3_13.PiPrev_gate -> \bc3_13.PiPrev
+Changing input B of cell $flatten\bc3_9.$and$KSA/baseline/adder16_baseline.v:10$108_gate ($and): \bc3_5.Pi_gate -> \bc3_5.Pi
+Changing input A of cell $flatten\bc3_9.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc3_13.PiPrev_gate -> \bc3_13.PiPrev
+Changing input B of cell $flatten\bc3_9.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc3_5.Gi_gate -> \bc3_5.Gi
+Changing input A of cell $flatten\bc3_9.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc3_13.GiPrev_gate -> \bc3_13.GiPrev
+Changing input B of cell $flatten\bc3_9.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc3_9.e_gate -> \bc3_9.e
+Changing input A of cell $flatten\bc4_10.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc4_10.Pi_gate -> \bc4_10.Pi
+Changing input B of cell $flatten\bc4_10.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc3_6.GiPrev_gate -> \bc3_6.GiPrev
+Changing input A of cell $flatten\bc4_10.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc4_10.Gi_gate -> \bc4_10.Gi
+Changing input B of cell $flatten\bc4_10.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc4_10.e_gate -> \bc4_10.e
+Changing input A of cell $flatten\bc4_11.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc4_11.Pi_gate -> \bc4_11.Pi
+Changing input B of cell $flatten\bc4_11.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc3_7.GiPrev_gate -> \bc3_7.GiPrev
+Changing input A of cell $flatten\bc4_11.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc4_11.Gi_gate -> \bc4_11.Gi
+Changing input B of cell $flatten\bc4_11.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc4_11.e_gate -> \bc4_11.e
+Changing input A of cell $flatten\bc4_12.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc4_12.Pi_gate -> \bc4_12.Pi
+Changing input B of cell $flatten\bc4_12.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc4_12.GiPrev_gate -> \bc4_12.GiPrev
+Changing input A of cell $flatten\bc4_12.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc4_12.Gi_gate -> \bc4_12.Gi
+Changing input B of cell $flatten\bc4_12.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc4_12.e_gate -> \bc4_12.e
+Changing input A of cell $flatten\bc4_13.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc4_13.Pi_gate -> \bc4_13.Pi
+Changing input B of cell $flatten\bc4_13.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc4_13.GiPrev_gate -> \bc4_13.GiPrev
+Changing input A of cell $flatten\bc4_13.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc4_13.Gi_gate -> \bc4_13.Gi
+Changing input B of cell $flatten\bc4_13.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc4_13.e_gate -> \bc4_13.e
+Changing input A of cell $flatten\bc4_14.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc4_14.Pi_gate -> \bc4_14.Pi
+Changing input B of cell $flatten\bc4_14.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc4_14.GiPrev_gate -> \bc4_14.GiPrev
+Changing input A of cell $flatten\bc4_14.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc4_14.Gi_gate -> \bc4_14.Gi
+Changing input B of cell $flatten\bc4_14.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc4_14.e_gate -> \bc4_14.e
+Changing input A of cell $flatten\bc4_15.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc4_15.Pi_gate -> \bc4_15.Pi
+Changing input B of cell $flatten\bc4_15.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc4_15.GiPrev_gate -> \bc4_15.GiPrev
+Changing input A of cell $flatten\bc4_15.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc4_15.Gi_gate -> \bc4_15.Gi
+Changing input B of cell $flatten\bc4_15.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc4_15.e_gate -> \bc4_15.e
+Changing input A of cell $flatten\bc4_8.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc4_8.Pi_gate -> \bc4_8.Pi
+Changing input B of cell $flatten\bc4_8.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc1_1.GiPrev_gate -> \bc1_1.GiPrev
+Changing input A of cell $flatten\bc4_8.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc4_8.Gi_gate -> \bc4_8.Gi
+Changing input B of cell $flatten\bc4_8.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc4_8.e_gate -> \bc4_8.e
+Changing input A of cell $flatten\bc4_9.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc4_9.Pi_gate -> \bc4_9.Pi
+Changing input B of cell $flatten\bc4_9.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc2_3.GiPrev_gate -> \bc2_3.GiPrev
+Changing input A of cell $flatten\bc4_9.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc4_9.Gi_gate -> \bc4_9.Gi
+Changing input B of cell $flatten\bc4_9.$or$KSA/baseline/adder16_baseline.v:9$107_gate ($or): \bc4_9.e_gate -> \bc4_9.e
+Changing input A of cell $flatten\tr1.$xor$KSA/baseline/adder16_baseline.v:18$109_gate ($xor): \bc1_1.Pi_gate -> \bc1_1.Pi
+Changing input B of cell $flatten\tr1.$xor$KSA/baseline/adder16_baseline.v:18$109_gate ($xor): \bc1_1.GiPrev_gate -> \bc1_1.GiPrev
+Changing input A of cell $flatten\tr10.$xor$KSA/baseline/adder16_baseline.v:18$109_gate ($xor): \bc1_10.Pi_gate -> \bc1_10.Pi
+Changing input B of cell $flatten\tr10.$xor$KSA/baseline/adder16_baseline.v:18$109_gate ($xor): \tr10.CiPrev_gate -> \tr10.CiPrev
+Changing input A of cell $flatten\tr11.$xor$KSA/baseline/adder16_baseline.v:18$109_gate ($xor): \bc1_11.Pi_gate -> \bc1_11.Pi
+Changing input B of cell $flatten\tr11.$xor$KSA/baseline/adder16_baseline.v:18$109_gate ($xor): \tr11.CiPrev_gate -> \tr11.CiPrev
+Changing input A of cell $flatten\tr12.$xor$KSA/baseline/adder16_baseline.v:18$109_gate ($xor): \bc1_12.Pi_gate -> \bc1_12.Pi
+Changing input B of cell $flatten\tr12.$xor$KSA/baseline/adder16_baseline.v:18$109_gate ($xor): \tr12.CiPrev_gate -> \tr12.CiPrev
+Changing input A of cell $flatten\tr13.$xor$KSA/baseline/adder16_baseline.v:18$109_gate ($xor): \bc1_13.Pi_gate -> \bc1_13.Pi
+Changing input B of cell $flatten\tr13.$xor$KSA/baseline/adder16_baseline.v:18$109_gate ($xor): \tr13.CiPrev_gate -> \tr13.CiPrev
+Changing input A of cell $flatten\tr14.$xor$KSA/baseline/adder16_baseline.v:18$109_gate ($xor): \bc1_14.Pi_gate -> \bc1_14.Pi
+Changing input B of cell $flatten\tr14.$xor$KSA/baseline/adder16_baseline.v:18$109_gate ($xor): \tr14.CiPrev_gate -> \tr14.CiPrev
+Changing input A of cell $flatten\tr15.$xor$KSA/baseline/adder16_baseline.v:18$109_gate ($xor): \bc1_15.Pi_gate -> \bc1_15.Pi
+Changing input B of cell $flatten\tr15.$xor$KSA/baseline/adder16_baseline.v:18$109_gate ($xor): \tr15.CiPrev_gate -> \tr15.CiPrev
+Changing input A of cell $flatten\tr2.$xor$KSA/baseline/adder16_baseline.v:18$109_gate ($xor): \bc1_2.Pi_gate -> \bc1_2.Pi
+Changing input B of cell $flatten\tr2.$xor$KSA/baseline/adder16_baseline.v:18$109_gate ($xor): \bc2_3.GiPrev_gate -> \bc2_3.GiPrev
+Changing input A of cell $flatten\tr3.$xor$KSA/baseline/adder16_baseline.v:18$109_gate ($xor): \bc1_3.Pi_gate -> \bc1_3.Pi
+Changing input B of cell $flatten\tr3.$xor$KSA/baseline/adder16_baseline.v:18$109_gate ($xor): \bc3_6.GiPrev_gate -> \bc3_6.GiPrev
+Changing input A of cell $flatten\tr4.$xor$KSA/baseline/adder16_baseline.v:18$109_gate ($xor): \bc1_4.Pi_gate -> \bc1_4.Pi
+Changing input B of cell $flatten\tr4.$xor$KSA/baseline/adder16_baseline.v:18$109_gate ($xor): \bc3_7.GiPrev_gate -> \bc3_7.GiPrev
+Changing input A of cell $flatten\tr5.$xor$KSA/baseline/adder16_baseline.v:18$109_gate ($xor): \bc1_5.Pi_gate -> \bc1_5.Pi
+Changing input B of cell $flatten\tr5.$xor$KSA/baseline/adder16_baseline.v:18$109_gate ($xor): \bc4_12.GiPrev_gate -> \bc4_12.GiPrev
+Changing input A of cell $flatten\tr6.$xor$KSA/baseline/adder16_baseline.v:18$109_gate ($xor): \bc1_6.Pi_gate -> \bc1_6.Pi
+Changing input B of cell $flatten\tr6.$xor$KSA/baseline/adder16_baseline.v:18$109_gate ($xor): \bc4_13.GiPrev_gate -> \bc4_13.GiPrev
+Changing input A of cell $flatten\tr7.$xor$KSA/baseline/adder16_baseline.v:18$109_gate ($xor): \bc1_7.Pi_gate -> \bc1_7.Pi
+Changing input B of cell $flatten\tr7.$xor$KSA/baseline/adder16_baseline.v:18$109_gate ($xor): \bc4_14.GiPrev_gate -> \bc4_14.GiPrev
+Changing input A of cell $flatten\tr8.$xor$KSA/baseline/adder16_baseline.v:18$109_gate ($xor): \bc1_8.Pi_gate -> \bc1_8.Pi
+Changing input B of cell $flatten\tr8.$xor$KSA/baseline/adder16_baseline.v:18$109_gate ($xor): \bc4_15.GiPrev_gate -> \bc4_15.GiPrev
+Changing input A of cell $flatten\tr9.$xor$KSA/baseline/adder16_baseline.v:18$109_gate ($xor): \bc1_10.PiPrev_gate -> \bc1_10.PiPrev
+Changing input B of cell $flatten\tr9.$xor$KSA/baseline/adder16_baseline.v:18$109_gate ($xor): \tr9.CiPrev_gate -> \tr9.CiPrev
+Changing input A of cell $flatten\bc1_1.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc1_1.Pi_gate -> \bc1_1.Pi
+Changing input B of cell $flatten\bc1_1.$and$KSA/baseline/adder16_baseline.v:8$106_gate ($and): \bc1_1.GiPrev_gate -> \bc1_1.GiPrev
+Changing input A of cell $flatten\bc1_1.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc1_1.Gi_gold -> \bc1_1.Gi
+Changing input B of cell $flatten\bc1_1.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc1_1.e_gold -> \bc1_1.e
+Changing input A of cell $flatten\bc1_10.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc1_10.Pi_gold -> \bc1_10.Pi
+Changing input B of cell $flatten\bc1_10.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc1_10.PiPrev_gold -> \bc1_10.PiPrev
+Changing input A of cell $flatten\bc1_10.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc1_10.Pi_gold -> \bc1_10.Pi
+Changing input B of cell $flatten\bc1_10.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc1_10.GiPrev_gold -> \bc1_10.GiPrev
+Changing input A of cell $flatten\bc1_10.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc1_10.Gi_gold -> \bc1_10.Gi
+Changing input B of cell $flatten\bc1_10.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc1_10.e_gold -> \bc1_10.e
+Changing input A of cell $flatten\bc1_11.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc1_11.Pi_gold -> \bc1_11.Pi
+Changing input B of cell $flatten\bc1_11.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc1_10.Pi_gold -> \bc1_10.Pi
+Changing input A of cell $flatten\bc1_11.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc1_11.Pi_gold -> \bc1_11.Pi
+Changing input B of cell $flatten\bc1_11.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc1_10.Gi_gold -> \bc1_10.Gi
+Changing input A of cell $flatten\bc1_11.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc1_11.Gi_gold -> \bc1_11.Gi
+Changing input B of cell $flatten\bc1_11.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc1_11.e_gold -> \bc1_11.e
+Changing input A of cell $flatten\bc1_12.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc1_12.Pi_gold -> \bc1_12.Pi
+Changing input B of cell $flatten\bc1_12.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc1_11.Pi_gold -> \bc1_11.Pi
+Changing input A of cell $flatten\bc1_12.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc1_12.Pi_gold -> \bc1_12.Pi
+Changing input B of cell $flatten\bc1_12.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc1_11.Gi_gold -> \bc1_11.Gi
+Changing input A of cell $flatten\bc1_12.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc1_12.Gi_gold -> \bc1_12.Gi
+Changing input B of cell $flatten\bc1_12.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc1_12.e_gold -> \bc1_12.e
+Changing input A of cell $flatten\bc1_13.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc1_13.Pi_gold -> \bc1_13.Pi
+Changing input B of cell $flatten\bc1_13.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc1_12.Pi_gold -> \bc1_12.Pi
+Changing input A of cell $flatten\bc1_13.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc1_13.Pi_gold -> \bc1_13.Pi
+Changing input B of cell $flatten\bc1_13.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc1_12.Gi_gold -> \bc1_12.Gi
+Changing input A of cell $flatten\bc1_13.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc1_13.Gi_gold -> \bc1_13.Gi
+Changing input B of cell $flatten\bc1_13.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc1_13.e_gold -> \bc1_13.e
+Changing input A of cell $flatten\bc1_14.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc1_14.Pi_gold -> \bc1_14.Pi
+Changing input B of cell $flatten\bc1_14.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc1_13.Pi_gold -> \bc1_13.Pi
+Changing input A of cell $flatten\bc1_14.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc1_14.Pi_gold -> \bc1_14.Pi
+Changing input B of cell $flatten\bc1_14.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc1_13.Gi_gold -> \bc1_13.Gi
+Changing input A of cell $flatten\bc1_14.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc1_14.Gi_gold -> \bc1_14.Gi
+Changing input B of cell $flatten\bc1_14.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc1_14.e_gold -> \bc1_14.e
+Changing input A of cell $flatten\bc1_15.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc1_15.Pi_gold -> \bc1_15.Pi
+Changing input B of cell $flatten\bc1_15.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc1_14.Pi_gold -> \bc1_14.Pi
+Changing input A of cell $flatten\bc1_15.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc1_15.Pi_gold -> \bc1_15.Pi
+Changing input B of cell $flatten\bc1_15.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc1_14.Gi_gold -> \bc1_14.Gi
+Changing input A of cell $flatten\bc1_15.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc1_15.Gi_gold -> \bc1_15.Gi
+Changing input B of cell $flatten\bc1_15.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc1_15.e_gold -> \bc1_15.e
+Changing input A of cell $flatten\bc1_2.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc1_2.Pi_gold -> \bc1_2.Pi
+Changing input B of cell $flatten\bc1_2.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc1_1.Pi_gold -> \bc1_1.Pi
+Changing input A of cell $flatten\bc1_2.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc1_2.Pi_gold -> \bc1_2.Pi
+Changing input B of cell $flatten\bc1_2.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc1_1.Gi_gold -> \bc1_1.Gi
+Changing input A of cell $flatten\bc1_2.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc1_2.Gi_gold -> \bc1_2.Gi
+Changing input B of cell $flatten\bc1_2.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc1_2.e_gold -> \bc1_2.e
+Changing input A of cell $flatten\bc1_3.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc1_3.Pi_gold -> \bc1_3.Pi
+Changing input B of cell $flatten\bc1_3.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc1_2.Pi_gold -> \bc1_2.Pi
+Changing input A of cell $flatten\bc1_3.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc1_3.Pi_gold -> \bc1_3.Pi
+Changing input B of cell $flatten\bc1_3.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc1_2.Gi_gold -> \bc1_2.Gi
+Changing input A of cell $flatten\bc1_3.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc1_3.Gi_gold -> \bc1_3.Gi
+Changing input B of cell $flatten\bc1_3.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc1_3.e_gold -> \bc1_3.e
+Changing input A of cell $flatten\bc1_4.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc1_4.Pi_gold -> \bc1_4.Pi
+Changing input B of cell $flatten\bc1_4.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc1_3.Pi_gold -> \bc1_3.Pi
+Changing input A of cell $flatten\bc1_4.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc1_4.Pi_gold -> \bc1_4.Pi
+Changing input B of cell $flatten\bc1_4.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc1_3.Gi_gold -> \bc1_3.Gi
+Changing input A of cell $flatten\bc1_4.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc1_4.Gi_gold -> \bc1_4.Gi
+Changing input B of cell $flatten\bc1_4.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc1_4.e_gold -> \bc1_4.e
+Changing input A of cell $flatten\bc1_5.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc1_5.Pi_gold -> \bc1_5.Pi
+Changing input B of cell $flatten\bc1_5.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc1_4.Pi_gold -> \bc1_4.Pi
+Changing input A of cell $flatten\bc1_5.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc1_5.Pi_gold -> \bc1_5.Pi
+Changing input B of cell $flatten\bc1_5.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc1_4.Gi_gold -> \bc1_4.Gi
+Changing input A of cell $flatten\bc1_5.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc1_5.Gi_gold -> \bc1_5.Gi
+Changing input B of cell $flatten\bc1_5.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc1_5.e_gold -> \bc1_5.e
+Changing input A of cell $flatten\bc1_6.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc1_6.Pi_gold -> \bc1_6.Pi
+Changing input B of cell $flatten\bc1_6.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc1_5.Pi_gold -> \bc1_5.Pi
+Changing input A of cell $flatten\bc1_6.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc1_6.Pi_gold -> \bc1_6.Pi
+Changing input B of cell $flatten\bc1_6.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc1_5.Gi_gold -> \bc1_5.Gi
+Changing input A of cell $flatten\bc1_6.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc1_6.Gi_gold -> \bc1_6.Gi
+Changing input B of cell $flatten\bc1_6.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc1_6.e_gold -> \bc1_6.e
+Changing input A of cell $flatten\bc1_7.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc1_7.Pi_gold -> \bc1_7.Pi
+Changing input B of cell $flatten\bc1_7.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc1_6.Pi_gold -> \bc1_6.Pi
+Changing input A of cell $flatten\bc1_7.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc1_7.Pi_gold -> \bc1_7.Pi
+Changing input B of cell $flatten\bc1_7.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc1_6.Gi_gold -> \bc1_6.Gi
+Changing input A of cell $flatten\bc1_7.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc1_7.Gi_gold -> \bc1_7.Gi
+Changing input B of cell $flatten\bc1_7.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc1_7.e_gold -> \bc1_7.e
+Changing input A of cell $flatten\bc1_8.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc1_8.Pi_gold -> \bc1_8.Pi
+Changing input B of cell $flatten\bc1_8.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc1_7.Pi_gold -> \bc1_7.Pi
+Changing input A of cell $flatten\bc1_8.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc1_8.Pi_gold -> \bc1_8.Pi
+Changing input B of cell $flatten\bc1_8.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc1_7.Gi_gold -> \bc1_7.Gi
+Changing input A of cell $flatten\bc1_8.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc1_8.Gi_gold -> \bc1_8.Gi
+Changing input B of cell $flatten\bc1_8.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc1_8.e_gold -> \bc1_8.e
+Changing input A of cell $flatten\bc1_9.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc1_10.PiPrev_gold -> \bc1_10.PiPrev
+Changing input B of cell $flatten\bc1_9.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc1_8.Pi_gold -> \bc1_8.Pi
+Changing input A of cell $flatten\bc1_9.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc1_10.PiPrev_gold -> \bc1_10.PiPrev
+Changing input B of cell $flatten\bc1_9.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc1_8.Gi_gold -> \bc1_8.Gi
+Changing input A of cell $flatten\bc1_9.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc1_10.GiPrev_gold -> \bc1_10.GiPrev
+Changing input B of cell $flatten\bc1_9.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc1_9.e_gold -> \bc1_9.e
+Changing input A of cell $flatten\bc2_10.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc2_10.Pi_gold -> \bc2_10.Pi
+Changing input B of cell $flatten\bc2_10.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc2_10.PiPrev_gold -> \bc2_10.PiPrev
+Changing input A of cell $flatten\bc2_10.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc2_10.Pi_gold -> \bc2_10.Pi
+Changing input B of cell $flatten\bc2_10.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc2_10.GiPrev_gold -> \bc2_10.GiPrev
+Changing input A of cell $flatten\bc2_10.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc2_10.Gi_gold -> \bc2_10.Gi
+Changing input B of cell $flatten\bc2_10.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc2_10.e_gold -> \bc2_10.e
+Changing input A of cell $flatten\bc2_11.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc2_11.Pi_gold -> \bc2_11.Pi
+Changing input B of cell $flatten\bc2_11.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc2_11.PiPrev_gold -> \bc2_11.PiPrev
+Changing input A of cell $flatten\bc2_11.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc2_11.Pi_gold -> \bc2_11.Pi
+Changing input B of cell $flatten\bc2_11.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc2_11.GiPrev_gold -> \bc2_11.GiPrev
+Changing input A of cell $flatten\bc2_11.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc2_11.Gi_gold -> \bc2_11.Gi
+Changing input B of cell $flatten\bc2_11.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc2_11.e_gold -> \bc2_11.e
+Changing input A of cell $flatten\bc2_12.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc2_12.Pi_gold -> \bc2_12.Pi
+Changing input B of cell $flatten\bc2_12.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc2_10.Pi_gold -> \bc2_10.Pi
+Changing input A of cell $flatten\bc2_12.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc2_12.Pi_gold -> \bc2_12.Pi
+Changing input B of cell $flatten\bc2_12.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc2_10.Gi_gold -> \bc2_10.Gi
+Changing input A of cell $flatten\bc2_12.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc2_12.Gi_gold -> \bc2_12.Gi
+Changing input B of cell $flatten\bc2_12.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc2_12.e_gold -> \bc2_12.e
+Changing input A of cell $flatten\bc2_13.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc2_13.Pi_gold -> \bc2_13.Pi
+Changing input B of cell $flatten\bc2_13.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc2_11.Pi_gold -> \bc2_11.Pi
+Changing input A of cell $flatten\bc2_13.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc2_13.Pi_gold -> \bc2_13.Pi
+Changing input B of cell $flatten\bc2_13.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc2_11.Gi_gold -> \bc2_11.Gi
+Changing input A of cell $flatten\bc2_13.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc2_13.Gi_gold -> \bc2_13.Gi
+Changing input B of cell $flatten\bc2_13.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc2_13.e_gold -> \bc2_13.e
+Changing input A of cell $flatten\bc2_14.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc2_14.Pi_gold -> \bc2_14.Pi
+Changing input B of cell $flatten\bc2_14.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc2_12.Pi_gold -> \bc2_12.Pi
+Changing input A of cell $flatten\bc2_14.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc2_14.Pi_gold -> \bc2_14.Pi
+Changing input B of cell $flatten\bc2_14.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc2_12.Gi_gold -> \bc2_12.Gi
+Changing input A of cell $flatten\bc2_14.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc2_14.Gi_gold -> \bc2_14.Gi
+Changing input B of cell $flatten\bc2_14.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc2_14.e_gold -> \bc2_14.e
+Changing input A of cell $flatten\bc2_15.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc2_15.Pi_gold -> \bc2_15.Pi
+Changing input B of cell $flatten\bc2_15.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc2_13.Pi_gold -> \bc2_13.Pi
+Changing input A of cell $flatten\bc2_15.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc2_15.Pi_gold -> \bc2_15.Pi
+Changing input B of cell $flatten\bc2_15.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc2_13.Gi_gold -> \bc2_13.Gi
+Changing input A of cell $flatten\bc2_15.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc2_15.Gi_gold -> \bc2_15.Gi
+Changing input B of cell $flatten\bc2_15.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc2_15.e_gold -> \bc2_15.e
+Changing input A of cell $flatten\bc2_2.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc2_2.Pi_gold -> \bc2_2.Pi
+Changing input B of cell $flatten\bc2_2.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc1_1.GiPrev_gold -> \bc1_1.GiPrev
+Changing input A of cell $flatten\bc2_2.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc2_2.Gi_gold -> \bc2_2.Gi
+Changing input B of cell $flatten\bc2_2.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc2_2.e_gold -> \bc2_2.e
+Changing input A of cell $flatten\bc2_3.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc2_3.Pi_gold -> \bc2_3.Pi
+Changing input B of cell $flatten\bc2_3.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc2_3.GiPrev_gold -> \bc2_3.GiPrev
+Changing input A of cell $flatten\bc2_3.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc2_3.Gi_gold -> \bc2_3.Gi
+Changing input B of cell $flatten\bc2_3.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc2_3.e_gold -> \bc2_3.e
+Changing input A of cell $flatten\bc2_4.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc2_4.Pi_gold -> \bc2_4.Pi
+Changing input B of cell $flatten\bc2_4.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc2_2.Pi_gold -> \bc2_2.Pi
+Changing input A of cell $flatten\bc2_4.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc2_4.Pi_gold -> \bc2_4.Pi
+Changing input B of cell $flatten\bc2_4.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc2_2.Gi_gold -> \bc2_2.Gi
+Changing input A of cell $flatten\bc2_4.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc2_4.Gi_gold -> \bc2_4.Gi
+Changing input B of cell $flatten\bc2_4.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc2_4.e_gold -> \bc2_4.e
+Changing input A of cell $flatten\bc2_5.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc2_5.Pi_gold -> \bc2_5.Pi
+Changing input B of cell $flatten\bc2_5.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc2_3.Pi_gold -> \bc2_3.Pi
+Changing input A of cell $flatten\bc2_5.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc2_5.Pi_gold -> \bc2_5.Pi
+Changing input B of cell $flatten\bc2_5.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc2_3.Gi_gold -> \bc2_3.Gi
+Changing input A of cell $flatten\bc2_5.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc2_5.Gi_gold -> \bc2_5.Gi
+Changing input B of cell $flatten\bc2_5.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc2_5.e_gold -> \bc2_5.e
+Changing input A of cell $flatten\bc2_6.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc2_6.Pi_gold -> \bc2_6.Pi
+Changing input B of cell $flatten\bc2_6.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc2_4.Pi_gold -> \bc2_4.Pi
+Changing input A of cell $flatten\bc2_6.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc2_6.Pi_gold -> \bc2_6.Pi
+Changing input B of cell $flatten\bc2_6.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc2_4.Gi_gold -> \bc2_4.Gi
+Changing input A of cell $flatten\bc2_6.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc2_6.Gi_gold -> \bc2_6.Gi
+Changing input B of cell $flatten\bc2_6.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc2_6.e_gold -> \bc2_6.e
+Changing input A of cell $flatten\bc2_7.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc2_7.Pi_gold -> \bc2_7.Pi
+Changing input B of cell $flatten\bc2_7.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc2_5.Pi_gold -> \bc2_5.Pi
+Changing input A of cell $flatten\bc2_7.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc2_7.Pi_gold -> \bc2_7.Pi
+Changing input B of cell $flatten\bc2_7.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc2_5.Gi_gold -> \bc2_5.Gi
+Changing input A of cell $flatten\bc2_7.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc2_7.Gi_gold -> \bc2_7.Gi
+Changing input B of cell $flatten\bc2_7.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc2_7.e_gold -> \bc2_7.e
+Changing input A of cell $flatten\bc2_8.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc2_10.PiPrev_gold -> \bc2_10.PiPrev
+Changing input B of cell $flatten\bc2_8.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc2_6.Pi_gold -> \bc2_6.Pi
+Changing input A of cell $flatten\bc2_8.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc2_10.PiPrev_gold -> \bc2_10.PiPrev
+Changing input B of cell $flatten\bc2_8.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc2_6.Gi_gold -> \bc2_6.Gi
+Changing input A of cell $flatten\bc2_8.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc2_10.GiPrev_gold -> \bc2_10.GiPrev
+Changing input B of cell $flatten\bc2_8.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc2_8.e_gold -> \bc2_8.e
+Changing input A of cell $flatten\bc2_9.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc2_11.PiPrev_gold -> \bc2_11.PiPrev
+Changing input B of cell $flatten\bc2_9.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc2_7.Pi_gold -> \bc2_7.Pi
+Changing input A of cell $flatten\bc2_9.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc2_11.PiPrev_gold -> \bc2_11.PiPrev
+Changing input B of cell $flatten\bc2_9.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc2_7.Gi_gold -> \bc2_7.Gi
+Changing input A of cell $flatten\bc2_9.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc2_11.GiPrev_gold -> \bc2_11.GiPrev
+Changing input B of cell $flatten\bc2_9.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc2_9.e_gold -> \bc2_9.e
+Changing input A of cell $flatten\bc3_10.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc3_10.Pi_gold -> \bc3_10.Pi
+Changing input B of cell $flatten\bc3_10.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc3_10.PiPrev_gold -> \bc3_10.PiPrev
+Changing input A of cell $flatten\bc3_10.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc3_10.Pi_gold -> \bc3_10.Pi
+Changing input B of cell $flatten\bc3_10.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc3_10.GiPrev_gold -> \bc3_10.GiPrev
+Changing input A of cell $flatten\bc3_10.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc3_10.Gi_gold -> \bc3_10.Gi
+Changing input B of cell $flatten\bc3_10.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc3_10.e_gold -> \bc3_10.e
+Changing input A of cell $flatten\bc3_11.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc3_11.Pi_gold -> \bc3_11.Pi
+Changing input B of cell $flatten\bc3_11.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc3_11.PiPrev_gold -> \bc3_11.PiPrev
+Changing input A of cell $flatten\bc3_11.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc3_11.Pi_gold -> \bc3_11.Pi
+Changing input B of cell $flatten\bc3_11.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc3_11.GiPrev_gold -> \bc3_11.GiPrev
+Changing input A of cell $flatten\bc3_11.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc3_11.Gi_gold -> \bc3_11.Gi
+Changing input B of cell $flatten\bc3_11.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc3_11.e_gold -> \bc3_11.e
+Changing input A of cell $flatten\bc3_12.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc3_12.Pi_gold -> \bc3_12.Pi
+Changing input B of cell $flatten\bc3_12.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc3_12.PiPrev_gold -> \bc3_12.PiPrev
+Changing input A of cell $flatten\bc3_12.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc3_12.Pi_gold -> \bc3_12.Pi
+Changing input B of cell $flatten\bc3_12.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc3_12.GiPrev_gold -> \bc3_12.GiPrev
+Changing input A of cell $flatten\bc3_12.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc3_12.Gi_gold -> \bc3_12.Gi
+Changing input B of cell $flatten\bc3_12.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc3_12.e_gold -> \bc3_12.e
+Changing input A of cell $flatten\bc3_13.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc3_13.Pi_gold -> \bc3_13.Pi
+Changing input B of cell $flatten\bc3_13.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc3_13.PiPrev_gold -> \bc3_13.PiPrev
+Changing input A of cell $flatten\bc3_13.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc3_13.Pi_gold -> \bc3_13.Pi
+Changing input B of cell $flatten\bc3_13.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc3_13.GiPrev_gold -> \bc3_13.GiPrev
+Changing input A of cell $flatten\bc3_13.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc3_13.Gi_gold -> \bc3_13.Gi
+Changing input B of cell $flatten\bc3_13.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc3_13.e_gold -> \bc3_13.e
+Changing input A of cell $flatten\bc3_14.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc3_14.Pi_gold -> \bc3_14.Pi
+Changing input B of cell $flatten\bc3_14.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc3_10.Pi_gold -> \bc3_10.Pi
+Changing input A of cell $flatten\bc3_14.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc3_14.Pi_gold -> \bc3_14.Pi
+Changing input B of cell $flatten\bc3_14.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc3_10.Gi_gold -> \bc3_10.Gi
+Changing input A of cell $flatten\bc3_14.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc3_14.Gi_gold -> \bc3_14.Gi
+Changing input B of cell $flatten\bc3_14.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc3_14.e_gold -> \bc3_14.e
+Changing input A of cell $flatten\bc3_15.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc3_15.Pi_gold -> \bc3_15.Pi
+Changing input B of cell $flatten\bc3_15.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc3_11.Pi_gold -> \bc3_11.Pi
+Changing input A of cell $flatten\bc3_15.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc3_15.Pi_gold -> \bc3_15.Pi
+Changing input B of cell $flatten\bc3_15.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc3_11.Gi_gold -> \bc3_11.Gi
+Changing input A of cell $flatten\bc3_15.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc3_15.Gi_gold -> \bc3_15.Gi
+Changing input B of cell $flatten\bc3_15.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc3_15.e_gold -> \bc3_15.e
+Changing input A of cell $flatten\bc3_4.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc3_4.Pi_gold -> \bc3_4.Pi
+Changing input B of cell $flatten\bc3_4.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc1_1.GiPrev_gold -> \bc1_1.GiPrev
+Changing input A of cell $flatten\bc3_4.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc3_4.Gi_gold -> \bc3_4.Gi
+Changing input B of cell $flatten\bc3_4.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc3_4.e_gold -> \bc3_4.e
+Changing input A of cell $flatten\bc3_5.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc3_5.Pi_gold -> \bc3_5.Pi
+Changing input B of cell $flatten\bc3_5.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc2_3.GiPrev_gold -> \bc2_3.GiPrev
+Changing input A of cell $flatten\bc3_5.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc3_5.Gi_gold -> \bc3_5.Gi
+Changing input B of cell $flatten\bc3_5.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc3_5.e_gold -> \bc3_5.e
+Changing input A of cell $flatten\bc3_6.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc3_10.PiPrev_gold -> \bc3_10.PiPrev
+Changing input B of cell $flatten\bc3_6.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc3_6.GiPrev_gold -> \bc3_6.GiPrev
+Changing input A of cell $flatten\bc3_6.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc3_10.GiPrev_gold -> \bc3_10.GiPrev
+Changing input B of cell $flatten\bc3_6.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc3_6.e_gold -> \bc3_6.e
+Changing input A of cell $flatten\bc3_7.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc3_11.PiPrev_gold -> \bc3_11.PiPrev
+Changing input B of cell $flatten\bc3_7.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc3_7.GiPrev_gold -> \bc3_7.GiPrev
+Changing input A of cell $flatten\bc3_7.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc3_11.GiPrev_gold -> \bc3_11.GiPrev
+Changing input B of cell $flatten\bc3_7.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc3_7.e_gold -> \bc3_7.e
+Changing input A of cell $flatten\bc3_8.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc3_12.PiPrev_gold -> \bc3_12.PiPrev
+Changing input B of cell $flatten\bc3_8.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc3_4.Pi_gold -> \bc3_4.Pi
+Changing input A of cell $flatten\bc3_8.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc3_12.PiPrev_gold -> \bc3_12.PiPrev
+Changing input B of cell $flatten\bc3_8.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc3_4.Gi_gold -> \bc3_4.Gi
+Changing input A of cell $flatten\bc3_8.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc3_12.GiPrev_gold -> \bc3_12.GiPrev
+Changing input B of cell $flatten\bc3_8.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc3_8.e_gold -> \bc3_8.e
+Changing input A of cell $flatten\bc3_9.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc3_13.PiPrev_gold -> \bc3_13.PiPrev
+Changing input B of cell $flatten\bc3_9.$and$KSA/baseline/adder16_baseline.v:10$5_gold ($and): \bc3_5.Pi_gold -> \bc3_5.Pi
+Changing input A of cell $flatten\bc3_9.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc3_13.PiPrev_gold -> \bc3_13.PiPrev
+Changing input B of cell $flatten\bc3_9.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc3_5.Gi_gold -> \bc3_5.Gi
+Changing input A of cell $flatten\bc3_9.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc3_13.GiPrev_gold -> \bc3_13.GiPrev
+Changing input B of cell $flatten\bc3_9.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc3_9.e_gold -> \bc3_9.e
+Changing input A of cell $flatten\bc4_10.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc4_10.Pi_gold -> \bc4_10.Pi
+Changing input B of cell $flatten\bc4_10.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc3_6.GiPrev_gold -> \bc3_6.GiPrev
+Changing input A of cell $flatten\bc4_10.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc4_10.Gi_gold -> \bc4_10.Gi
+Changing input B of cell $flatten\bc4_10.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc4_10.e_gold -> \bc4_10.e
+Changing input A of cell $flatten\bc4_11.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc4_11.Pi_gold -> \bc4_11.Pi
+Changing input B of cell $flatten\bc4_11.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc3_7.GiPrev_gold -> \bc3_7.GiPrev
+Changing input A of cell $flatten\bc4_11.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc4_11.Gi_gold -> \bc4_11.Gi
+Changing input B of cell $flatten\bc4_11.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc4_11.e_gold -> \bc4_11.e
+Changing input A of cell $flatten\bc4_12.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc4_12.Pi_gold -> \bc4_12.Pi
+Changing input B of cell $flatten\bc4_12.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc4_12.GiPrev_gold -> \bc4_12.GiPrev
+Changing input A of cell $flatten\bc4_12.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc4_12.Gi_gold -> \bc4_12.Gi
+Changing input B of cell $flatten\bc4_12.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc4_12.e_gold -> \bc4_12.e
+Changing input A of cell $flatten\bc4_13.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc4_13.Pi_gold -> \bc4_13.Pi
+Changing input B of cell $flatten\bc4_13.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc4_13.GiPrev_gold -> \bc4_13.GiPrev
+Changing input A of cell $flatten\bc4_13.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc4_13.Gi_gold -> \bc4_13.Gi
+Changing input B of cell $flatten\bc4_13.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc4_13.e_gold -> \bc4_13.e
+Changing input A of cell $flatten\bc4_14.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc4_14.Pi_gold -> \bc4_14.Pi
+Changing input B of cell $flatten\bc4_14.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc4_14.GiPrev_gold -> \bc4_14.GiPrev
+Changing input A of cell $flatten\bc4_14.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc4_14.Gi_gold -> \bc4_14.Gi
+Changing input B of cell $flatten\bc4_14.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc4_14.e_gold -> \bc4_14.e
+Changing input A of cell $flatten\bc4_15.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc4_15.Pi_gold -> \bc4_15.Pi
+Changing input B of cell $flatten\bc4_15.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc4_15.GiPrev_gold -> \bc4_15.GiPrev
+Changing input A of cell $flatten\bc4_15.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc4_15.Gi_gold -> \bc4_15.Gi
+Changing input B of cell $flatten\bc4_15.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc4_15.e_gold -> \bc4_15.e
+Changing input A of cell $flatten\bc4_8.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc4_8.Pi_gold -> \bc4_8.Pi
+Changing input B of cell $flatten\bc4_8.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc1_1.GiPrev_gold -> \bc1_1.GiPrev
+Changing input A of cell $flatten\bc4_8.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc4_8.Gi_gold -> \bc4_8.Gi
+Changing input B of cell $flatten\bc4_8.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc4_8.e_gold -> \bc4_8.e
+Changing input A of cell $flatten\bc4_9.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc4_9.Pi_gold -> \bc4_9.Pi
+Changing input B of cell $flatten\bc4_9.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc2_3.GiPrev_gold -> \bc2_3.GiPrev
+Changing input A of cell $flatten\bc4_9.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc4_9.Gi_gold -> \bc4_9.Gi
+Changing input B of cell $flatten\bc4_9.$or$KSA/baseline/adder16_baseline.v:9$4_gold ($or): \bc4_9.e_gold -> \bc4_9.e
+Changing input A of cell $flatten\tr1.$xor$KSA/baseline/adder16_baseline.v:18$6_gold ($xor): \bc1_1.Pi_gold -> \bc1_1.Pi
+Changing input B of cell $flatten\tr1.$xor$KSA/baseline/adder16_baseline.v:18$6_gold ($xor): \bc1_1.GiPrev_gold -> \bc1_1.GiPrev
+Changing input A of cell $flatten\tr10.$xor$KSA/baseline/adder16_baseline.v:18$6_gold ($xor): \bc1_10.Pi_gold -> \bc1_10.Pi
+Changing input B of cell $flatten\tr10.$xor$KSA/baseline/adder16_baseline.v:18$6_gold ($xor): \tr10.CiPrev_gold -> \tr10.CiPrev
+Changing input A of cell $flatten\tr11.$xor$KSA/baseline/adder16_baseline.v:18$6_gold ($xor): \bc1_11.Pi_gold -> \bc1_11.Pi
+Changing input B of cell $flatten\tr11.$xor$KSA/baseline/adder16_baseline.v:18$6_gold ($xor): \tr11.CiPrev_gold -> \tr11.CiPrev
+Changing input A of cell $flatten\tr12.$xor$KSA/baseline/adder16_baseline.v:18$6_gold ($xor): \bc1_12.Pi_gold -> \bc1_12.Pi
+Changing input B of cell $flatten\tr12.$xor$KSA/baseline/adder16_baseline.v:18$6_gold ($xor): \tr12.CiPrev_gold -> \tr12.CiPrev
+Changing input A of cell $flatten\tr13.$xor$KSA/baseline/adder16_baseline.v:18$6_gold ($xor): \bc1_13.Pi_gold -> \bc1_13.Pi
+Changing input B of cell $flatten\tr13.$xor$KSA/baseline/adder16_baseline.v:18$6_gold ($xor): \tr13.CiPrev_gold -> \tr13.CiPrev
+Changing input A of cell $flatten\tr14.$xor$KSA/baseline/adder16_baseline.v:18$6_gold ($xor): \bc1_14.Pi_gold -> \bc1_14.Pi
+Changing input B of cell $flatten\tr14.$xor$KSA/baseline/adder16_baseline.v:18$6_gold ($xor): \tr14.CiPrev_gold -> \tr14.CiPrev
+Changing input A of cell $flatten\tr15.$xor$KSA/baseline/adder16_baseline.v:18$6_gold ($xor): \bc1_15.Pi_gold -> \bc1_15.Pi
+Changing input B of cell $flatten\tr15.$xor$KSA/baseline/adder16_baseline.v:18$6_gold ($xor): \tr15.CiPrev_gold -> \tr15.CiPrev
+Changing input A of cell $flatten\tr2.$xor$KSA/baseline/adder16_baseline.v:18$6_gold ($xor): \bc1_2.Pi_gold -> \bc1_2.Pi
+Changing input B of cell $flatten\tr2.$xor$KSA/baseline/adder16_baseline.v:18$6_gold ($xor): \bc2_3.GiPrev_gold -> \bc2_3.GiPrev
+Changing input A of cell $flatten\tr3.$xor$KSA/baseline/adder16_baseline.v:18$6_gold ($xor): \bc1_3.Pi_gold -> \bc1_3.Pi
+Changing input B of cell $flatten\tr3.$xor$KSA/baseline/adder16_baseline.v:18$6_gold ($xor): \bc3_6.GiPrev_gold -> \bc3_6.GiPrev
+Changing input A of cell $flatten\tr4.$xor$KSA/baseline/adder16_baseline.v:18$6_gold ($xor): \bc1_4.Pi_gold -> \bc1_4.Pi
+Changing input B of cell $flatten\tr4.$xor$KSA/baseline/adder16_baseline.v:18$6_gold ($xor): \bc3_7.GiPrev_gold -> \bc3_7.GiPrev
+Changing input A of cell $flatten\tr5.$xor$KSA/baseline/adder16_baseline.v:18$6_gold ($xor): \bc1_5.Pi_gold -> \bc1_5.Pi
+Changing input B of cell $flatten\tr5.$xor$KSA/baseline/adder16_baseline.v:18$6_gold ($xor): \bc4_12.GiPrev_gold -> \bc4_12.GiPrev
+Changing input A of cell $flatten\tr6.$xor$KSA/baseline/adder16_baseline.v:18$6_gold ($xor): \bc1_6.Pi_gold -> \bc1_6.Pi
+Changing input B of cell $flatten\tr6.$xor$KSA/baseline/adder16_baseline.v:18$6_gold ($xor): \bc4_13.GiPrev_gold -> \bc4_13.GiPrev
+Changing input A of cell $flatten\tr7.$xor$KSA/baseline/adder16_baseline.v:18$6_gold ($xor): \bc1_7.Pi_gold -> \bc1_7.Pi
+Changing input B of cell $flatten\tr7.$xor$KSA/baseline/adder16_baseline.v:18$6_gold ($xor): \bc4_14.GiPrev_gold -> \bc4_14.GiPrev
+Changing input A of cell $flatten\tr8.$xor$KSA/baseline/adder16_baseline.v:18$6_gold ($xor): \bc1_8.Pi_gold -> \bc1_8.Pi
+Changing input B of cell $flatten\tr8.$xor$KSA/baseline/adder16_baseline.v:18$6_gold ($xor): \bc4_15.GiPrev_gold -> \bc4_15.GiPrev
+Changing input A of cell $flatten\tr9.$xor$KSA/baseline/adder16_baseline.v:18$6_gold ($xor): \bc1_10.PiPrev_gold -> \bc1_10.PiPrev
+Changing input B of cell $flatten\tr9.$xor$KSA/baseline/adder16_baseline.v:18$6_gold ($xor): \tr9.CiPrev_gold -> \tr9.CiPrev
+Changing input A of cell $flatten\bc1_1.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc1_1.Pi_gold -> \bc1_1.Pi
+Changing input B of cell $flatten\bc1_1.$and$KSA/baseline/adder16_baseline.v:8$3_gold ($and): \bc1_1.GiPrev_gold -> \bc1_1.GiPrev
+Presumably equivalent cells: bc1_1_gold bc1_1_gate ($scopeinfo) -> bc1_1
+Presumably equivalent cells: bc1_10_gold bc1_10_gate ($scopeinfo) -> bc1_10
+Presumably equivalent cells: bc1_11_gold bc1_11_gate ($scopeinfo) -> bc1_11
+Presumably equivalent cells: bc1_12_gold bc1_12_gate ($scopeinfo) -> bc1_12
+Presumably equivalent cells: bc1_13_gold bc1_13_gate ($scopeinfo) -> bc1_13
+Presumably equivalent cells: bc1_14_gold bc1_14_gate ($scopeinfo) -> bc1_14
+Presumably equivalent cells: bc1_15_gold bc1_15_gate ($scopeinfo) -> bc1_15
+Presumably equivalent cells: bc1_2_gold bc1_2_gate ($scopeinfo) -> bc1_2
+Presumably equivalent cells: bc1_3_gold bc1_3_gate ($scopeinfo) -> bc1_3
+Presumably equivalent cells: bc1_4_gold bc1_4_gate ($scopeinfo) -> bc1_4
+Presumably equivalent cells: bc1_5_gold bc1_5_gate ($scopeinfo) -> bc1_5
+Presumably equivalent cells: bc1_6_gold bc1_6_gate ($scopeinfo) -> bc1_6
+Presumably equivalent cells: bc1_7_gold bc1_7_gate ($scopeinfo) -> bc1_7
+Presumably equivalent cells: bc1_8_gold bc1_8_gate ($scopeinfo) -> bc1_8
+Presumably equivalent cells: bc1_9_gold bc1_9_gate ($scopeinfo) -> bc1_9
+Presumably equivalent cells: bc2_10_gold bc2_10_gate ($scopeinfo) -> bc2_10
+Presumably equivalent cells: bc2_11_gold bc2_11_gate ($scopeinfo) -> bc2_11
+Presumably equivalent cells: bc2_12_gold bc2_12_gate ($scopeinfo) -> bc2_12
+Presumably equivalent cells: bc2_13_gold bc2_13_gate ($scopeinfo) -> bc2_13
+Presumably equivalent cells: bc2_14_gold bc2_14_gate ($scopeinfo) -> bc2_14
+Presumably equivalent cells: bc2_15_gold bc2_15_gate ($scopeinfo) -> bc2_15
+Presumably equivalent cells: bc2_2_gold bc2_2_gate ($scopeinfo) -> bc2_2
+Presumably equivalent cells: bc2_3_gold bc2_3_gate ($scopeinfo) -> bc2_3
+Presumably equivalent cells: bc2_4_gold bc2_4_gate ($scopeinfo) -> bc2_4
+Presumably equivalent cells: bc2_5_gold bc2_5_gate ($scopeinfo) -> bc2_5
+Presumably equivalent cells: bc2_6_gold bc2_6_gate ($scopeinfo) -> bc2_6
+Presumably equivalent cells: bc2_7_gold bc2_7_gate ($scopeinfo) -> bc2_7
+Presumably equivalent cells: bc2_8_gold bc2_8_gate ($scopeinfo) -> bc2_8
+Presumably equivalent cells: bc2_9_gold bc2_9_gate ($scopeinfo) -> bc2_9
+Presumably equivalent cells: bc3_10_gold bc3_10_gate ($scopeinfo) -> bc3_10
+Presumably equivalent cells: bc3_11_gold bc3_11_gate ($scopeinfo) -> bc3_11
+Presumably equivalent cells: bc3_12_gold bc3_12_gate ($scopeinfo) -> bc3_12
+Presumably equivalent cells: bc3_13_gold bc3_13_gate ($scopeinfo) -> bc3_13
+Presumably equivalent cells: bc3_14_gold bc3_14_gate ($scopeinfo) -> bc3_14
+Presumably equivalent cells: bc3_15_gold bc3_15_gate ($scopeinfo) -> bc3_15
+Presumably equivalent cells: bc3_4_gold bc3_4_gate ($scopeinfo) -> bc3_4
+Presumably equivalent cells: bc3_5_gold bc3_5_gate ($scopeinfo) -> bc3_5
+Presumably equivalent cells: bc3_6_gold bc3_6_gate ($scopeinfo) -> bc3_6
+Presumably equivalent cells: bc3_7_gold bc3_7_gate ($scopeinfo) -> bc3_7
+Presumably equivalent cells: bc3_8_gold bc3_8_gate ($scopeinfo) -> bc3_8
+Presumably equivalent cells: bc3_9_gold bc3_9_gate ($scopeinfo) -> bc3_9
+Presumably equivalent cells: bc4_10_gold bc4_10_gate ($scopeinfo) -> bc4_10
+Presumably equivalent cells: bc4_11_gold bc4_11_gate ($scopeinfo) -> bc4_11
+Presumably equivalent cells: bc4_12_gold bc4_12_gate ($scopeinfo) -> bc4_12
+Presumably equivalent cells: bc4_13_gold bc4_13_gate ($scopeinfo) -> bc4_13
+Presumably equivalent cells: bc4_14_gold bc4_14_gate ($scopeinfo) -> bc4_14
+Presumably equivalent cells: bc4_15_gold bc4_15_gate ($scopeinfo) -> bc4_15
+Presumably equivalent cells: bc4_8_gold bc4_8_gate ($scopeinfo) -> bc4_8
+Presumably equivalent cells: bc4_9_gold bc4_9_gate ($scopeinfo) -> bc4_9
+Presumably equivalent cells: sc0_gold sc0_gate ($scopeinfo) -> sc0
+Presumably equivalent cells: sc1_gold sc1_gate ($scopeinfo) -> sc1
+Presumably equivalent cells: sc10_gold sc10_gate ($scopeinfo) -> sc10
+Presumably equivalent cells: sc11_gold sc11_gate ($scopeinfo) -> sc11
+Presumably equivalent cells: sc12_gold sc12_gate ($scopeinfo) -> sc12
+Presumably equivalent cells: sc13_gold sc13_gate ($scopeinfo) -> sc13
+Presumably equivalent cells: sc14_gold sc14_gate ($scopeinfo) -> sc14
+Presumably equivalent cells: sc15_gold sc15_gate ($scopeinfo) -> sc15
+Presumably equivalent cells: sc2_gold sc2_gate ($scopeinfo) -> sc2
+Presumably equivalent cells: sc3_gold sc3_gate ($scopeinfo) -> sc3
+Presumably equivalent cells: sc4_gold sc4_gate ($scopeinfo) -> sc4
+Presumably equivalent cells: sc5_gold sc5_gate ($scopeinfo) -> sc5
+Presumably equivalent cells: sc6_gold sc6_gate ($scopeinfo) -> sc6
+Presumably equivalent cells: sc7_gold sc7_gate ($scopeinfo) -> sc7
+Presumably equivalent cells: sc8_gold sc8_gate ($scopeinfo) -> sc8
+Presumably equivalent cells: sc9_gold sc9_gate ($scopeinfo) -> sc9
+Presumably equivalent cells: sq0_gold sq0_gate ($scopeinfo) -> sq0
+Presumably equivalent cells: sq1_gold sq1_gate ($scopeinfo) -> sq1
+Presumably equivalent cells: sq10_gold sq10_gate ($scopeinfo) -> sq10
+Presumably equivalent cells: sq11_gold sq11_gate ($scopeinfo) -> sq11
+Presumably equivalent cells: sq12_gold sq12_gate ($scopeinfo) -> sq12
+Presumably equivalent cells: sq13_gold sq13_gate ($scopeinfo) -> sq13
+Presumably equivalent cells: sq14_gold sq14_gate ($scopeinfo) -> sq14
+Presumably equivalent cells: sq15_gold sq15_gate ($scopeinfo) -> sq15
+Presumably equivalent cells: sq2_gold sq2_gate ($scopeinfo) -> sq2
+Presumably equivalent cells: sq3_gold sq3_gate ($scopeinfo) -> sq3
+Presumably equivalent cells: sq4_gold sq4_gate ($scopeinfo) -> sq4
+Presumably equivalent cells: sq5_gold sq5_gate ($scopeinfo) -> sq5
+Presumably equivalent cells: sq6_gold sq6_gate ($scopeinfo) -> sq6
+Presumably equivalent cells: sq7_gold sq7_gate ($scopeinfo) -> sq7
+Presumably equivalent cells: sq8_gold sq8_gate ($scopeinfo) -> sq8
+Presumably equivalent cells: sq9_gold sq9_gate ($scopeinfo) -> sq9
+Presumably equivalent cells: tr0_gold tr0_gate ($scopeinfo) -> tr0
+Presumably equivalent cells: tr1_gold tr1_gate ($scopeinfo) -> tr1
+Presumably equivalent cells: tr10_gold tr10_gate ($scopeinfo) -> tr10
+Presumably equivalent cells: tr11_gold tr11_gate ($scopeinfo) -> tr11
+Presumably equivalent cells: tr12_gold tr12_gate ($scopeinfo) -> tr12
+Presumably equivalent cells: tr13_gold tr13_gate ($scopeinfo) -> tr13
+Presumably equivalent cells: tr14_gold tr14_gate ($scopeinfo) -> tr14
+Presumably equivalent cells: tr15_gold tr15_gate ($scopeinfo) -> tr15
+Presumably equivalent cells: tr2_gold tr2_gate ($scopeinfo) -> tr2
+Presumably equivalent cells: tr3_gold tr3_gate ($scopeinfo) -> tr3
+Presumably equivalent cells: tr4_gold tr4_gate ($scopeinfo) -> tr4
+Presumably equivalent cells: tr5_gold tr5_gate ($scopeinfo) -> tr5
+Presumably equivalent cells: tr6_gold tr6_gate ($scopeinfo) -> tr6
+Presumably equivalent cells: tr7_gold tr7_gate ($scopeinfo) -> tr7
+Presumably equivalent cells: tr8_gold tr8_gate ($scopeinfo) -> tr8
+Presumably equivalent cells: tr9_gold tr9_gate ($scopeinfo) -> tr9
+Setting undriven nets to undef: \p1 [0]
+Setting undriven nets to undef: \p2 [1:0]
+Setting undriven nets to undef: \p3 [3:0]
+Setting undriven nets to undef: \p1_gold [0]
+Setting undriven nets to undef: \p2_gold [1:0]
+Setting undriven nets to undef: \p3_gold [3:0]
+Setting undriven nets to undef: \p3_gate [3:0]
+Setting undriven nets to undef: \p2_gate [1:0]
+Setting undriven nets to undef: \p1_gate [0]
+
+6. Executing HIERARCHY pass (managing design hierarchy).
+
+6.1. Analyzing design hierarchy..
+Top module:  \equiv
+
+6.2. Analyzing design hierarchy..
+Top module:  \equiv
+Removing unused module `\gate'.
+Removing unused module `\gold'.
+Removed 2 unused modules.
+
+7. Executing EQUIV_SIMPLE pass.
+Found 610 unproven $equiv cells (474 groups) in equiv:
+ Grouping SAT models for \c:
+  Trying to prove $equiv for \c [0]:ezsat
+ success!
+  Trying to prove $equiv for \c [1]:ezsat
+ success!
+  Trying to prove $equiv for \c [2]:ezsat
+ success!
+  Trying to prove $equiv for \c [3]:ezsat
+ success!
+  Trying to prove $equiv for \c [4]:ezsat
+ success!
+  Trying to prove $equiv for \c [5]:ezsat
+ success!
+  Trying to prove $equiv for \c [6]:ezsat
+ success!
+  Trying to prove $equiv for \c [7]:ezsat
+ success!
+  Trying to prove $equiv for \c [8]:ezsat
+ success!
+  Trying to prove $equiv for \c [9]:ezsat
+ success!
+  Trying to prove $equiv for \c [10]:ezsat
+ success!
+  Trying to prove $equiv for \c [11]:ezsat
+ success!
+  Trying to prove $equiv for \c [12]:ezsat
+ success!
+  Trying to prove $equiv for \c [13]:ezsat
+ success!
+  Trying to prove $equiv for \c [14]:ezsat
+ success!
+  Trying to prove $equiv for \c [15]:ezsat
+ success!
+ Grouping SAT models for \sum:
+  Trying to prove $equiv for \sum [0]:ezsat
+ success!
+  Trying to prove $equiv for \sum [1]:ezsat
+ success!
+  Trying to prove $equiv for \sum [2]:ezsat
+ success!
+  Trying to prove $equiv for \sum [3]:ezsat
+ success!
+  Trying to prove $equiv for \sum [4]:ezsat
+ success!
+  Trying to prove $equiv for \sum [5]:ezsat
+ success!
+  Trying to prove $equiv for \sum [6]:ezsat
+ success!
+  Trying to prove $equiv for \sum [7]:ezsat
+ success!
+  Trying to prove $equiv for \sum [8]:ezsat
+ success!
+  Trying to prove $equiv for \sum [9]:ezsat
+ success!
+  Trying to prove $equiv for \sum [10]:ezsat
+ success!
+  Trying to prove $equiv for \sum [11]:ezsat
+ success!
+  Trying to prove $equiv for \sum [12]:ezsat
+ success!
+  Trying to prove $equiv for \sum [13]:ezsat
+ success!
+  Trying to prove $equiv for \sum [14]:ezsat
+ success!
+  Trying to prove $equiv for \sum [15]:ezsat
+ success!
+  Trying to prove $equiv for \cout:ezsat
+ success!
+  Trying to prove $equiv for \cin:ezsat
+ success!
+ Grouping SAT models for \g:
+  Trying to prove $equiv for \g [0]:ezsat
+ success!
+  Trying to prove $equiv for \g [1]:ezsat
+ success!
+  Trying to prove $equiv for \g [2]:ezsat
+ success!
+  Trying to prove $equiv for \g [3]:ezsat
+ success!
+  Trying to prove $equiv for \g [4]:ezsat
+ success!
+  Trying to prove $equiv for \g [5]:ezsat
+ success!
+  Trying to prove $equiv for \g [6]:ezsat
+ success!
+  Trying to prove $equiv for \g [7]:ezsat
+ success!
+  Trying to prove $equiv for \g [8]:ezsat
+ success!
+  Trying to prove $equiv for \g [9]:ezsat
+ success!
+  Trying to prove $equiv for \g [10]:ezsat
+ success!
+  Trying to prove $equiv for \g [11]:ezsat
+ success!
+  Trying to prove $equiv for \g [12]:ezsat
+ success!
+  Trying to prove $equiv for \g [13]:ezsat
+ success!
+  Trying to prove $equiv for \g [14]:ezsat
+ success!
+  Trying to prove $equiv for \g [15]:ezsat
+ success!
+ Grouping SAT models for \p:
+  Trying to prove $equiv for \p [0]:ezsat
+ success!
+  Trying to prove $equiv for \p [1]:ezsat
+ success!
+  Trying to prove $equiv for \p [2]:ezsat
+ success!
+  Trying to prove $equiv for \p [3]:ezsat
+ success!
+  Trying to prove $equiv for \p [4]:ezsat
+ success!
+  Trying to prove $equiv for \p [5]:ezsat
+ success!
+  Trying to prove $equiv for \p [6]:ezsat
+ success!
+  Trying to prove $equiv for \p [7]:ezsat
+ success!
+  Trying to prove $equiv for \p [8]:ezsat
+ success!
+  Trying to prove $equiv for \p [9]:ezsat
+ success!
+  Trying to prove $equiv for \p [10]:ezsat
+ success!
+  Trying to prove $equiv for \p [11]:ezsat
+ success!
+  Trying to prove $equiv for \p [12]:ezsat
+ success!
+  Trying to prove $equiv for \p [13]:ezsat
+ success!
+  Trying to prove $equiv for \p [14]:ezsat
+ success!
+  Trying to prove $equiv for \p [15]:ezsat
+ success!
+ Grouping SAT models for \g1:
+  Trying to prove $equiv for \g1 [0]:ezsat
+ success!
+  Trying to prove $equiv for \g1 [1]:ezsat
+ success!
+  Trying to prove $equiv for \g1 [2]:ezsat
+ success!
+  Trying to prove $equiv for \g1 [3]:ezsat
+ success!
+  Trying to prove $equiv for \g1 [4]:ezsat
+ success!
+  Trying to prove $equiv for \g1 [5]:ezsat
+ success!
+  Trying to prove $equiv for \g1 [6]:ezsat
+ success!
+  Trying to prove $equiv for \g1 [7]:ezsat
+ success!
+  Trying to prove $equiv for \g1 [8]:ezsat
+ success!
+  Trying to prove $equiv for \g1 [9]:ezsat
+ success!
+  Trying to prove $equiv for \g1 [10]:ezsat
+ success!
+  Trying to prove $equiv for \g1 [11]:ezsat
+ success!
+  Trying to prove $equiv for \g1 [12]:ezsat
+ success!
+  Trying to prove $equiv for \g1 [13]:ezsat
+ success!
+  Trying to prove $equiv for \g1 [14]:ezsat
+ success!
+ Grouping SAT models for \p1 [14:1]:
+  Trying to prove $equiv for \p1 [1]:ezsat
+ success!
+  Trying to prove $equiv for \p1 [2]:ezsat
+ success!
+  Trying to prove $equiv for \p1 [3]:ezsat
+ success!
+  Trying to prove $equiv for \p1 [4]:ezsat
+ success!
+  Trying to prove $equiv for \p1 [5]:ezsat
+ success!
+  Trying to prove $equiv for \p1 [6]:ezsat
+ success!
+  Trying to prove $equiv for \p1 [7]:ezsat
+ success!
+  Trying to prove $equiv for \p1 [8]:ezsat
+ success!
+  Trying to prove $equiv for \p1 [9]:ezsat
+ success!
+  Trying to prove $equiv for \p1 [10]:ezsat
+ success!
+  Trying to prove $equiv for \p1 [11]:ezsat
+ success!
+  Trying to prove $equiv for \p1 [12]:ezsat
+ success!
+  Trying to prove $equiv for \p1 [13]:ezsat
+ success!
+  Trying to prove $equiv for \p1 [14]:ezsat
+ success!
+ Grouping SAT models for \g2:
+  Trying to prove $equiv for \g2 [0]:ezsat
+ success!
+  Trying to prove $equiv for \g2 [1]:ezsat
+ success!
+  Trying to prove $equiv for \g2 [2]:ezsat
+ success!
+  Trying to prove $equiv for \g2 [3]:ezsat
+ success!
+  Trying to prove $equiv for \g2 [4]:ezsat
+ success!
+  Trying to prove $equiv for \g2 [5]:ezsat
+ success!
+  Trying to prove $equiv for \g2 [6]:ezsat
+ success!
+  Trying to prove $equiv for \g2 [7]:ezsat
+ success!
+  Trying to prove $equiv for \g2 [8]:ezsat
+ success!
+  Trying to prove $equiv for \g2 [9]:ezsat
+ success!
+  Trying to prove $equiv for \g2 [10]:ezsat
+ success!
+  Trying to prove $equiv for \g2 [11]:ezsat
+ success!
+  Trying to prove $equiv for \g2 [12]:ezsat
+ success!
+  Trying to prove $equiv for \g2 [13]:ezsat
+ success!
+ Grouping SAT models for \p2 [13:2]:
+  Trying to prove $equiv for \p2 [2]:ezsat
+ success!
+  Trying to prove $equiv for \p2 [3]:ezsat
+ success!
+  Trying to prove $equiv for \p2 [4]:ezsat
+ success!
+  Trying to prove $equiv for \p2 [5]:ezsat
+ success!
+  Trying to prove $equiv for \p2 [6]:ezsat
+ success!
+  Trying to prove $equiv for \p2 [7]:ezsat
+ success!
+  Trying to prove $equiv for \p2 [8]:ezsat
+ success!
+  Trying to prove $equiv for \p2 [9]:ezsat
+ success!
+  Trying to prove $equiv for \p2 [10]:ezsat
+ success!
+  Trying to prove $equiv for \p2 [11]:ezsat
+ success!
+  Trying to prove $equiv for \p2 [12]:ezsat
+ success!
+  Trying to prove $equiv for \p2 [13]:ezsat
+ success!
+ Grouping SAT models for \g3:
+  Trying to prove $equiv for \g3 [0]:ezsat
+ success!
+  Trying to prove $equiv for \g3 [1]:ezsat
+ success!
+  Trying to prove $equiv for \g3 [2]:ezsat
+ success!
+  Trying to prove $equiv for \g3 [3]:ezsat
+ success!
+  Trying to prove $equiv for \g3 [4]:ezsat
+ success!
+  Trying to prove $equiv for \g3 [5]:ezsat
+ success!
+  Trying to prove $equiv for \g3 [6]:ezsat
+ success!
+  Trying to prove $equiv for \g3 [7]:ezsat
+ success!
+  Trying to prove $equiv for \g3 [8]:ezsat
+ success!
+  Trying to prove $equiv for \g3 [9]:ezsat
+ success!
+  Trying to prove $equiv for \g3 [10]:ezsat
+ success!
+  Trying to prove $equiv for \g3 [11]:ezsat
+ success!
+ Grouping SAT models for \p3 [11:4]:
+  Trying to prove $equiv for \p3 [4]:ezsat
+ success!
+  Trying to prove $equiv for \p3 [5]:ezsat
+ success!
+  Trying to prove $equiv for \p3 [6]:ezsat
+ success!
+  Trying to prove $equiv for \p3 [7]:ezsat
+ success!
+  Trying to prove $equiv for \p3 [8]:ezsat
+ success!
+  Trying to prove $equiv for \p3 [9]:ezsat
+ success!
+  Trying to prove $equiv for \p3 [10]:ezsat
+ success!
+  Trying to prove $equiv for \p3 [11]:ezsat
+ success!
+ Grouping SAT models for \g4:
+  Trying to prove $equiv for \g4 [0]:ezsat
+ success!
+  Trying to prove $equiv for \g4 [1]:ezsat
+ success!
+  Trying to prove $equiv for \g4 [2]:ezsat
+ success!
+  Trying to prove $equiv for \g4 [3]:ezsat
+ success!
+  Trying to prove $equiv for \g4 [4]:ezsat
+ success!
+  Trying to prove $equiv for \g4 [5]:ezsat
+ success!
+  Trying to prove $equiv for \g4 [6]:ezsat
+ success!
+  Trying to prove $equiv for \g4 [7]:ezsat
+ success!
+  Trying to prove $equiv for \sq0.P:ezsat
+ success!
+  Trying to prove $equiv for \sq0.G:ezsat
+ success!
+  Trying to prove $equiv for \sq0.Bi:ezsat
+ success!
+  Trying to prove $equiv for \sq0.Ai:ezsat
+ success!
+  Trying to prove $equiv for \sq1.P:ezsat
+ success!
+  Trying to prove $equiv for \sq1.G:ezsat
+ success!
+  Trying to prove $equiv for \sq1.Bi:ezsat
+ success!
+  Trying to prove $equiv for \sq1.Ai:ezsat
+ success!
+  Trying to prove $equiv for \sq2.P:ezsat
+ success!
+  Trying to prove $equiv for \sq2.G:ezsat
+ success!
+  Trying to prove $equiv for \sq2.Bi:ezsat
+ success!
+  Trying to prove $equiv for \sq2.Ai:ezsat
+ success!
+  Trying to prove $equiv for \sq3.P:ezsat
+ success!
+  Trying to prove $equiv for \sq3.G:ezsat
+ success!
+  Trying to prove $equiv for \sq3.Bi:ezsat
+ success!
+  Trying to prove $equiv for \sq3.Ai:ezsat
+ success!
+  Trying to prove $equiv for \sq4.P:ezsat
+ success!
+  Trying to prove $equiv for \sq4.G:ezsat
+ success!
+  Trying to prove $equiv for \sq4.Bi:ezsat
+ success!
+  Trying to prove $equiv for \sq4.Ai:ezsat
+ success!
+  Trying to prove $equiv for \sq5.P:ezsat
+ success!
+  Trying to prove $equiv for \sq5.G:ezsat
+ success!
+  Trying to prove $equiv for \sq5.Bi:ezsat
+ success!
+  Trying to prove $equiv for \sq5.Ai:ezsat
+ success!
+  Trying to prove $equiv for \sq6.P:ezsat
+ success!
+  Trying to prove $equiv for \sq6.G:ezsat
+ success!
+  Trying to prove $equiv for \sq6.Bi:ezsat
+ success!
+  Trying to prove $equiv for \sq6.Ai:ezsat
+ success!
+  Trying to prove $equiv for \sq7.P:ezsat
+ success!
+  Trying to prove $equiv for \sq7.G:ezsat
+ success!
+  Trying to prove $equiv for \sq7.Bi:ezsat
+ success!
+  Trying to prove $equiv for \sq7.Ai:ezsat
+ success!
+  Trying to prove $equiv for \sq8.P:ezsat
+ success!
+  Trying to prove $equiv for \sq8.G:ezsat
+ success!
+  Trying to prove $equiv for \sq8.Bi:ezsat
+ success!
+  Trying to prove $equiv for \sq8.Ai:ezsat
+ success!
+  Trying to prove $equiv for \sq9.P:ezsat
+ success!
+  Trying to prove $equiv for \sq9.G:ezsat
+ success!
+  Trying to prove $equiv for \sq9.Bi:ezsat
+ success!
+  Trying to prove $equiv for \sq9.Ai:ezsat
+ success!
+  Trying to prove $equiv for \sq10.P:ezsat
+ success!
+  Trying to prove $equiv for \sq10.G:ezsat
+ success!
+  Trying to prove $equiv for \sq10.Bi:ezsat
+ success!
+  Trying to prove $equiv for \sq10.Ai:ezsat
+ success!
+  Trying to prove $equiv for \sq11.P:ezsat
+ success!
+  Trying to prove $equiv for \sq11.G:ezsat
+ success!
+  Trying to prove $equiv for \sq11.Bi:ezsat
+ success!
+  Trying to prove $equiv for \sq11.Ai:ezsat
+ success!
+  Trying to prove $equiv for \sq12.P:ezsat
+ success!
+  Trying to prove $equiv for \sq12.G:ezsat
+ success!
+  Trying to prove $equiv for \sq12.Bi:ezsat
+ success!
+  Trying to prove $equiv for \sq12.Ai:ezsat
+ success!
+  Trying to prove $equiv for \sq13.P:ezsat
+ success!
+  Trying to prove $equiv for \sq13.G:ezsat
+ success!
+  Trying to prove $equiv for \sq13.Bi:ezsat
+ success!
+  Trying to prove $equiv for \sq13.Ai:ezsat
+ success!
+  Trying to prove $equiv for \sq14.P:ezsat
+ success!
+  Trying to prove $equiv for \sq14.G:ezsat
+ success!
+  Trying to prove $equiv for \sq14.Bi:ezsat
+ success!
+  Trying to prove $equiv for \sq14.Ai:ezsat
+ success!
+  Trying to prove $equiv for \sq15.P:ezsat
+ success!
+  Trying to prove $equiv for \sq15.G:ezsat
+ success!
+  Trying to prove $equiv for \sq15.Bi:ezsat
+ success!
+  Trying to prove $equiv for \sq15.Ai:ezsat
+ success!
+  Trying to prove $equiv for \bc1_1.e:ezsat
+ success!
+  Trying to prove $equiv for \bc1_1.G:ezsat
+ success!
+  Trying to prove $equiv for \bc1_1.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc1_1.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc1_1.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc1_1.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc1_2.e:ezsat
+ success!
+  Trying to prove $equiv for \bc1_2.P:ezsat
+ success!
+  Trying to prove $equiv for \bc1_2.G:ezsat
+ success!
+  Trying to prove $equiv for \bc1_2.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc1_2.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc1_2.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc1_2.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc1_3.e:ezsat
+ success!
+  Trying to prove $equiv for \bc1_3.P:ezsat
+ success!
+  Trying to prove $equiv for \bc1_3.G:ezsat
+ success!
+  Trying to prove $equiv for \bc1_3.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc1_3.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc1_3.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc1_3.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc1_4.e:ezsat
+ success!
+  Trying to prove $equiv for \bc1_4.P:ezsat
+ success!
+  Trying to prove $equiv for \bc1_4.G:ezsat
+ success!
+  Trying to prove $equiv for \bc1_4.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc1_4.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc1_4.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc1_4.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc1_5.e:ezsat
+ success!
+  Trying to prove $equiv for \bc1_5.P:ezsat
+ success!
+  Trying to prove $equiv for \bc1_5.G:ezsat
+ success!
+  Trying to prove $equiv for \bc1_5.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc1_5.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc1_5.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc1_5.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc1_6.e:ezsat
+ success!
+  Trying to prove $equiv for \bc1_6.P:ezsat
+ success!
+  Trying to prove $equiv for \bc1_6.G:ezsat
+ success!
+  Trying to prove $equiv for \bc1_6.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc1_6.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc1_6.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc1_6.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc1_7.e:ezsat
+ success!
+  Trying to prove $equiv for \bc1_7.P:ezsat
+ success!
+  Trying to prove $equiv for \bc1_7.G:ezsat
+ success!
+  Trying to prove $equiv for \bc1_7.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc1_7.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc1_7.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc1_7.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc1_8.e:ezsat
+ success!
+  Trying to prove $equiv for \bc1_8.P:ezsat
+ success!
+  Trying to prove $equiv for \bc1_8.G:ezsat
+ success!
+  Trying to prove $equiv for \bc1_8.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc1_8.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc1_8.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc1_8.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc1_9.e:ezsat
+ success!
+  Trying to prove $equiv for \bc1_9.P:ezsat
+ success!
+  Trying to prove $equiv for \bc1_9.G:ezsat
+ success!
+  Trying to prove $equiv for \bc1_9.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc1_9.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc1_9.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc1_9.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc1_10.e:ezsat
+ success!
+  Trying to prove $equiv for \bc1_10.P:ezsat
+ success!
+  Trying to prove $equiv for \bc1_10.G:ezsat
+ success!
+  Trying to prove $equiv for \bc1_10.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc1_10.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc1_10.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc1_10.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc1_11.e:ezsat
+ success!
+  Trying to prove $equiv for \bc1_11.P:ezsat
+ success!
+  Trying to prove $equiv for \bc1_11.G:ezsat
+ success!
+  Trying to prove $equiv for \bc1_11.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc1_11.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc1_11.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc1_11.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc1_12.e:ezsat
+ success!
+  Trying to prove $equiv for \bc1_12.P:ezsat
+ success!
+  Trying to prove $equiv for \bc1_12.G:ezsat
+ success!
+  Trying to prove $equiv for \bc1_12.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc1_12.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc1_12.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc1_12.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc1_13.e:ezsat
+ success!
+  Trying to prove $equiv for \bc1_13.P:ezsat
+ success!
+  Trying to prove $equiv for \bc1_13.G:ezsat
+ success!
+  Trying to prove $equiv for \bc1_13.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc1_13.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc1_13.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc1_13.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc1_14.e:ezsat
+ success!
+  Trying to prove $equiv for \bc1_14.P:ezsat
+ success!
+  Trying to prove $equiv for \bc1_14.G:ezsat
+ success!
+  Trying to prove $equiv for \bc1_14.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc1_14.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc1_14.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc1_14.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc1_15.e:ezsat
+ success!
+  Trying to prove $equiv for \bc1_15.P:ezsat
+ success!
+  Trying to prove $equiv for \bc1_15.G:ezsat
+ success!
+  Trying to prove $equiv for \bc1_15.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc1_15.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc1_15.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc1_15.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc2_2.e:ezsat
+ success!
+  Trying to prove $equiv for \bc2_2.G:ezsat
+ success!
+  Trying to prove $equiv for \bc2_2.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc2_2.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc2_2.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc2_2.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc2_3.e:ezsat
+ success!
+  Trying to prove $equiv for \bc2_3.G:ezsat
+ success!
+  Trying to prove $equiv for \bc2_3.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc2_3.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc2_3.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc2_4.e:ezsat
+ success!
+  Trying to prove $equiv for \bc2_4.P:ezsat
+ success!
+  Trying to prove $equiv for \bc2_4.G:ezsat
+ success!
+  Trying to prove $equiv for \bc2_4.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc2_4.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc2_4.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc2_4.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc2_5.e:ezsat
+ success!
+  Trying to prove $equiv for \bc2_5.P:ezsat
+ success!
+  Trying to prove $equiv for \bc2_5.G:ezsat
+ success!
+  Trying to prove $equiv for \bc2_5.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc2_5.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc2_5.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc2_5.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc2_6.e:ezsat
+ success!
+  Trying to prove $equiv for \bc2_6.P:ezsat
+ success!
+  Trying to prove $equiv for \bc2_6.G:ezsat
+ success!
+  Trying to prove $equiv for \bc2_6.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc2_6.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc2_6.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc2_6.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc2_7.e:ezsat
+ success!
+  Trying to prove $equiv for \bc2_7.P:ezsat
+ success!
+  Trying to prove $equiv for \bc2_7.G:ezsat
+ success!
+  Trying to prove $equiv for \bc2_7.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc2_7.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc2_7.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc2_7.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc2_8.e:ezsat
+ success!
+  Trying to prove $equiv for \bc2_8.P:ezsat
+ success!
+  Trying to prove $equiv for \bc2_8.G:ezsat
+ success!
+  Trying to prove $equiv for \bc2_8.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc2_8.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc2_8.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc2_8.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc2_9.e:ezsat
+ success!
+  Trying to prove $equiv for \bc2_9.P:ezsat
+ success!
+  Trying to prove $equiv for \bc2_9.G:ezsat
+ success!
+  Trying to prove $equiv for \bc2_9.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc2_9.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc2_9.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc2_9.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc2_10.e:ezsat
+ success!
+  Trying to prove $equiv for \bc2_10.P:ezsat
+ success!
+  Trying to prove $equiv for \bc2_10.G:ezsat
+ success!
+  Trying to prove $equiv for \bc2_10.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc2_10.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc2_10.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc2_10.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc2_11.e:ezsat
+ success!
+  Trying to prove $equiv for \bc2_11.P:ezsat
+ success!
+  Trying to prove $equiv for \bc2_11.G:ezsat
+ success!
+  Trying to prove $equiv for \bc2_11.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc2_11.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc2_11.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc2_11.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc2_12.e:ezsat
+ success!
+  Trying to prove $equiv for \bc2_12.P:ezsat
+ success!
+  Trying to prove $equiv for \bc2_12.G:ezsat
+ success!
+  Trying to prove $equiv for \bc2_12.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc2_12.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc2_12.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc2_12.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc2_13.e:ezsat
+ success!
+  Trying to prove $equiv for \bc2_13.P:ezsat
+ success!
+  Trying to prove $equiv for \bc2_13.G:ezsat
+ success!
+  Trying to prove $equiv for \bc2_13.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc2_13.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc2_13.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc2_13.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc2_14.e:ezsat
+ success!
+  Trying to prove $equiv for \bc2_14.P:ezsat
+ success!
+  Trying to prove $equiv for \bc2_14.G:ezsat
+ success!
+  Trying to prove $equiv for \bc2_14.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc2_14.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc2_14.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc2_14.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc2_15.e:ezsat
+ success!
+  Trying to prove $equiv for \bc2_15.P:ezsat
+ success!
+  Trying to prove $equiv for \bc2_15.G:ezsat
+ success!
+  Trying to prove $equiv for \bc2_15.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc2_15.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc2_15.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc2_15.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc3_4.e:ezsat
+ success!
+  Trying to prove $equiv for \bc3_4.G:ezsat
+ success!
+  Trying to prove $equiv for \bc3_4.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc3_4.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc3_4.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc3_4.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc3_5.e:ezsat
+ success!
+  Trying to prove $equiv for \bc3_5.G:ezsat
+ success!
+  Trying to prove $equiv for \bc3_5.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc3_5.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc3_5.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc3_6.e:ezsat
+ success!
+  Trying to prove $equiv for \bc3_6.G:ezsat
+ success!
+  Trying to prove $equiv for \bc3_6.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc3_6.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc3_6.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc3_7.e:ezsat
+ success!
+  Trying to prove $equiv for \bc3_7.G:ezsat
+ success!
+  Trying to prove $equiv for \bc3_7.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc3_7.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc3_7.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc3_8.e:ezsat
+ success!
+  Trying to prove $equiv for \bc3_8.P:ezsat
+ success!
+  Trying to prove $equiv for \bc3_8.G:ezsat
+ success!
+  Trying to prove $equiv for \bc3_8.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc3_8.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc3_8.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc3_8.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc3_9.e:ezsat
+ success!
+  Trying to prove $equiv for \bc3_9.P:ezsat
+ success!
+  Trying to prove $equiv for \bc3_9.G:ezsat
+ success!
+  Trying to prove $equiv for \bc3_9.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc3_9.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc3_9.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc3_9.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc3_10.e:ezsat
+ success!
+  Trying to prove $equiv for \bc3_10.P:ezsat
+ success!
+  Trying to prove $equiv for \bc3_10.G:ezsat
+ success!
+  Trying to prove $equiv for \bc3_10.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc3_10.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc3_10.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc3_10.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc3_11.e:ezsat
+ success!
+  Trying to prove $equiv for \bc3_11.P:ezsat
+ success!
+  Trying to prove $equiv for \bc3_11.G:ezsat
+ success!
+  Trying to prove $equiv for \bc3_11.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc3_11.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc3_11.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc3_11.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc3_12.e:ezsat
+ success!
+  Trying to prove $equiv for \bc3_12.P:ezsat
+ success!
+  Trying to prove $equiv for \bc3_12.G:ezsat
+ success!
+  Trying to prove $equiv for \bc3_12.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc3_12.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc3_12.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc3_12.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc3_13.e:ezsat
+ success!
+  Trying to prove $equiv for \bc3_13.P:ezsat
+ success!
+  Trying to prove $equiv for \bc3_13.G:ezsat
+ success!
+  Trying to prove $equiv for \bc3_13.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc3_13.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc3_13.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc3_13.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc3_14.e:ezsat
+ success!
+  Trying to prove $equiv for \bc3_14.P:ezsat
+ success!
+  Trying to prove $equiv for \bc3_14.G:ezsat
+ success!
+  Trying to prove $equiv for \bc3_14.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc3_14.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc3_14.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc3_14.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc3_15.e:ezsat
+ success!
+  Trying to prove $equiv for \bc3_15.P:ezsat
+ success!
+  Trying to prove $equiv for \bc3_15.G:ezsat
+ success!
+  Trying to prove $equiv for \bc3_15.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc3_15.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc3_15.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc3_15.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc4_8.e:ezsat
+ success!
+  Trying to prove $equiv for \bc4_8.G:ezsat
+ success!
+  Trying to prove $equiv for \bc4_8.PiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc4_8.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc4_8.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc4_8.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc4_9.e:ezsat
+ success!
+  Trying to prove $equiv for \bc4_9.G:ezsat
+ success!
+  Trying to prove $equiv for \bc4_9.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc4_9.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc4_9.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc4_10.e:ezsat
+ success!
+  Trying to prove $equiv for \bc4_10.G:ezsat
+ success!
+  Trying to prove $equiv for \bc4_10.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc4_10.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc4_10.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc4_11.e:ezsat
+ success!
+  Trying to prove $equiv for \bc4_11.G:ezsat
+ success!
+  Trying to prove $equiv for \bc4_11.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc4_11.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc4_11.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc4_12.e:ezsat
+ success!
+  Trying to prove $equiv for \bc4_12.G:ezsat
+ success!
+  Trying to prove $equiv for \bc4_12.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc4_12.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc4_12.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc4_13.e:ezsat
+ success!
+  Trying to prove $equiv for \bc4_13.G:ezsat
+ success!
+  Trying to prove $equiv for \bc4_13.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc4_13.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc4_13.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc4_14.e:ezsat
+ success!
+  Trying to prove $equiv for \bc4_14.G:ezsat
+ success!
+  Trying to prove $equiv for \bc4_14.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc4_14.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc4_14.Gi:ezsat
+ success!
+  Trying to prove $equiv for \bc4_15.e:ezsat
+ success!
+  Trying to prove $equiv for \bc4_15.G:ezsat
+ success!
+  Trying to prove $equiv for \bc4_15.GiPrev:ezsat
+ success!
+  Trying to prove $equiv for \bc4_15.Pi:ezsat
+ success!
+  Trying to prove $equiv for \bc4_15.Gi:ezsat
+ success!
+  Trying to prove $equiv for \sc0.Ci:ezsat
+ success!
+  Trying to prove $equiv for \sc0.Gi:ezsat
+ success!
+  Trying to prove $equiv for \sc1.Ci:ezsat
+ success!
+  Trying to prove $equiv for \sc1.Gi:ezsat
+ success!
+  Trying to prove $equiv for \sc2.Ci:ezsat
+ success!
+  Trying to prove $equiv for \sc2.Gi:ezsat
+ success!
+  Trying to prove $equiv for \sc3.Ci:ezsat
+ success!
+  Trying to prove $equiv for \sc3.Gi:ezsat
+ success!
+  Trying to prove $equiv for \sc4.Ci:ezsat
+ success!
+  Trying to prove $equiv for \sc4.Gi:ezsat
+ success!
+  Trying to prove $equiv for \sc5.Ci:ezsat
+ success!
+  Trying to prove $equiv for \sc5.Gi:ezsat
+ success!
+  Trying to prove $equiv for \sc6.Ci:ezsat
+ success!
+  Trying to prove $equiv for \sc6.Gi:ezsat
+ success!
+  Trying to prove $equiv for \sc7.Ci:ezsat
+ success!
+  Trying to prove $equiv for \sc7.Gi:ezsat
+ success!
+  Trying to prove $equiv for \sc8.Ci:ezsat
+ success!
+  Trying to prove $equiv for \sc8.Gi:ezsat
+ success!
+  Trying to prove $equiv for \sc9.Ci:ezsat
+ success!
+  Trying to prove $equiv for \sc9.Gi:ezsat
+ success!
+  Trying to prove $equiv for \sc10.Ci:ezsat
+ success!
+  Trying to prove $equiv for \sc10.Gi:ezsat
+ success!
+  Trying to prove $equiv for \sc11.Ci:ezsat
+ success!
+  Trying to prove $equiv for \sc11.Gi:ezsat
+ success!
+  Trying to prove $equiv for \sc12.Ci:ezsat
+ success!
+  Trying to prove $equiv for \sc12.Gi:ezsat
+ success!
+  Trying to prove $equiv for \sc13.Ci:ezsat
+ success!
+  Trying to prove $equiv for \sc13.Gi:ezsat
+ success!
+  Trying to prove $equiv for \sc14.Ci:ezsat
+ success!
+  Trying to prove $equiv for \sc14.Gi:ezsat
+ success!
+  Trying to prove $equiv for \sc15.Ci:ezsat
+ success!
+  Trying to prove $equiv for \sc15.Gi:ezsat
+ success!
+  Trying to prove $equiv for \tr0.Si:ezsat
+ success!
+  Trying to prove $equiv for \tr0.CiPrev:ezsat
+ success!
+  Trying to prove $equiv for \tr0.Pi:ezsat
+ success!
+  Trying to prove $equiv for \tr1.Si:ezsat
+ success!
+  Trying to prove $equiv for \tr1.CiPrev:ezsat
+ success!
+  Trying to prove $equiv for \tr1.Pi:ezsat
+ success!
+  Trying to prove $equiv for \tr2.Si:ezsat
+ success!
+  Trying to prove $equiv for \tr2.CiPrev:ezsat
+ success!
+  Trying to prove $equiv for \tr2.Pi:ezsat
+ success!
+  Trying to prove $equiv for \tr3.Si:ezsat
+ success!
+  Trying to prove $equiv for \tr3.CiPrev:ezsat
+ success!
+  Trying to prove $equiv for \tr3.Pi:ezsat
+ success!
+  Trying to prove $equiv for \tr4.Si:ezsat
+ success!
+  Trying to prove $equiv for \tr4.CiPrev:ezsat
+ success!
+  Trying to prove $equiv for \tr4.Pi:ezsat
+ success!
+  Trying to prove $equiv for \tr5.Si:ezsat
+ success!
+  Trying to prove $equiv for \tr5.CiPrev:ezsat
+ success!
+  Trying to prove $equiv for \tr5.Pi:ezsat
+ success!
+  Trying to prove $equiv for \tr6.Si:ezsat
+ success!
+  Trying to prove $equiv for \tr6.CiPrev:ezsat
+ success!
+  Trying to prove $equiv for \tr6.Pi:ezsat
+ success!
+  Trying to prove $equiv for \tr7.Si:ezsat
+ success!
+  Trying to prove $equiv for \tr7.CiPrev:ezsat
+ success!
+  Trying to prove $equiv for \tr7.Pi:ezsat
+ success!
+  Trying to prove $equiv for \tr8.Si:ezsat
+ success!
+  Trying to prove $equiv for \tr8.CiPrev:ezsat
+ success!
+  Trying to prove $equiv for \tr8.Pi:ezsat
+ success!
+  Trying to prove $equiv for \tr9.Si:ezsat
+ success!
+  Trying to prove $equiv for \tr9.CiPrev:ezsat
+ success!
+  Trying to prove $equiv for \tr9.Pi:ezsat
+ success!
+  Trying to prove $equiv for \tr10.Si:ezsat
+ success!
+  Trying to prove $equiv for \tr10.CiPrev:ezsat
+ success!
+  Trying to prove $equiv for \tr10.Pi:ezsat
+ success!
+  Trying to prove $equiv for \tr11.Si:ezsat
+ success!
+  Trying to prove $equiv for \tr11.CiPrev:ezsat
+ success!
+  Trying to prove $equiv for \tr11.Pi:ezsat
+ success!
+  Trying to prove $equiv for \tr12.Si:ezsat
+ success!
+  Trying to prove $equiv for \tr12.CiPrev:ezsat
+ success!
+  Trying to prove $equiv for \tr12.Pi:ezsat
+ success!
+  Trying to prove $equiv for \tr13.Si:ezsat
+ success!
+  Trying to prove $equiv for \tr13.CiPrev:ezsat
+ success!
+  Trying to prove $equiv for \tr13.Pi:ezsat
+ success!
+  Trying to prove $equiv for \tr14.Si:ezsat
+ success!
+  Trying to prove $equiv for \tr14.CiPrev:ezsat
+ success!
+  Trying to prove $equiv for \tr14.Pi:ezsat
+ success!
+  Trying to prove $equiv for \tr15.Si:ezsat
+ success!
+  Trying to prove $equiv for \tr15.CiPrev:ezsat
+ success!
+  Trying to prove $equiv for \tr15.Pi:ezsat
+ success!
+Proved 610 previously unproven $equiv cells.
+
+8. Executing EQUIV_STATUS pass.
+Found 610 $equiv cells in equiv:
+  Of those cells 610 are proven and 0 are unproven.
+  Equivalence successfully proven!
+
+End of script. Logfile hash: b29672ceb8, time: 0.15s, user: 0.15s, system: 0.01s, MEM: 37.50 MB peak
+Yosys 0.66 (git sha1 86f2ddebc-dirty, g++ 16.1.1 -march=x86-64-v3 -mtune=haswell -O3 -fno-plt -fexceptions -fstack-clash-protection -fcf-protection -mpclmul -ffile-prefix-map=/startdir/src=/usr/src/debug/yosys -fPIC -O3) [startdir/yosys at makepkg]
+Time spent: 81% 1x equiv_simple (0 sec), 4% 4x read_verilog (0 sec), ...
+
+# command: (cd HW/Project2; yosys -q -l KSA/baseline/verification/equiv/equiv_pdf_original.log KSA/baseline/verification/equiv/equiv_run_pdf_original.ys)  exit 0

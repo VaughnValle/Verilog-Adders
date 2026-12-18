@@ -1,0 +1,28 @@
+{
+  "series": "S1",
+  "liberty": "lib/NangateOpenCellLibrary_typical.lib",
+  "liberty_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "liberty_source": "https://raw.githubusercontent.com/The-OpenROAD-Project/OpenROAD-flow-scripts/master/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib",
+  "abc_constr": "common/abc.constr",
+  "delay_ps": 220,
+  "delay_ps_rule": "set once from the calibration run: 50% of the faster baseline's natural ABC delay (no -D), rounded to 10 ps",
+  "synth_template": "common/synth_template.ys",
+  "equiv_template": "common/equiv_template.ys",
+  "equiv_template_pdf_original": "common/equiv_template_pdf_original.ys",
+  "gl_equiv_template": "common/gl_equiv_template.ys",
+  "yosys_version": "Yosys 0.66",
+  "iverilog_flags": [
+    "-g2012",
+    "-Wall"
+  ],
+  "area_track_delay_limit": 1.1,
+  "delay_track_area_limit": 1.25,
+  "max_syntax_retries": 2,
+  "delay_ps_calibration": {
+    "natural_delay_ps": {
+      "CSkipA": 444.88,
+      "KSA": 526.73
+    },
+    "chosen": 220
+  }
+}

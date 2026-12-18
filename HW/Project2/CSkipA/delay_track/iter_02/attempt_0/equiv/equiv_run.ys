@@ -1,0 +1,19 @@
+# Project 2 equivalence script (PDF Phase IV template + one documented addition, see environment.md):
+# `rename -hide w:* x:* %d` makes every non-port wire private, so equiv_make pairs only the ports
+# (the functional contract). Without it, equiv_make also pairs internal nets that merely share a
+# name (e.g. skip1.P after a block-size change) and rejects designs whose outputs are identical.
+read_verilog -sv CSkipA/baseline/adder16_baseline.v
+prep -flatten -top CSkipA16
+rename -top gold
+design -stash gold_design
+read_verilog -sv CSkipA/delay_track/iter_02/attempt_0/candidate.v
+prep -flatten -top CSkipA16
+rename -top gate
+design -stash gate_design
+design -copy-from gold_design gold
+design -copy-from gate_design gate
+rename -hide w:* x:* %d
+equiv_make gold gate equiv
+hierarchy -top equiv
+equiv_simple
+equiv_status -assert

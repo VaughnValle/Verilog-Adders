@@ -1,0 +1,14 @@
+read_verilog -sv @GOLD@
+prep -flatten -top @TOP@
+rename -top gold
+design -stash gold_design
+read_verilog -sv @GATE@
+prep -flatten -top @TOP@
+rename -top gate
+design -stash gate_design
+design -copy-from gold_design gold
+design -copy-from gate_design gate
+equiv_make gold gate equiv
+hierarchy -top equiv
+equiv_simple
+equiv_status -assert

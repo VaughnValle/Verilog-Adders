@@ -1,0 +1,13 @@
+read_verilog -sv @RTL@
+hierarchy -check -top @TOP@
+flatten
+proc
+opt
+techmap
+opt
+abc -liberty @LIB@ -constr @ABC_CONSTR@ -D @DELAY_PS@
+clean -purge
+check
+tee -o @STAT_TXT@ stat -liberty @LIB@
+tee -o @STAT_JSON@ stat -liberty @LIB@ -json
+write_verilog -noattr @MAPPED_NETLIST@

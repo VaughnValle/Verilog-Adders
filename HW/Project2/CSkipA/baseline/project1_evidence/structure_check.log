@@ -1,0 +1,2 @@
+CSkipA spec-conformance check of CSkipA/final_adder16.v: instances {'RCA4': 4, 'SkipLogic': 4}
+PASSED: ports, internal wires, leaf equations, instances and every connection match spec v1

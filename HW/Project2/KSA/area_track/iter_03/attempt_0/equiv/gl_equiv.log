@@ -1,0 +1,653 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.66 (git sha1 86f2ddebc-dirty, g++ 16.1.1 -march=x86-64-v3 -mtune=haswell -O3 -fno-plt -fexceptions -fstack-clash-protection -fcf-protection -mpclmul -ffile-prefix-map=/startdir/src=/usr/src/debug/yosys -fPIC -O3) [startdir/yosys at makepkg]
+
+-- Executing script file `KSA/area_track/iter_03/attempt_0/equiv/gl_equiv_run.ys' --
+
+1. Executing Verilog-2005 frontend: KSA/area_track/iter_03/attempt_0/candidate.v
+Parsing SystemVerilog input from `KSA/area_track/iter_03/attempt_0/candidate.v' to AST representation.
+Generating RTLIL representation for module `\Square'.
+Generating RTLIL representation for module `\BigCircle'.
+Generating RTLIL representation for module `\GrayCircle'.
+Generating RTLIL representation for module `\SmallCircle'.
+Generating RTLIL representation for module `\Triangle'.
+Generating RTLIL representation for module `\KSA16'.
+Successfully finished Verilog frontend.
+
+2. Executing PREP pass.
+
+2.1. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1.1. Analyzing design hierarchy..
+Top module:  \KSA16
+Used module:     \Triangle
+Used module:     \SmallCircle
+Used module:     \GrayCircle
+Used module:     \BigCircle
+Used module:     \Square
+
+2.1.2. Analyzing design hierarchy..
+Top module:  \KSA16
+Used module:     \Triangle
+Used module:     \SmallCircle
+Used module:     \GrayCircle
+Used module:     \BigCircle
+Used module:     \Square
+Removed 0 unused modules.
+
+2.2. Executing PROC pass (convert processes to netlists).
+
+2.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+2.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+2.2.4. Executing PROC_INIT pass (extract init attributes).
+
+2.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+2.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+2.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+2.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+2.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module KSA16.
+Optimizing module Triangle.
+Optimizing module SmallCircle.
+Optimizing module GrayCircle.
+Optimizing module BigCircle.
+Optimizing module Square.
+
+2.3. Executing FLATTEN pass (flatten design).
+Deleting now unused module Triangle.
+Deleting now unused module SmallCircle.
+Deleting now unused module GrayCircle.
+Deleting now unused module BigCircle.
+Deleting now unused module Square.
+<suppressed ~74 debug messages>
+
+2.4. Executing FUTURE pass.
+
+2.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module KSA16.
+<suppressed ~1 debug messages>
+
+2.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \KSA16..
+Removed 0 unused cells and 96 unused wires.
+<suppressed ~1 debug messages>
+
+2.7. Executing CHECK pass (checking for obvious problems).
+Checking module KSA16...
+Found and reported 0 problems.
+
+2.8. Executing OPT pass (performing simple optimizations).
+
+2.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module KSA16.
+
+2.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\KSA16'.
+Computing hashes of 184 cells of `\KSA16'.
+Finding duplicate cells in `\KSA16'.
+Removed a total of 0 cells.
+
+2.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \KSA16..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+2.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \KSA16.
+Performed a total of 0 changes.
+
+2.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\KSA16'.
+Computing hashes of 184 cells of `\KSA16'.
+Finding duplicate cells in `\KSA16'.
+Removed a total of 0 cells.
+
+2.8.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \KSA16..
+
+2.8.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module KSA16.
+
+2.8.8. Finished fast OPT passes. (There is nothing left to do.)
+
+2.9. Executing WREDUCE pass (reducing word size of cells).
+
+2.10. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \KSA16..
+
+2.11. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+2.12. Executing OPT pass (performing simple optimizations).
+
+2.12.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module KSA16.
+
+2.12.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\KSA16'.
+Computing hashes of 184 cells of `\KSA16'.
+Finding duplicate cells in `\KSA16'.
+Removed a total of 0 cells.
+
+2.12.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \KSA16..
+
+2.12.4. Finished fast OPT passes.
+
+2.13. Executing SORT pass.
+
+2.14. Printing statistics.
+
+=== KSA16 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      315 wires
+      477 wire bits
+      300 public wires
+      462 public wire bits
+        4 ports
+       49 port bits
+      184 cells
+       53   $and
+       26   $or
+       74   $scopeinfo
+       31   $xor
+
+2.15. Executing CHECK pass (checking for obvious problems).
+Checking module KSA16...
+Found and reported 0 problems.
+Renaming module KSA16 to gold.
+
+3. Executing Liberty frontend: lib/NangateOpenCellLibrary_typical.lib
+Ignoring cell CLKGATETST_X1 with missing function on output IQ.
+Ignoring cell CLKGATETST_X2 with missing function on output IQ.
+Ignoring cell CLKGATETST_X4 with missing function on output IQ.
+Ignoring cell CLKGATETST_X8 with missing function on output IQ.
+Ignoring cell CLKGATE_X1 with missing function on output IQ.
+Ignoring cell CLKGATE_X2 with missing function on output IQ.
+Ignoring cell CLKGATE_X4 with missing function on output IQ.
+Ignoring cell CLKGATE_X8 with missing function on output IQ.
+Imported 127 cell types from liberty file.
+<suppressed ~8 debug messages>
+
+4. Executing Verilog-2005 frontend: KSA/area_track/iter_03/attempt_0/synth/mapped.v
+Parsing Verilog input from `KSA/area_track/iter_03/attempt_0/synth/mapped.v' to AST representation.
+Generating RTLIL representation for module `\KSA16'.
+Successfully finished Verilog frontend.
+
+5. Executing PREP pass.
+
+5.1. Executing HIERARCHY pass (managing design hierarchy).
+
+5.1.1. Analyzing design hierarchy..
+Top module:  \KSA16
+Used module:     \XNOR2_X1
+Used module:     \XOR2_X1
+Used module:     \AOI21_X1
+Used module:     \AND2_X1
+Used module:     \OR3_X1
+Used module:     \OAI21_X1
+Used module:     \XNOR2_X2
+Used module:     \AOI21_X2
+Used module:     \NAND2_X1
+Used module:     \AND2_X4
+Used module:     \OAI211_X2
+Used module:     \OAI21_X4
+Used module:     \OAI21_X2
+Used module:     \AOI211_X2
+Used module:     \AOI21_X4
+Used module:     \NOR2_X1
+Used module:     \OR2_X1
+Used module:     \NOR2_X2
+
+5.1.2. Analyzing design hierarchy..
+Top module:  \KSA16
+Used module:     \XNOR2_X1
+Used module:     \XOR2_X1
+Used module:     \AOI21_X1
+Used module:     \AND2_X1
+Used module:     \OR3_X1
+Used module:     \OAI21_X1
+Used module:     \XNOR2_X2
+Used module:     \AOI21_X2
+Used module:     \NAND2_X1
+Used module:     \AND2_X4
+Used module:     \OAI211_X2
+Used module:     \OAI21_X4
+Used module:     \OAI21_X2
+Used module:     \AOI211_X2
+Used module:     \AOI21_X4
+Used module:     \NOR2_X1
+Used module:     \OR2_X1
+Used module:     \NOR2_X2
+Removing unused module `\XOR2_X2'.
+Removing unused module `\TLAT_X1'.
+Removing unused module `\TINV_X1'.
+Removing unused module `\TBUF_X16'.
+Removing unused module `\TBUF_X8'.
+Removing unused module `\TBUF_X4'.
+Removing unused module `\TBUF_X2'.
+Removing unused module `\TBUF_X1'.
+Removing unused module `\SDFF_X2'.
+Removing unused module `\SDFF_X1'.
+Removing unused module `\SDFFS_X2'.
+Removing unused module `\SDFFS_X1'.
+Removing unused module `\SDFFR_X2'.
+Removing unused module `\SDFFR_X1'.
+Removing unused module `\SDFFRS_X2'.
+Removing unused module `\SDFFRS_X1'.
+Removing unused module `\OR4_X4'.
+Removing unused module `\OR4_X2'.
+Removing unused module `\OR4_X1'.
+Removing unused module `\OR3_X4'.
+Removing unused module `\OR3_X2'.
+Removing unused module `\OR2_X4'.
+Removing unused module `\OR2_X2'.
+Removing unused module `\OAI222_X4'.
+Removing unused module `\OAI222_X2'.
+Removing unused module `\OAI222_X1'.
+Removing unused module `\OAI221_X4'.
+Removing unused module `\OAI221_X2'.
+Removing unused module `\OAI221_X1'.
+Removing unused module `\OAI211_X4'.
+Removing unused module `\OAI211_X1'.
+Removing unused module `\OAI33_X1'.
+Removing unused module `\OAI22_X4'.
+Removing unused module `\OAI22_X2'.
+Removing unused module `\OAI22_X1'.
+Removing unused module `\NOR4_X4'.
+Removing unused module `\NOR4_X2'.
+Removing unused module `\NOR4_X1'.
+Removing unused module `\NOR3_X4'.
+Removing unused module `\NOR3_X2'.
+Removing unused module `\NOR3_X1'.
+Removing unused module `\NOR2_X4'.
+Removing unused module `\NAND4_X4'.
+Removing unused module `\NAND4_X2'.
+Removing unused module `\NAND4_X1'.
+Removing unused module `\NAND3_X4'.
+Removing unused module `\NAND3_X2'.
+Removing unused module `\NAND3_X1'.
+Removing unused module `\NAND2_X4'.
+Removing unused module `\NAND2_X2'.
+Removing unused module `\MUX2_X2'.
+Removing unused module `\MUX2_X1'.
+Removing unused module `\LOGIC1_X1'.
+Removing unused module `\LOGIC0_X1'.
+Removing unused module `\INV_X32'.
+Removing unused module `\INV_X16'.
+Removing unused module `\INV_X8'.
+Removing unused module `\INV_X4'.
+Removing unused module `\INV_X2'.
+Removing unused module `\INV_X1'.
+Removing unused module `\HA_X1'.
+Removing unused module `\FILLCELL_X32'.
+Removing unused module `\FILLCELL_X16'.
+Removing unused module `\FILLCELL_X8'.
+Removing unused module `\FILLCELL_X4'.
+Removing unused module `\FILLCELL_X2'.
+Removing unused module `\TAPCELL_X1'.
+Removing unused module `\FILLCELL_X1'.
+Removing unused module `\FA_X1'.
+Removing unused module `\DLL_X2'.
+Removing unused module `\DLL_X1'.
+Removing unused module `\DLH_X2'.
+Removing unused module `\DLH_X1'.
+Removing unused module `\DFF_X2'.
+Removing unused module `\DFF_X1'.
+Removing unused module `\DFFS_X2'.
+Removing unused module `\DFFS_X1'.
+Removing unused module `\DFFR_X2'.
+Removing unused module `\DFFR_X1'.
+Removing unused module `\DFFRS_X2'.
+Removing unused module `\DFFRS_X1'.
+Removing unused module `\CLKBUF_X3'.
+Removing unused module `\CLKBUF_X2'.
+Removing unused module `\CLKBUF_X1'.
+Removing unused module `\BUF_X32'.
+Removing unused module `\BUF_X16'.
+Removing unused module `\BUF_X8'.
+Removing unused module `\BUF_X4'.
+Removing unused module `\BUF_X2'.
+Removing unused module `\BUF_X1'.
+Removing unused module `\AOI222_X4'.
+Removing unused module `\AOI222_X2'.
+Removing unused module `\AOI222_X1'.
+Removing unused module `\AOI221_X4'.
+Removing unused module `\AOI221_X2'.
+Removing unused module `\AOI221_X1'.
+Removing unused module `\AOI211_X4'.
+Removing unused module `\AOI211_X1'.
+Removing unused module `\AOI22_X4'.
+Removing unused module `\AOI22_X2'.
+Removing unused module `\AOI22_X1'.
+Removing unused module `\ANTENNA_X1'.
+Removing unused module `\AND4_X4'.
+Removing unused module `\AND4_X2'.
+Removing unused module `\AND4_X1'.
+Removing unused module `\AND3_X4'.
+Removing unused module `\AND3_X2'.
+Removing unused module `\AND3_X1'.
+Removing unused module `\AND2_X2'.
+Removed 109 unused modules.
+
+5.2. Executing PROC pass (convert processes to netlists).
+
+5.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+5.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+5.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+5.2.4. Executing PROC_INIT pass (extract init attributes).
+
+5.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+5.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+5.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+5.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+5.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+5.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+5.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+5.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module XNOR2_X2.
+Optimizing module AOI211_X2.
+Optimizing module OAI211_X2.
+Optimizing module XNOR2_X1.
+Optimizing module OR3_X1.
+Optimizing module KSA16.
+Optimizing module AOI21_X4.
+Optimizing module AOI21_X2.
+Optimizing module AOI21_X1.
+Optimizing module NAND2_X1.
+Optimizing module XOR2_X1.
+Optimizing module OR2_X1.
+Optimizing module NOR2_X2.
+Optimizing module NOR2_X1.
+Optimizing module OAI21_X4.
+Optimizing module OAI21_X2.
+Optimizing module AND2_X4.
+Optimizing module OAI21_X1.
+Optimizing module AND2_X1.
+
+5.3. Executing FLATTEN pass (flatten design).
+Deleting now unused module XNOR2_X2.
+Deleting now unused module AOI211_X2.
+Deleting now unused module OAI211_X2.
+Deleting now unused module XNOR2_X1.
+Deleting now unused module OR3_X1.
+Deleting now unused module AOI21_X4.
+Deleting now unused module AOI21_X2.
+Deleting now unused module AOI21_X1.
+Deleting now unused module NAND2_X1.
+Deleting now unused module XOR2_X1.
+Deleting now unused module OR2_X1.
+Deleting now unused module NOR2_X2.
+Deleting now unused module NOR2_X1.
+Deleting now unused module OAI21_X4.
+Deleting now unused module OAI21_X2.
+Deleting now unused module AND2_X4.
+Deleting now unused module OAI21_X1.
+Deleting now unused module AND2_X1.
+<suppressed ~77 debug messages>
+
+5.4. Executing FUTURE pass.
+
+5.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module KSA16.
+
+5.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \KSA16..
+Removed 0 unused cells and 137 unused wires.
+<suppressed ~1 debug messages>
+
+5.7. Executing CHECK pass (checking for obvious problems).
+Checking module KSA16...
+Found and reported 0 problems.
+
+5.8. Executing OPT pass (performing simple optimizations).
+
+5.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module KSA16.
+
+5.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\KSA16'.
+Computing hashes of 224 cells of `\KSA16'.
+Finding duplicate cells in `\KSA16'.
+Computing hashes of 221 cells of `\KSA16'.
+Finding duplicate cells in `\KSA16'.
+Computing hashes of 220 cells of `\KSA16'.
+Finding duplicate cells in `\KSA16'.
+<suppressed ~12 debug messages>
+Removed a total of 4 cells.
+
+5.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \KSA16..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+5.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \KSA16.
+Performed a total of 0 changes.
+
+5.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\KSA16'.
+Computing hashes of 220 cells of `\KSA16'.
+Finding duplicate cells in `\KSA16'.
+Removed a total of 0 cells.
+
+5.8.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \KSA16..
+Removed 0 unused cells and 4 unused wires.
+<suppressed ~1 debug messages>
+
+5.8.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module KSA16.
+
+5.8.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.8.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \KSA16..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+5.8.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \KSA16.
+Performed a total of 0 changes.
+
+5.8.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\KSA16'.
+Computing hashes of 220 cells of `\KSA16'.
+Finding duplicate cells in `\KSA16'.
+Removed a total of 0 cells.
+
+5.8.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \KSA16..
+
+5.8.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module KSA16.
+
+5.8.14. Finished fast OPT passes. (There is nothing left to do.)
+
+5.9. Executing WREDUCE pass (reducing word size of cells).
+
+5.10. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \KSA16..
+
+5.11. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+5.12. Executing OPT pass (performing simple optimizations).
+
+5.12.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module KSA16.
+
+5.12.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\KSA16'.
+Computing hashes of 220 cells of `\KSA16'.
+Finding duplicate cells in `\KSA16'.
+Removed a total of 0 cells.
+
+5.12.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \KSA16..
+
+5.12.4. Finished fast OPT passes.
+
+5.13. Executing SORT pass.
+
+5.14. Printing statistics.
+
+=== KSA16 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      335 wires
+      380 wire bits
+      269 public wires
+      314 public wire bits
+        4 ports
+       49 port bits
+      220 cells
+       34   $_AND_
+       52   $_NOT_
+       27   $_OR_
+       30   $_XOR_
+       77   $scopeinfo
+
+5.15. Executing CHECK pass (checking for obvious problems).
+Checking module KSA16...
+Found and reported 0 problems.
+Renaming module KSA16 to gate.
+
+6. Executing EQUIV_MAKE pass (creating equiv checking module).
+Presumably equivalent wires: a_gold (\a_gold), a_gate (\a_gate) -> a
+Presumably equivalent wires: b_gold (\b_gold), b_gate (\b_gate) -> b
+Presumably equivalent wires: cout_gold (\cout_gold), cout_gate (\cout_gate) -> cout
+Presumably equivalent wires: sum_gold ({ $auto$rename.cc:496:execute$1450_gold $auto$rename.cc:496:execute$1447_gold $auto$rename.cc:496:execute$1444_gold $auto$rename.cc:496:execute$1441_gold $auto$rename.cc:496:execute$1438_gold $auto$rename.cc:496:execute$1435_gold $auto$rename.cc:496:execute$1474_gold $auto$rename.cc:496:execute$1471_gold $auto$rename.cc:496:execute$1468_gold $auto$rename.cc:496:execute$1465_gold $auto$rename.cc:496:execute$1462_gold $auto$rename.cc:496:execute$1459_gold $auto$rename.cc:496:execute$1456_gold $auto$rename.cc:496:execute$1453_gold $auto$rename.cc:496:execute$1432_gold $auto$rename.cc:496:execute$1366_gold }), sum_gate ({ $auto$rename.cc:496:execute$1075_gate $auto$rename.cc:496:execute$1082_gate $auto$rename.cc:496:execute$1088_gate $auto$rename.cc:496:execute$1094_gate $auto$rename.cc:496:execute$1100_gate $auto$rename.cc:496:execute$1106_gate $auto$rename.cc:496:execute$1113_gate $auto$rename.cc:496:execute$1120_gate $auto$rename.cc:496:execute$1126_gate $auto$rename.cc:496:execute$1132_gate $auto$rename.cc:496:execute$1138_gate $auto$rename.cc:496:execute$1144_gate $auto$rename.cc:496:execute$1150_gate $auto$rename.cc:496:execute$1156_gate $auto$rename.cc:496:execute$1162_gate $auto$rename.cc:496:execute$1069_gate }) -> sum
+Setting undriven nets to undef: $auto$rename.cc:496:execute$1259_gold [1]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$1259_gold [3]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$1259_gold [5]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$1259_gold [7]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$1259_gold [9]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$1259_gold [11]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$1259_gold [13]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$1260_gold [3:1]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$1260_gold [7:5]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$1260_gold [11:9]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$1265_gold [3:1]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$1265_gold [7:5]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$1326_gold [1]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$1326_gold [3]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$1326_gold [5]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$1326_gold [7]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$1326_gold [9]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$1326_gold [11]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$1328_gold [1:0]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$1328_gold [3]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$1328_gold [5]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$1328_gold [7]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$1328_gold [9]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$1328_gold [11]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$1328_gold [13]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$1329_gold [3:0]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$1329_gold [7:5]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$1329_gold [11:9]
+
+7. Executing HIERARCHY pass (managing design hierarchy).
+
+7.1. Analyzing design hierarchy..
+Top module:  \equiv
+
+7.2. Analyzing design hierarchy..
+Top module:  \equiv
+Removing unused module `\gate'.
+Removing unused module `\gold'.
+Removed 2 unused modules.
+
+8. Executing EQUIV_SIMPLE pass.
+Found 17 unproven $equiv cells (2 groups) in equiv:
+ Grouping SAT models for \sum:
+  Trying to prove $equiv for \sum [0]:ezsat
+ success!
+  Trying to prove $equiv for \sum [1]:ezsat
+ success!
+  Trying to prove $equiv for \sum [2]:ezsat
+ success!
+  Trying to prove $equiv for \sum [3]:ezsat
+ success!
+  Trying to prove $equiv for \sum [4]:ezsat
+ success!
+  Trying to prove $equiv for \sum [5]:ezsat
+ success!
+  Trying to prove $equiv for \sum [6]:ezsat
+ success!
+  Trying to prove $equiv for \sum [7]:ezsat
+ success!
+  Trying to prove $equiv for \sum [8]:ezsat
+ success!
+  Trying to prove $equiv for \sum [9]:ezsat
+ success!
+  Trying to prove $equiv for \sum [10]:ezsat
+ success!
+  Trying to prove $equiv for \sum [11]:ezsat
+ success!
+  Trying to prove $equiv for \sum [12]:ezsat
+ success!
+  Trying to prove $equiv for \sum [13]:ezsat
+ success!
+  Trying to prove $equiv for \sum [14]:ezsat
+ success!
+  Trying to prove $equiv for \sum [15]:ezsat
+ success!
+  Trying to prove $equiv for \cout:ezsat
+ success!
+Proved 17 previously unproven $equiv cells.
+
+9. Executing EQUIV_STATUS pass.
+Found 17 $equiv cells in equiv:
+  Of those cells 17 are proven and 0 are unproven.
+  Equivalence successfully proven!
+
+End of script. Logfile hash: a39d3a950c, time: 0.05s, user: 0.04s, system: 0.01s, MEM: 47.43 MB peak
+Yosys 0.66 (git sha1 86f2ddebc-dirty, g++ 16.1.1 -march=x86-64-v3 -mtune=haswell -O3 -fno-plt -fexceptions -fstack-clash-protection -fcf-protection -mpclmul -ffile-prefix-map=/startdir/src=/usr/src/debug/yosys -fPIC -O3) [startdir/yosys at makepkg]
+Time spent: 47% 2x read_liberty (0 sec), 11% 1x equiv_simple (0 sec), ...
+
+# command: (cd HW/Project2; yosys -q -l KSA/area_track/iter_03/attempt_0/equiv/gl_equiv.log KSA/area_track/iter_03/attempt_0/equiv/gl_equiv_run.ys)  exit 0

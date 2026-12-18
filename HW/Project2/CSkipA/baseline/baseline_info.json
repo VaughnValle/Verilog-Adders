@@ -1,0 +1,8 @@
+{
+  "architecture": "CSkipA",
+  "top": "CSkipA16",
+  "source": "Project1/CSkipA/final_adder16.v",
+  "rtl_sha256": "7517db3d61ec4f260cece69971bdb35a9088b1b517aad71cb79c44a338680f01",
+  "regression_tb_sha256": "7ac5bc71c21c0308d109d7642a208b4e2d3c90a74d5e32c6b23fe6ed25e20565",
+  "regression_vectors": 1043
+}

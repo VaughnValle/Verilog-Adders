@@ -1,0 +1,6 @@
+$ (cd HW/Project2; vvp CSkipA/delay_track/iter_02/attempt_0/build/regression.vvp)
+RESULT: 1043/1043 passed, 0 failed
+*** ALL TESTS PASSED ***
+CSkipA/baseline/regression_tb.v:1073: $finish called at 10430000 (1ps)
+[exit 0, 0.03s]
+

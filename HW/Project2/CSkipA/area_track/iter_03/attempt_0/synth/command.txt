@@ -1,0 +1,3 @@
+(cd HW/Project2; yosys -q -l CSkipA/area_track/iter_03/attempt_0/synth/yosys.log CSkipA/area_track/iter_03/attempt_0/synth/synth_run.ys)
+exit 0
+stderr:

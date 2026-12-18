@@ -1,0 +1,18 @@
+{
+  "area": {
+    "iteration": 0,
+    "area_um2": 126.882,
+    "delay_ps": 449.38,
+    "A_norm": 0.9876,
+    "D_norm": 1.0101,
+    "file": "best_area.v"
+  },
+  "delay": {
+    "iteration": 4,
+    "area_um2": 126.084,
+    "delay_ps": 373.14,
+    "A_norm": 0.9814,
+    "D_norm": 0.8387,
+    "file": "best_delay.v"
+  }
+}

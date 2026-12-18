@@ -1,0 +1,122 @@
+{
+  "architecture": "KSA",
+  "track": "delay",
+  "iteration": 3,
+  "parent": "iter_00",
+  "timestamp": "2026-12-18T01:33:29",
+  "final_attempt": "attempt_0",
+  "attempts": 1,
+  "syntax_retries": 0,
+  "llm": {
+    "model": "claude-opus-5-5 via Claude Code subagent (general-purpose); no sampling controls exposed",
+    "note": "Course Portkey key expired at end of semester; instructor approved using the student's own LLM. Each prompt is passed verbatim to a fresh subagent instructed to use no tools except writing its answer to response.md."
+  },
+  "llm_hypothesis": "The critical path (b[1] -> ... -> sum[15], 11 stages) is dominated by the four serial radix-2 AND-OR prefix levels, where every level adds two logic levels (P&G then OR) on the late-arriving group generate. Replacing the last two radix-2 levels (span 4 and span 8) by a single valency-4 (radix-4) gray level over the 4-bit groups lets the early group propagates be AND-ed in advance. The late generates then see only one AND plus a 2-level OR tree (about 3 levels instead of 4), which should remove roughly one stage from the carry path into sum[15]/cout. The added product terms should cost well under the ~23 um^2 area headroom.",
+  "llm_change_summary": "Kept the Squares (g, p, t), the level-1 and level-2 radix-2 BigCircle nodes (which give 4-bit groups G[i:i-3]/P[i:i-3] = g2/p2 and full carries c[0..3]), the SmallCircles and the XOR Triangles unchanged. Removed level 3 (bc3_*) and level 4 (bc4_*). Added one final prefix level of generate-only cells: GrayCircle (radix-2) for bits 4..7 (G2[i] | P2[i]&c[i-4]), GrayCircle3 (valency-3) for bits 8..11 (G2[i] | P2[i]G2[i-4] | P2[i]P2[i-4]c[i-8]), and GrayCircle4 (valency-4) for bits 12..15 (G2[i] | P2[i]G2[i-4] | P2[i]P2[i-4]G2[i-8] | P2[i]P2[i-4]P2[i-8]c[i-12]). The valency-3/4 cells are written as flat sum-of-products so the propagate products sit off the generate path. The design has 41 prefix-operator instances (15 + 14 + 12), and the function is unchanged.",
+  "student_explanation": "Wide gray cells combine up to four groups after two binary levels. This three-level variant saved nine mapped cells versus baseline and gave the smallest area, but its 474.45 ps delay lost to D0.",
+  "hashes": {
+    "rtl": "0e18783f64693be623347a8c6a6301700dfc0ea7ec29506c134e8a857034db72",
+    "baseline": "5bee9906dd8759199545b531e1cb676935ef711a11c00850694154d2a1e7493f",
+    "synth_script_template": "7f0464057de50b1c080341e3b7a45e46f23e8347495c277c037c35836531d2e3",
+    "abc_constr": "57947f140a2ab2795e7318aa70cae726825234738d67366df3b0a149660efb22",
+    "liberty": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1"
+  },
+  "compile": "pass",
+  "compile_warnings": [],
+  "simulation": "pass",
+  "regression": {
+    "vectors_passed": 1044,
+    "vectors_total": 1044,
+    "vectors_failed": 0,
+    "first_mismatches": [],
+    "compile_log": "KSA/delay_track/iter_03/attempt_0/compile.log",
+    "sim_log": "KSA/delay_track/iter_03/attempt_0/sim.log"
+  },
+  "equivalence": {
+    "status": "pass",
+    "exit": 0,
+    "equiv_cells": 17,
+    "unproven": 0,
+    "script": "KSA/delay_track/iter_03/attempt_0/equiv/equiv_run.ys",
+    "log": "KSA/delay_track/iter_03/attempt_0/equiv/equiv.log",
+    "unproven_examples": [],
+    "pdf_original_template": {
+      "status": "fail",
+      "exit": 1,
+      "equiv_cells": 462,
+      "unproven": 29,
+      "unproven_examples": [
+        "\\bc1_9.PiPrev_gold \\bc1_9.PiPrev_gate",
+        "\\bc1_9.Pi_gold \\bc1_9.Pi_gate",
+        "\\bc1_8.PiPrev_gold \\bc1_8.PiPrev_gate",
+        "\\bc1_8.Pi_gold \\bc1_8.Pi_gate",
+        "\\bc1_7.PiPrev_gold \\bc1_7.PiPrev_gate",
+        "\\bc1_7.Pi_gold \\bc1_7.Pi_gate"
+      ],
+      "log": "KSA/delay_track/iter_03/attempt_0/equiv/equiv_pdf_original.log"
+    }
+  },
+  "arch_guard": {
+    "status": "pass",
+    "problems": [],
+    "instance_counts": {
+      "Square": 16,
+      "BigCircle": 29,
+      "GrayCircle": 4,
+      "GrayCircle3": 4,
+      "GrayCircle4": 4,
+      "SmallCircle": 16,
+      "Triangle": 16
+    }
+  },
+  "synthesis": {
+    "exit": 0,
+    "script": "KSA/delay_track/iter_03/attempt_0/synth/synth_run.ys",
+    "log": "KSA/delay_track/iter_03/attempt_0/synth/yosys.log",
+    "command": "yosys -q -l KSA/delay_track/iter_03/attempt_0/synth/yosys.log KSA/delay_track/iter_03/attempt_0/synth/synth_run.ys",
+    "delay_target_ps": 220,
+    "hashes": {
+      "synth_script_template": "7f0464057de50b1c080341e3b7a45e46f23e8347495c277c037c35836531d2e3",
+      "abc_constr": "57947f140a2ab2795e7318aa70cae726825234738d67366df3b0a149660efb22",
+      "liberty": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1"
+    },
+    "status": "pass"
+  },
+  "metrics": {
+    "area": 119.168,
+    "area_unit": "um^2 (sum of Liberty cell areas)",
+    "area_raw": "\"area\": 119.168",
+    "delay_ps": 474.45,
+    "delay_raw": "ABC: WireLoad = \"none\"  Gates =     86 (  1.2 %)   Cap =  5.0 ff (  6.6 %)   Area =      119.17 ( 86.0 %)   Delay =   474.45 ps  ( 20.9 %)",
+    "cell_count": 86,
+    "cell_mix": {
+      "AND2_X1": 7,
+      "AND3_X2": 1,
+      "AOI211_X1": 1,
+      "AOI21_X1": 3,
+      "AOI21_X2": 3,
+      "AOI221_X2": 1,
+      "AOI222_X2": 1,
+      "INV_X1": 1,
+      "NAND2_X1": 8,
+      "NOR2_X1": 13,
+      "NOR2_X2": 1,
+      "OAI211_X4": 1,
+      "OAI21_X1": 2,
+      "OAI21_X2": 2,
+      "OAI21_X4": 2,
+      "OAI22_X1": 2,
+      "OR2_X1": 8,
+      "XNOR2_X1": 18,
+      "XOR2_X1": 11
+    }
+  },
+  "normalized": {
+    "area": 0.9956,
+    "delay": 0.9007
+  },
+  "gates_passed": true,
+  "gl_equivalence": "pass",
+  "classification": "accepted",
+  "reason": "passed every gate, meets the track constraint, not dominated by any valid design so far"
+}

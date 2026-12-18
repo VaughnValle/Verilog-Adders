@@ -1,0 +1,533 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.66 (git sha1 86f2ddebc-dirty, g++ 16.1.1 -march=x86-64-v3 -mtune=haswell -O3 -fno-plt -fexceptions -fstack-clash-protection -fcf-protection -mpclmul -ffile-prefix-map=/startdir/src=/usr/src/debug/yosys -fPIC -O3) [startdir/yosys at makepkg]
+
+-- Executing script file `KSA/area_track/iter_00/attempt_0/equiv/equiv_run.ys' --
+
+1. Executing Verilog-2005 frontend: KSA/baseline/adder16_baseline.v
+Parsing SystemVerilog input from `KSA/baseline/adder16_baseline.v' to AST representation.
+Generating RTLIL representation for module `\Square'.
+Generating RTLIL representation for module `\BigCircle'.
+Generating RTLIL representation for module `\SmallCircle'.
+Generating RTLIL representation for module `\Triangle'.
+Generating RTLIL representation for module `\KSA16'.
+Successfully finished Verilog frontend.
+
+2. Executing PREP pass.
+
+2.1. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1.1. Analyzing design hierarchy..
+Top module:  \KSA16
+Used module:     \Triangle
+Used module:     \SmallCircle
+Used module:     \BigCircle
+Used module:     \Square
+
+2.1.2. Analyzing design hierarchy..
+Top module:  \KSA16
+Used module:     \Triangle
+Used module:     \SmallCircle
+Used module:     \BigCircle
+Used module:     \Square
+Removed 0 unused modules.
+
+2.2. Executing PROC pass (convert processes to netlists).
+
+2.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+2.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+2.2.4. Executing PROC_INIT pass (extract init attributes).
+
+2.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+2.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+2.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+2.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+2.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module KSA16.
+Optimizing module Triangle.
+Optimizing module SmallCircle.
+Optimizing module BigCircle.
+Optimizing module Square.
+
+2.3. Executing FLATTEN pass (flatten design).
+Deleting now unused module Triangle.
+Deleting now unused module SmallCircle.
+Deleting now unused module BigCircle.
+Deleting now unused module Square.
+<suppressed ~97 debug messages>
+
+2.4. Executing FUTURE pass.
+
+2.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module KSA16.
+<suppressed ~1 debug messages>
+
+2.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \KSA16..
+Removed 15 unused cells and 222 unused wires.
+<suppressed ~43 debug messages>
+
+2.7. Executing CHECK pass (checking for obvious problems).
+Checking module KSA16...
+Found and reported 0 problems.
+
+2.8. Executing OPT pass (performing simple optimizations).
+
+2.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module KSA16.
+
+2.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\KSA16'.
+Computing hashes of 276 cells of `\KSA16'.
+Finding duplicate cells in `\KSA16'.
+Removed a total of 0 cells.
+
+2.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \KSA16..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+2.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \KSA16.
+Performed a total of 0 changes.
+
+2.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\KSA16'.
+Computing hashes of 276 cells of `\KSA16'.
+Finding duplicate cells in `\KSA16'.
+Removed a total of 0 cells.
+
+2.8.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \KSA16..
+
+2.8.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module KSA16.
+
+2.8.8. Finished fast OPT passes. (There is nothing left to do.)
+
+2.9. Executing WREDUCE pass (reducing word size of cells).
+
+2.10. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \KSA16..
+
+2.11. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+2.12. Executing OPT pass (performing simple optimizations).
+
+2.12.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module KSA16.
+
+2.12.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\KSA16'.
+Computing hashes of 276 cells of `\KSA16'.
+Finding duplicate cells in `\KSA16'.
+Removed a total of 0 cells.
+
+2.12.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \KSA16..
+
+2.12.4. Finished fast OPT passes.
+
+2.13. Executing SORT pass.
+
+2.14. Printing statistics.
+
+=== KSA16 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      476 wires
+      649 wire bits
+      476 public wires
+      649 public wire bits
+        4 ports
+       49 port bits
+      276 cells
+       99   $and
+       49   $or
+       97   $scopeinfo
+       31   $xor
+
+2.15. Executing CHECK pass (checking for obvious problems).
+Checking module KSA16...
+Found and reported 0 problems.
+Renaming module KSA16 to gold.
+
+3. Executing Verilog-2005 frontend: KSA/area_track/iter_00/attempt_0/candidate.v
+Parsing SystemVerilog input from `KSA/area_track/iter_00/attempt_0/candidate.v' to AST representation.
+Generating RTLIL representation for module `\Square'.
+Generating RTLIL representation for module `\BigCircle'.
+Generating RTLIL representation for module `\GrayCircle'.
+Generating RTLIL representation for module `\SmallCircle'.
+Generating RTLIL representation for module `\Triangle'.
+Generating RTLIL representation for module `\KSA16'.
+Successfully finished Verilog frontend.
+
+4. Executing PREP pass.
+
+4.1. Executing HIERARCHY pass (managing design hierarchy).
+
+4.1.1. Analyzing design hierarchy..
+Top module:  \KSA16
+Used module:     \Triangle
+Used module:     \SmallCircle
+Used module:     \GrayCircle
+Used module:     \BigCircle
+Used module:     \Square
+
+4.1.2. Analyzing design hierarchy..
+Top module:  \KSA16
+Used module:     \Triangle
+Used module:     \SmallCircle
+Used module:     \GrayCircle
+Used module:     \BigCircle
+Used module:     \Square
+Removed 0 unused modules.
+
+4.2. Executing PROC pass (convert processes to netlists).
+
+4.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+4.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+4.2.4. Executing PROC_INIT pass (extract init attributes).
+
+4.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+4.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+4.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+4.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+4.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+4.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+4.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module KSA16.
+Optimizing module Triangle.
+Optimizing module SmallCircle.
+Optimizing module GrayCircle.
+Optimizing module BigCircle.
+Optimizing module Square.
+
+4.3. Executing FLATTEN pass (flatten design).
+Deleting now unused module Triangle.
+Deleting now unused module SmallCircle.
+Deleting now unused module GrayCircle.
+Deleting now unused module BigCircle.
+Deleting now unused module Square.
+<suppressed ~80 debug messages>
+
+4.4. Executing FUTURE pass.
+
+4.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module KSA16.
+<suppressed ~1 debug messages>
+
+4.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \KSA16..
+Removed 0 unused cells and 114 unused wires.
+<suppressed ~1 debug messages>
+
+4.7. Executing CHECK pass (checking for obvious problems).
+Checking module KSA16...
+Found and reported 0 problems.
+
+4.8. Executing OPT pass (performing simple optimizations).
+
+4.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module KSA16.
+
+4.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\KSA16'.
+Computing hashes of 208 cells of `\KSA16'.
+Finding duplicate cells in `\KSA16'.
+Removed a total of 0 cells.
+
+4.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \KSA16..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+4.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \KSA16.
+Performed a total of 0 changes.
+
+4.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\KSA16'.
+Computing hashes of 208 cells of `\KSA16'.
+Finding duplicate cells in `\KSA16'.
+Removed a total of 0 cells.
+
+4.8.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \KSA16..
+
+4.8.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module KSA16.
+
+4.8.8. Finished fast OPT passes. (There is nothing left to do.)
+
+4.9. Executing WREDUCE pass (reducing word size of cells).
+
+4.10. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \KSA16..
+
+4.11. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+4.12. Executing OPT pass (performing simple optimizations).
+
+4.12.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module KSA16.
+
+4.12.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\KSA16'.
+Computing hashes of 208 cells of `\KSA16'.
+Finding duplicate cells in `\KSA16'.
+Removed a total of 0 cells.
+
+4.12.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \KSA16..
+
+4.12.4. Finished fast OPT passes.
+
+4.13. Executing SORT pass.
+
+4.14. Printing statistics.
+
+=== KSA16 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      354 wires
+      534 wire bits
+      339 public wires
+      519 public wire bits
+        4 ports
+       49 port bits
+      208 cells
+       65   $and
+       32   $or
+       80   $scopeinfo
+       31   $xor
+
+4.15. Executing CHECK pass (checking for obvious problems).
+Checking module KSA16...
+Found and reported 0 problems.
+Renaming module KSA16 to gate.
+
+5. Executing EQUIV_MAKE pass (creating equiv checking module).
+Presumably equivalent wires: b_gold (\b_gold), b_gate (\b_gate) -> b
+Presumably equivalent wires: cout_gold (\cout_gold), cout_gate (\cout_gate) -> cout
+Presumably equivalent wires: sum_gold ({ $auto$rename.cc:496:execute$974_gold $auto$rename.cc:496:execute$971_gold $auto$rename.cc:496:execute$968_gold $auto$rename.cc:496:execute$965_gold $auto$rename.cc:496:execute$962_gold $auto$rename.cc:496:execute$959_gold $auto$rename.cc:496:execute$998_gold $auto$rename.cc:496:execute$995_gold $auto$rename.cc:496:execute$992_gold $auto$rename.cc:496:execute$989_gold $auto$rename.cc:496:execute$986_gold $auto$rename.cc:496:execute$983_gold $auto$rename.cc:496:execute$980_gold $auto$rename.cc:496:execute$977_gold $auto$rename.cc:496:execute$956_gold $auto$rename.cc:496:execute$531_gold }), sum_gate ({ $auto$rename.cc:496:execute$502_gate $auto$rename.cc:496:execute$499_gate $auto$rename.cc:496:execute$496_gate $auto$rename.cc:496:execute$493_gate $auto$rename.cc:496:execute$490_gate $auto$rename.cc:496:execute$487_gate $auto$rename.cc:496:execute$526_gate $auto$rename.cc:496:execute$523_gate $auto$rename.cc:496:execute$520_gate $auto$rename.cc:496:execute$517_gate $auto$rename.cc:496:execute$514_gate $auto$rename.cc:496:execute$511_gate $auto$rename.cc:496:execute$508_gate $auto$rename.cc:496:execute$505_gate $auto$rename.cc:496:execute$484_gate $auto$rename.cc:496:execute$418_gate }) -> sum
+Presumably equivalent wires: a_gold (\a_gold), a_gate (\a_gate) -> a
+Presumably equivalent cells: bc1_11_gold bc1_11_gate ($scopeinfo) -> bc1_11
+Presumably equivalent cells: bc1_13_gold bc1_13_gate ($scopeinfo) -> bc1_13
+Presumably equivalent cells: bc1_15_gold bc1_15_gate ($scopeinfo) -> bc1_15
+Presumably equivalent cells: bc1_3_gold bc1_3_gate ($scopeinfo) -> bc1_3
+Presumably equivalent cells: bc1_5_gold bc1_5_gate ($scopeinfo) -> bc1_5
+Presumably equivalent cells: bc1_7_gold bc1_7_gate ($scopeinfo) -> bc1_7
+Presumably equivalent cells: bc1_9_gold bc1_9_gate ($scopeinfo) -> bc1_9
+Presumably equivalent cells: bc2_11_gold bc2_11_gate ($scopeinfo) -> bc2_11
+Presumably equivalent cells: bc2_13_gold bc2_13_gate ($scopeinfo) -> bc2_13
+Presumably equivalent cells: bc2_15_gold bc2_15_gate ($scopeinfo) -> bc2_15
+Presumably equivalent cells: bc2_5_gold bc2_5_gate ($scopeinfo) -> bc2_5
+Presumably equivalent cells: bc2_7_gold bc2_7_gate ($scopeinfo) -> bc2_7
+Presumably equivalent cells: bc2_9_gold bc2_9_gate ($scopeinfo) -> bc2_9
+Presumably equivalent cells: bc3_11_gold bc3_11_gate ($scopeinfo) -> bc3_11
+Presumably equivalent cells: bc3_13_gold bc3_13_gate ($scopeinfo) -> bc3_13
+Presumably equivalent cells: bc3_15_gold bc3_15_gate ($scopeinfo) -> bc3_15
+Presumably equivalent cells: bc3_9_gold bc3_9_gate ($scopeinfo) -> bc3_9
+Presumably equivalent cells: sc0_gold sc0_gate ($scopeinfo) -> sc0
+Presumably equivalent cells: sc1_gold sc1_gate ($scopeinfo) -> sc1
+Presumably equivalent cells: sc10_gold sc10_gate ($scopeinfo) -> sc10
+Presumably equivalent cells: sc11_gold sc11_gate ($scopeinfo) -> sc11
+Presumably equivalent cells: sc12_gold sc12_gate ($scopeinfo) -> sc12
+Presumably equivalent cells: sc13_gold sc13_gate ($scopeinfo) -> sc13
+Presumably equivalent cells: sc14_gold sc14_gate ($scopeinfo) -> sc14
+Presumably equivalent cells: sc15_gold sc15_gate ($scopeinfo) -> sc15
+Presumably equivalent cells: sc2_gold sc2_gate ($scopeinfo) -> sc2
+Presumably equivalent cells: sc3_gold sc3_gate ($scopeinfo) -> sc3
+Presumably equivalent cells: sc4_gold sc4_gate ($scopeinfo) -> sc4
+Presumably equivalent cells: sc5_gold sc5_gate ($scopeinfo) -> sc5
+Presumably equivalent cells: sc6_gold sc6_gate ($scopeinfo) -> sc6
+Presumably equivalent cells: sc7_gold sc7_gate ($scopeinfo) -> sc7
+Presumably equivalent cells: sc8_gold sc8_gate ($scopeinfo) -> sc8
+Presumably equivalent cells: sc9_gold sc9_gate ($scopeinfo) -> sc9
+Presumably equivalent cells: sq0_gold sq0_gate ($scopeinfo) -> sq0
+Presumably equivalent cells: sq1_gold sq1_gate ($scopeinfo) -> sq1
+Presumably equivalent cells: sq10_gold sq10_gate ($scopeinfo) -> sq10
+Presumably equivalent cells: sq11_gold sq11_gate ($scopeinfo) -> sq11
+Presumably equivalent cells: sq12_gold sq12_gate ($scopeinfo) -> sq12
+Presumably equivalent cells: sq13_gold sq13_gate ($scopeinfo) -> sq13
+Presumably equivalent cells: sq14_gold sq14_gate ($scopeinfo) -> sq14
+Presumably equivalent cells: sq15_gold sq15_gate ($scopeinfo) -> sq15
+Presumably equivalent cells: sq2_gold sq2_gate ($scopeinfo) -> sq2
+Presumably equivalent cells: sq3_gold sq3_gate ($scopeinfo) -> sq3
+Presumably equivalent cells: sq4_gold sq4_gate ($scopeinfo) -> sq4
+Presumably equivalent cells: sq5_gold sq5_gate ($scopeinfo) -> sq5
+Presumably equivalent cells: sq6_gold sq6_gate ($scopeinfo) -> sq6
+Presumably equivalent cells: sq7_gold sq7_gate ($scopeinfo) -> sq7
+Presumably equivalent cells: sq8_gold sq8_gate ($scopeinfo) -> sq8
+Presumably equivalent cells: sq9_gold sq9_gate ($scopeinfo) -> sq9
+Presumably equivalent cells: tr0_gold tr0_gate ($scopeinfo) -> tr0
+Presumably equivalent cells: tr1_gold tr1_gate ($scopeinfo) -> tr1
+Presumably equivalent cells: tr10_gold tr10_gate ($scopeinfo) -> tr10
+Presumably equivalent cells: tr11_gold tr11_gate ($scopeinfo) -> tr11
+Presumably equivalent cells: tr12_gold tr12_gate ($scopeinfo) -> tr12
+Presumably equivalent cells: tr13_gold tr13_gate ($scopeinfo) -> tr13
+Presumably equivalent cells: tr14_gold tr14_gate ($scopeinfo) -> tr14
+Presumably equivalent cells: tr15_gold tr15_gate ($scopeinfo) -> tr15
+Presumably equivalent cells: tr2_gold tr2_gate ($scopeinfo) -> tr2
+Presumably equivalent cells: tr3_gold tr3_gate ($scopeinfo) -> tr3
+Presumably equivalent cells: tr4_gold tr4_gate ($scopeinfo) -> tr4
+Presumably equivalent cells: tr5_gold tr5_gate ($scopeinfo) -> tr5
+Presumably equivalent cells: tr6_gold tr6_gate ($scopeinfo) -> tr6
+Presumably equivalent cells: tr7_gold tr7_gate ($scopeinfo) -> tr7
+Presumably equivalent cells: tr8_gold tr8_gate ($scopeinfo) -> tr8
+Presumably equivalent cells: tr9_gold tr9_gate ($scopeinfo) -> tr9
+Setting undriven nets to undef: $auto$rename.cc:496:execute$852_gold [0]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$853_gold [1:0]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$854_gold [3:0]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$382_gate [3:0]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$382_gate [5]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$382_gate [7]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$382_gate [9]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$381_gate [1:0]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$381_gate [3]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$381_gate [5]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$381_gate [7]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$381_gate [9]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$381_gate [11]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$380_gate [1:0]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$380_gate [3]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$380_gate [5]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$380_gate [7]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$380_gate [9]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$380_gate [11]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$380_gate [13]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$378_gate [1]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$378_gate [3]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$378_gate [5]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$378_gate [7]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$378_gate [9]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$378_gate [11]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$317_gate [1]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$317_gate [3]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$317_gate [5]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$316_gate [1]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$316_gate [3]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$316_gate [5]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$316_gate [7]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$316_gate [9]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$315_gate [1]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$315_gate [3]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$315_gate [5]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$315_gate [7]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$315_gate [9]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$315_gate [11]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$314_gate [1]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$314_gate [3]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$314_gate [5]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$314_gate [7]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$314_gate [9]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$314_gate [11]
+Setting undriven nets to undef: $auto$rename.cc:496:execute$314_gate [13]
+
+6. Executing HIERARCHY pass (managing design hierarchy).
+
+6.1. Analyzing design hierarchy..
+Top module:  \equiv
+
+6.2. Analyzing design hierarchy..
+Top module:  \equiv
+Removing unused module `\gate'.
+Removing unused module `\gold'.
+Removed 2 unused modules.
+
+7. Executing EQUIV_SIMPLE pass.
+Found 17 unproven $equiv cells (2 groups) in equiv:
+ Grouping SAT models for \sum:
+  Trying to prove $equiv for \sum [0]:ezsat
+ success!
+  Trying to prove $equiv for \sum [1]:ezsat
+ success!
+  Trying to prove $equiv for \sum [2]:ezsat
+ success!
+  Trying to prove $equiv for \sum [3]:ezsat
+ success!
+  Trying to prove $equiv for \sum [4]:ezsat
+ success!
+  Trying to prove $equiv for \sum [5]:ezsat
+ success!
+  Trying to prove $equiv for \sum [6]:ezsat
+ success!
+  Trying to prove $equiv for \sum [7]:ezsat
+ success!
+  Trying to prove $equiv for \sum [8]:ezsat
+ success!
+  Trying to prove $equiv for \sum [9]:ezsat
+ success!
+  Trying to prove $equiv for \sum [10]:ezsat
+ success!
+  Trying to prove $equiv for \sum [11]:ezsat
+ success!
+  Trying to prove $equiv for \sum [12]:ezsat
+ success!
+  Trying to prove $equiv for \sum [13]:ezsat
+ success!
+  Trying to prove $equiv for \sum [14]:ezsat
+ success!
+  Trying to prove $equiv for \sum [15]:ezsat
+ success!
+  Trying to prove $equiv for \cout:ezsat
+ success!
+Proved 17 previously unproven $equiv cells.
+
+8. Executing EQUIV_STATUS pass.
+Found 17 $equiv cells in equiv:
+  Of those cells 17 are proven and 0 are unproven.
+  Equivalence successfully proven!
+
+End of script. Logfile hash: 4e18159954, time: 0.04s, user: 0.04s, system: 0.00s, MEM: 35.91 MB peak
+Yosys 0.66 (git sha1 86f2ddebc-dirty, g++ 16.1.1 -march=x86-64-v3 -mtune=haswell -O3 -fno-plt -fexceptions -fstack-clash-protection -fcf-protection -mpclmul -ffile-prefix-map=/startdir/src=/usr/src/debug/yosys -fPIC -O3) [startdir/yosys at makepkg]
+Time spent: 18% 1x equiv_simple (0 sec), 18% 4x read_verilog (0 sec), ...
+
+# command: (cd HW/Project2; yosys -q -l KSA/area_track/iter_00/attempt_0/equiv/equiv.log KSA/area_track/iter_00/attempt_0/equiv/equiv_run.ys)  exit 0

@@ -1,0 +1,6 @@
+$ (cd HW/Project2; vvp KSA/delay_track/iter_01/attempt_0/build/regression.vvp)
+RESULT: 1044/1044 passed, 0 failed
+*** ALL TESTS PASSED ***
+KSA/baseline/regression_tb.v:1074: $finish called at 10440000 (1ps)
+[exit 0, 0.04s]
+

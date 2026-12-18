@@ -1,0 +1,122 @@
+{
+  "architecture": "CSkipA",
+  "track": "delay",
+  "iteration": 2,
+  "parent": "iter_00",
+  "timestamp": "2026-12-18T01:28:47",
+  "final_attempt": "attempt_0",
+  "attempts": 1,
+  "syntax_retries": 0,
+  "llm": {
+    "model": "claude-opus-5-5 via Claude Code subagent (general-purpose); no sampling controls exposed",
+    "note": "Course Portkey key expired at end of semester; instructor approved using the student's own LLM. Each prompt is passed verbatim to a fresh subagent instructed to use no tools except writing its answer to response.md."
+  },
+  "llm_hypothesis": "The parent's critical path is the uniform 4-4-4-4 carry-skip worst case: a full ripple through block 0, the skip muxes, then a full ripple through block 3 to sum[15]. Repartitioning into five variable-size blocks 2-3-4-4-3 (small blocks at both ends, larger in the middle) while keeping every non-first block's carry-in-independent generate chain shortens the end ripples (2 and 3 bits instead of 4 each) at the cost of one extra 1-stage skip mux. In unit carry-stage terms that cuts the worst path from about 10 to about 9 stages, and no middle-block path gets longer than that. Area rises a little for the extra skip unit and generate chain, but stays well under 1.25 x A0.",
+  "llm_change_summary": "I replaced the fixed 4-bit RCA4/RCA4Gen/SkipLogic modules with parameterised RCA #(N), RCAGen #(N) and SkipLogic #(N), all built from the same FA cell. The top level now has five blocks: [1:0], [4:2], [8:5], [12:9] and [15:13]. Block 0 (carry-in 0) uses its ripple carry-out as before. Blocks 1-4 each feed their skip mux with a carry-in-independent generate from an RCAGen chain, as in the parent. This differs from iter_01, which dropped the separate generate chains (85 cells) and so let ABC ripple through the skip muxes again. Here every block keeps a cin-independent generate. The FA cell and the skip mux equations are unchanged.",
+  "student_explanation": "Parameterized ripple, generate and skip modules implement the same 2-3-4-4-3 split as D1. Both designs already compute separate block generates, so the rewrite repeated D1\u2019s 85 cells and 448.04 ps.",
+  "hashes": {
+    "rtl": "42d8d65e5dc18feb373c5d4dfe29e7762ff3809b78c43771a2e96a05826f5ae4",
+    "baseline": "7517db3d61ec4f260cece69971bdb35a9088b1b517aad71cb79c44a338680f01",
+    "synth_script_template": "7f0464057de50b1c080341e3b7a45e46f23e8347495c277c037c35836531d2e3",
+    "abc_constr": "57947f140a2ab2795e7318aa70cae726825234738d67366df3b0a149660efb22",
+    "liberty": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1"
+  },
+  "compile": "pass",
+  "compile_warnings": [],
+  "simulation": "pass",
+  "regression": {
+    "vectors_passed": 1043,
+    "vectors_total": 1043,
+    "vectors_failed": 0,
+    "first_mismatches": [],
+    "compile_log": "CSkipA/delay_track/iter_02/attempt_0/compile.log",
+    "sim_log": "CSkipA/delay_track/iter_02/attempt_0/sim.log"
+  },
+  "equivalence": {
+    "status": "pass",
+    "exit": 0,
+    "equiv_cells": 17,
+    "unproven": 0,
+    "script": "CSkipA/delay_track/iter_02/attempt_0/equiv/equiv_run.ys",
+    "log": "CSkipA/delay_track/iter_02/attempt_0/equiv/equiv.log",
+    "unproven_examples": [],
+    "pdf_original_template": {
+      "status": "fail",
+      "exit": 1,
+      "equiv_cells": 93,
+      "unproven": 63,
+      "unproven_examples": [
+        "\\sum_gold [6]",
+        "\\sum_gold [5]",
+        "\\sum_gold [3]",
+        "\\sum_gold [2]",
+        "\\skip3.cout_gold \\skip3.cout_gate",
+        "\\skip3.b_gold [3]"
+      ],
+      "log": "CSkipA/delay_track/iter_02/attempt_0/equiv/equiv_pdf_original.log"
+    }
+  },
+  "arch_guard": {
+    "status": "pass",
+    "problems": [],
+    "instance_counts": {
+      "FA": 2,
+      "RCA": 5,
+      "SkipLogic": 5,
+      "RCAGen": 4
+    }
+  },
+  "synthesis": {
+    "exit": 0,
+    "script": "CSkipA/delay_track/iter_02/attempt_0/synth/synth_run.ys",
+    "log": "CSkipA/delay_track/iter_02/attempt_0/synth/yosys.log",
+    "command": "yosys -q -l CSkipA/delay_track/iter_02/attempt_0/synth/yosys.log CSkipA/delay_track/iter_02/attempt_0/synth/synth_run.ys",
+    "delay_target_ps": 220,
+    "hashes": {
+      "synth_script_template": "7f0464057de50b1c080341e3b7a45e46f23e8347495c277c037c35836531d2e3",
+      "abc_constr": "57947f140a2ab2795e7318aa70cae726825234738d67366df3b0a149660efb22",
+      "liberty": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1"
+    },
+    "status": "pass"
+  },
+  "metrics": {
+    "area": 132.734,
+    "area_unit": "um^2 (sum of Liberty cell areas)",
+    "area_raw": "\"area\": 132.734",
+    "delay_ps": 448.04,
+    "delay_raw": "ABC: WireLoad = \"none\"  Gates =     85 (  2.4 %)   Cap =  5.7 ff ( 12.2 %)   Area =      132.73 ( 76.5 %)   Delay =   448.04 ps  ( 25.9 %)",
+    "cell_count": 85,
+    "cell_mix": {
+      "AND2_X1": 10,
+      "AND3_X1": 4,
+      "AOI21_X1": 1,
+      "AOI21_X2": 2,
+      "AOI21_X4": 5,
+      "AOI22_X1": 1,
+      "BUF_X1": 2,
+      "NAND2_X1": 13,
+      "NAND3_X2": 1,
+      "NOR2_X1": 7,
+      "OAI211_X1": 1,
+      "OAI21_X1": 1,
+      "OAI21_X2": 1,
+      "OAI21_X4": 6,
+      "OAI221_X1": 1,
+      "OAI22_X1": 2,
+      "OR3_X1": 4,
+      "OR4_X1": 1,
+      "XNOR2_X1": 10,
+      "XNOR2_X2": 1,
+      "XOR2_X1": 9,
+      "XOR2_X2": 2
+    }
+  },
+  "normalized": {
+    "area": 1.0331,
+    "delay": 1.0071
+  },
+  "gates_passed": true,
+  "gl_equivalence": "pass",
+  "classification": "dominated",
+  "reason": "valid and within the constraint, but no better than baseline, delay iter_00, delay iter_01 in either area or delay"
+}

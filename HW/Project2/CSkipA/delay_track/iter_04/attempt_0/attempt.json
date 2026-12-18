@@ -1,0 +1,23 @@
+{
+  "attempt": 0,
+  "kind": "proposal",
+  "prepared": "2026-12-18T01:29:55",
+  "model": "claude-opus-5-5 via Claude Code subagent (general-purpose); no sampling controls exposed",
+  "note": "Course Portkey key expired at end of semester; instructor approved using the student's own LLM. Each prompt is passed verbatim to a fresh subagent instructed to use no tools except writing its answer to response.md.",
+  "responded": "2026-12-18T01:30:49",
+  "hypothesis": "Now that every skipped block's generate is computed independently of its carry-in (iter_03), crossing a block costs only one AND-OR level, so the critical path is set by the first block's full ripple (b[1] -> c4) plus the ripple inside the block that receives the late carry (sum[11]/sum[15]). Earlier variable sizing (iter_02) failed only because its parent still had carry-in-dependent skip muxes. Repartitioning into five blocks 2-3-4-4-3 (short ripple at both ends, one extra one-level skip in the middle) should cut the worst path from about 10 to about 8 logic levels. The cost is one extra Gen/Skip pair, roughly 5-8 um^2, which keeps A well under 160.6 um^2.",
+  "change_summary": "Replaced the fixed 4-bit RCA4/RCA4Gen/SkipLogic modules with parameterised RCA #(N), RCAGen #(N) and SkipLogic #(N) built from the same FA cell. Changed the partition from 4-4-4-4 to 5 blocks of 2-3-4-4-3 bits: [1:0], [4:2], [8:5], [12:9], [15:13]. Block 0 (carry-in constant 0) still has no skip unit, and its ripple carry-out drives block 1 directly. Blocks 1-4 each keep a cin-independent generate (RCAGen with cin = 0) and a skip mux `P ? cin : G`. The FA equations and the skip mux form are unchanged.",
+  "rtl_sha256": "e15a49f8cf1af744cbd23b6e0e1f98e611e5045f8883d890afd61667ddfeb030",
+  "regression": {
+    "compile": "pass",
+    "compile_log": "CSkipA/delay_track/iter_04/attempt_0/compile.log",
+    "compile_warnings": [],
+    "compile_output": "warning: Some design elements have no explicit time unit and/or\n       : time precision. This may cause confusing timing results.\n       : Affected design elements are:\n       :   -- module CSkipA16 declared here: CSkipA/delay_track/iter_04/attempt_0/candidate.v:56\n       :   -- module FA declared here: CSkipA/delay_track/iter_04/attempt_0/candidate.v:1\n       :   -- module RCA declared here: CSkipA/delay_track/iter_04/attempt_0/candidate.v:26\n       :   -- module RCAGen declared here: CSkipA/delay_track/iter_04/attempt_0/candidate.v:42\n       :   -- module SkipLogic declared here: CSkipA/delay_track/iter_04/attempt_0/candidate.v:13",
+    "simulation": "pass",
+    "sim_log": "CSkipA/delay_track/iter_04/attempt_0/sim.log",
+    "vectors_passed": 1043,
+    "vectors_total": 1043,
+    "vectors_failed": 0,
+    "first_mismatches": []
+  }
+}

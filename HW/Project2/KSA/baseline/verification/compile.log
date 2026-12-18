@@ -1,0 +1,11 @@
+$ (cd HW/Project2; iverilog -g2012 -Wall -s adder16_tb_regression -o KSA/baseline/verification/build/regression.vvp KSA/baseline/adder16_baseline.v KSA/baseline/regression_tb.v)
+warning: Some design elements have no explicit time unit and/or
+       : time precision. This may cause confusing timing results.
+       : Affected design elements are:
+       :   -- module BigCircle declared here: KSA/baseline/adder16_baseline.v:6
+       :   -- module KSA16 declared here: KSA/baseline/adder16_baseline.v:21
+       :   -- module SmallCircle declared here: KSA/baseline/adder16_baseline.v:13
+       :   -- module Square declared here: KSA/baseline/adder16_baseline.v:1
+       :   -- module Triangle declared here: KSA/baseline/adder16_baseline.v:17
+[exit 0, 0.01s]
+

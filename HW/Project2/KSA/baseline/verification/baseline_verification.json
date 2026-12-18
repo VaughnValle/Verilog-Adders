@@ -1,0 +1,41 @@
+{
+  "regression": {
+    "compile": "pass",
+    "compile_log": "KSA/baseline/verification/compile.log",
+    "compile_warnings": [],
+    "compile_output": "warning: Some design elements have no explicit time unit and/or\n       : time precision. This may cause confusing timing results.\n       : Affected design elements are:\n       :   -- module BigCircle declared here: KSA/baseline/adder16_baseline.v:6\n       :   -- module KSA16 declared here: KSA/baseline/adder16_baseline.v:21\n       :   -- module SmallCircle declared here: KSA/baseline/adder16_baseline.v:13\n       :   -- module Square declared here: KSA/baseline/adder16_baseline.v:1\n       :   -- module Triangle declared here: KSA/baseline/adder16_baseline.v:17",
+    "simulation": "pass",
+    "sim_log": "KSA/baseline/verification/sim.log",
+    "vectors_passed": 1044,
+    "vectors_total": 1044,
+    "vectors_failed": 0,
+    "first_mismatches": []
+  },
+  "self_equivalence": {
+    "status": "pass",
+    "exit": 0,
+    "equiv_cells": 17,
+    "unproven": 0,
+    "script": "KSA/baseline/verification/equiv/equiv_run.ys",
+    "log": "KSA/baseline/verification/equiv/equiv.log",
+    "unproven_examples": [],
+    "pdf_original_template": {
+      "status": "pass",
+      "exit": 0,
+      "equiv_cells": 610,
+      "unproven": 0,
+      "unproven_examples": [],
+      "log": "KSA/baseline/verification/equiv/equiv_pdf_original.log"
+    }
+  },
+  "arch_guard": {
+    "status": "pass",
+    "problems": [],
+    "instance_counts": {
+      "Square": 16,
+      "BigCircle": 49,
+      "SmallCircle": 16,
+      "Triangle": 16
+    }
+  }
+}

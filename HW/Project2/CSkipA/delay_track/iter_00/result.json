@@ -1,0 +1,120 @@
+{
+  "architecture": "CSkipA",
+  "track": "delay",
+  "iteration": 0,
+  "parent": "baseline",
+  "timestamp": "2026-12-18T01:26:25",
+  "final_attempt": "attempt_0",
+  "attempts": 1,
+  "syntax_retries": 0,
+  "llm": {
+    "model": "claude-opus-5-5 via Claude Code subagent (general-purpose); no sampling controls exposed",
+    "note": "Course Portkey key expired at end of semester; instructor approved using the student's own LLM. Each prompt is passed verbatim to a fresh subagent instructed to use no tools except writing its answer to response.md."
+  },
+  "llm_hypothesis": "The 16-stage critical path (one AOI/OAI pair per bit from b[1] to sum[15]) shows ABC sees a pure ripple: the textbook skip mux `P ? cin : ripple_cout` is logically redundant because ripple_cout already equals cin when P=1, so the skip is only a false path, which synthesis drops and static timing ignores anyway. Feeding the skip mux's \"else\" input with a cin-independent block generate (the block's ripple carry-out computed with carry-in 0, which is correct whenever P=0) makes the skip path real, so the inter-block carry sees one mux stage per block (about 4 + 1 + 1 + 4 + XOR, roughly 10 stages instead of 16). The cost is three small carry-only chains, about 12-18 um^2, which stays under the 160.598 um^2 limit.",
+  "llm_change_summary": "Added module `RCA4Gen`, a 4-bit ripple chain of `FA` instances with carry-in tied to 1'b0 and the sum outputs unused, so it computes only the block generate G. In blocks 1-3, the skip unit's `cout` input now comes from that block's `RCA4Gen` instead of from the real ripple chain's carry-out, so `cin_next = P ? cin : G`, which is functionally identical to the true carry-out. In block 0 (carry-in 0) the real ripple carry-out already equals G, so it is kept. The `FA`, `SkipLogic`, `RCA4` and top-level interface are unchanged, and there are still 4 skip units.",
+  "student_explanation": "Blocks 1\u20133 compute a second carry with cin tied low. This lets each skip unit choose between the real incoming carry and a local generate that can settle independently. The critical path fell from 16 cells to 13.",
+  "hashes": {
+    "rtl": "4515ef4533f6ddbe5ff659d2b4caa789213628207dd7bcf9fedd57239de37c9e",
+    "baseline": "7517db3d61ec4f260cece69971bdb35a9088b1b517aad71cb79c44a338680f01",
+    "synth_script_template": "7f0464057de50b1c080341e3b7a45e46f23e8347495c277c037c35836531d2e3",
+    "abc_constr": "57947f140a2ab2795e7318aa70cae726825234738d67366df3b0a149660efb22",
+    "liberty": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1"
+  },
+  "compile": "pass",
+  "compile_warnings": [],
+  "simulation": "pass",
+  "regression": {
+    "vectors_passed": 1043,
+    "vectors_total": 1043,
+    "vectors_failed": 0,
+    "first_mismatches": [],
+    "compile_log": "CSkipA/delay_track/iter_00/attempt_0/compile.log",
+    "sim_log": "CSkipA/delay_track/iter_00/attempt_0/sim.log"
+  },
+  "equivalence": {
+    "status": "pass",
+    "exit": 0,
+    "equiv_cells": 17,
+    "unproven": 0,
+    "script": "CSkipA/delay_track/iter_00/attempt_0/equiv/equiv_run.ys",
+    "log": "CSkipA/delay_track/iter_00/attempt_0/equiv/equiv.log",
+    "unproven_examples": [],
+    "pdf_original_template": {
+      "status": "fail",
+      "exit": 1,
+      "equiv_cells": 283,
+      "unproven": 3,
+      "unproven_examples": [
+        "\\skip2.cout_gold \\skip2.cout_gate",
+        "\\skip1.cout_gold \\skip1.cout_gate",
+        "\\skip3.cout_gold \\skip3.cout_gate"
+      ],
+      "log": "CSkipA/delay_track/iter_00/attempt_0/equiv/equiv_pdf_original.log"
+    }
+  },
+  "arch_guard": {
+    "status": "pass",
+    "problems": [],
+    "instance_counts": {
+      "FA": 8,
+      "RCA4": 4,
+      "SkipLogic": 4,
+      "RCA4Gen": 3
+    }
+  },
+  "synthesis": {
+    "exit": 0,
+    "script": "CSkipA/delay_track/iter_00/attempt_0/synth/synth_run.ys",
+    "log": "CSkipA/delay_track/iter_00/attempt_0/synth/yosys.log",
+    "command": "yosys -q -l CSkipA/delay_track/iter_00/attempt_0/synth/yosys.log CSkipA/delay_track/iter_00/attempt_0/synth/synth_run.ys",
+    "delay_target_ps": 220,
+    "hashes": {
+      "synth_script_template": "7f0464057de50b1c080341e3b7a45e46f23e8347495c277c037c35836531d2e3",
+      "abc_constr": "57947f140a2ab2795e7318aa70cae726825234738d67366df3b0a149660efb22",
+      "liberty": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1"
+    },
+    "status": "pass"
+  },
+  "metrics": {
+    "area": 129.276,
+    "area_unit": "um^2 (sum of Liberty cell areas)",
+    "area_raw": "\"area\": 129.276",
+    "delay_ps": 394.16,
+    "delay_raw": "ABC: WireLoad = \"none\"  Gates =     89 (  2.2 %)   Cap =  5.4 ff ( 10.7 %)   Area =      129.28 ( 77.5 %)   Delay =   394.16 ps  ( 33.7 %)",
+    "cell_count": 89,
+    "cell_mix": {
+      "AND2_X1": 6,
+      "AND2_X2": 1,
+      "AOI211_X1": 2,
+      "AOI21_X1": 2,
+      "AOI21_X2": 3,
+      "AOI21_X4": 3,
+      "AOI221_X1": 1,
+      "INV_X1": 2,
+      "NAND2_X1": 12,
+      "NAND3_X1": 1,
+      "NOR2_X1": 11,
+      "NOR2_X2": 1,
+      "NOR3_X1": 1,
+      "NOR4_X1": 1,
+      "OAI21_X1": 2,
+      "OAI21_X2": 3,
+      "OAI21_X4": 4,
+      "OR2_X1": 3,
+      "OR2_X2": 1,
+      "XNOR2_X1": 18,
+      "XNOR2_X2": 1,
+      "XOR2_X1": 8,
+      "XOR2_X2": 2
+    }
+  },
+  "normalized": {
+    "area": 1.0062,
+    "delay": 0.886
+  },
+  "gates_passed": true,
+  "gl_equivalence": "pass",
+  "classification": "accepted",
+  "reason": "passed every gate, meets the track constraint, not dominated by any valid design so far"
+}

@@ -1,0 +1,465 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.66 (git sha1 86f2ddebc-dirty, g++ 16.1.1 -march=x86-64-v3 -mtune=haswell -O3 -fno-plt -fexceptions -fstack-clash-protection -fcf-protection -mpclmul -ffile-prefix-map=/startdir/src=/usr/src/debug/yosys -fPIC -O3) [startdir/yosys at makepkg]
+
+-- Executing script file `CSkipA/delay_track/iter_01/attempt_0/synth/synth_run.ys' --
+
+1. Executing Liberty frontend: lib/NangateOpenCellLibrary_typical.lib
+Imported 135 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: CSkipA/delay_track/iter_01/attempt_0/candidate.v
+Parsing SystemVerilog input from `CSkipA/delay_track/iter_01/attempt_0/candidate.v' to AST representation.
+Generating RTLIL representation for module `\FA'.
+Generating RTLIL representation for module `\SkipLogic2'.
+Generating RTLIL representation for module `\SkipLogic3'.
+Generating RTLIL representation for module `\SkipLogic'.
+Generating RTLIL representation for module `\RCA2'.
+Generating RTLIL representation for module `\RCA3'.
+Generating RTLIL representation for module `\RCA4'.
+Generating RTLIL representation for module `\RCA3Gen'.
+Generating RTLIL representation for module `\RCA4Gen'.
+Generating RTLIL representation for module `\CSkipA16'.
+Successfully finished Verilog frontend.
+
+3. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1. Analyzing design hierarchy..
+Top module:  \CSkipA16
+Used module:     \SkipLogic3
+Used module:     \RCA3Gen
+Used module:         \FA
+Used module:     \RCA3
+Used module:     \SkipLogic
+Used module:     \RCA4Gen
+Used module:     \RCA4
+Used module:     \SkipLogic2
+Used module:     \RCA2
+
+3.2. Analyzing design hierarchy..
+Top module:  \CSkipA16
+Used module:     \SkipLogic3
+Used module:     \RCA3Gen
+Used module:         \FA
+Used module:     \RCA3
+Used module:     \SkipLogic
+Used module:     \RCA4Gen
+Used module:     \RCA4
+Used module:     \SkipLogic2
+Used module:     \RCA2
+Removed 0 unused modules.
+
+4. Executing FLATTEN pass (flatten design).
+Deleting now unused module RCA4Gen.
+Deleting now unused module RCA3Gen.
+Deleting now unused module RCA4.
+Deleting now unused module RCA3.
+Deleting now unused module RCA2.
+Deleting now unused module SkipLogic.
+Deleting now unused module SkipLogic3.
+Deleting now unused module SkipLogic2.
+Deleting now unused module FA.
+<suppressed ~30 debug messages>
+
+5. Executing PROC pass (convert processes to netlists).
+
+5.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+5.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+5.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+5.4. Executing PROC_INIT pass (extract init attributes).
+
+5.5. Executing PROC_ARST pass (detect async resets in processes).
+
+5.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+5.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+5.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+5.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+5.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+5.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+5.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSkipA16.
+<suppressed ~17 debug messages>
+
+6. Executing OPT pass (performing simple optimizations).
+
+6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSkipA16.
+
+6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSkipA16'.
+Computing hashes of 224 cells of `\CSkipA16'.
+Finding duplicate cells in `\CSkipA16'.
+Computing hashes of 180 cells of `\CSkipA16'.
+Finding duplicate cells in `\CSkipA16'.
+<suppressed ~132 debug messages>
+Removed a total of 44 cells.
+
+6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \CSkipA16..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \CSkipA16.
+Performed a total of 0 changes.
+
+6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSkipA16'.
+Computing hashes of 180 cells of `\CSkipA16'.
+Finding duplicate cells in `\CSkipA16'.
+Removed a total of 0 cells.
+
+6.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSkipA16..
+Removed 18 unused cells and 213 unused wires.
+<suppressed ~41 debug messages>
+
+6.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSkipA16.
+
+6.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \CSkipA16..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+6.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \CSkipA16.
+Performed a total of 0 changes.
+
+6.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSkipA16'.
+Computing hashes of 162 cells of `\CSkipA16'.
+Finding duplicate cells in `\CSkipA16'.
+Removed a total of 0 cells.
+
+6.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSkipA16..
+
+6.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSkipA16.
+
+6.16. Finished fast OPT passes. (There is nothing left to do.)
+
+7. Executing TECHMAP pass (map to technology primitives).
+
+7.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/usr/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+7.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $xor.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $not.
+No more expansions possible.
+<suppressed ~195 debug messages>
+
+8. Executing OPT pass (performing simple optimizations).
+
+8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSkipA16.
+
+8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSkipA16'.
+Computing hashes of 162 cells of `\CSkipA16'.
+Finding duplicate cells in `\CSkipA16'.
+Removed a total of 0 cells.
+
+8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \CSkipA16..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \CSkipA16.
+Performed a total of 0 changes.
+
+8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSkipA16'.
+Computing hashes of 162 cells of `\CSkipA16'.
+Finding duplicate cells in `\CSkipA16'.
+Removed a total of 0 cells.
+
+8.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSkipA16..
+
+8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSkipA16.
+
+8.9. Finished fast OPT passes. (There is nothing left to do.)
+
+9. Executing ABC pass (technology mapping using ABC).
+
+9.1. Extracting gate netlist of module `\CSkipA16' to `<abc-temp-dir>/input.blif'..
+ABC: using cached merged SCL: /tmp/yosys-liberty-scl-cache/yosys_merged_c2f6d665.scl (1 files)
+
+9.1.1. Executed ABC.
+Extracted 118 gates and 150 wires to a netlist network with 32 inputs and 17 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_scl /tmp/yosys-liberty-scl-cache/yosys_merged_c2f6d665.scl 
+ABC: Warning: Detected 2 multi-output cells (for example, "FA_X1").
+ABC: + read_constr -v /home/rosso/Documents/Verilog-Adders/HW/Project2/common/abc.constr 
+ABC: Setting driving cell to be "BUF_X1".
+ABC: Setting output load to be 10.000000.
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + retime -o -D 220 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf -D 220 
+ABC: + &put 
+ABC: + buffer 
+ABC: + upsize -D 220 
+ABC: + dnsize -D 220 
+ABC: + stime -p 
+ABC: WireLoad = "none"  Gates =     85 (  2.4 %)   Cap =  5.7 ff ( 12.2 %)   Area =      132.73 ( 76.5 %)   Delay =   448.04 ps  ( 25.9 %)               
+ABC: Path  0 --      29 : 0    2 pi       A =   0.00  Df =  15.3   -4.7 ps  S =  16.4 ps  Cin =  0.0 ff  Cout =   5.9 ff  Cmax =   0.0 ff  G =    0  
+ABC: Path  1 --      58 : 2    2 XOR2_X2  A =   2.39  Df =  72.0   -2.3 ps  S =  28.3 ps  Cin =  4.4 ff  Cout =   6.1 ff  Cmax =  50.5 ff  G =  134  
+ABC: Path  2 --      59 : 3    2 NAND3_X2 A =   1.86  Df = 102.2   -4.6 ps  S =  17.3 ps  Cin =  3.2 ff  Cout =   8.1 ff  Cmax = 116.3 ff  G =  238  
+ABC: Path  3 --      61 : 3    2 AOI21_X4 A =   3.46  Df = 132.0  -18.1 ps  S =  22.4 ps  Cin =  6.0 ff  Cout =   7.3 ff  Cmax = 101.0 ff  G =  113  
+ABC: Path  4 --      63 : 3    3 OAI21_X4 A =   3.46  Df = 149.8   -4.2 ps  S =  20.1 ps  Cin =  6.1 ff  Cout =   8.2 ff  Cmax = 104.1 ff  G =  127  
+ABC: Path  5 --      65 : 3    3 AOI21_X4 A =   3.46  Df = 180.5  -17.2 ps  S =  24.3 ps  Cin =  6.0 ff  Cout =   9.0 ff  Cmax = 101.0 ff  G =  139  
+ABC: Path  6 --      67 : 3    3 OAI21_X4 A =   3.46  Df = 198.6   -4.1 ps  S =  20.1 ps  Cin =  6.1 ff  Cout =   8.2 ff  Cmax = 104.1 ff  G =  127  
+ABC: Path  7 --      69 : 3    3 AOI21_X4 A =   3.46  Df = 229.3  -17.1 ps  S =  24.3 ps  Cin =  6.0 ff  Cout =   9.0 ff  Cmax = 101.0 ff  G =  139  
+ABC: Path  8 --      71 : 3    3 OAI21_X4 A =   3.46  Df = 247.3   -3.9 ps  S =  20.1 ps  Cin =  6.1 ff  Cout =   8.2 ff  Cmax = 104.1 ff  G =  127  
+ABC: Path  9 --      73 : 3    3 AOI21_X4 A =   3.46  Df = 278.0  -17.0 ps  S =  24.3 ps  Cin =  6.0 ff  Cout =   9.0 ff  Cmax = 101.0 ff  G =  139  
+ABC: Path 10 --      75 : 3    4 OAI21_X4 A =   3.46  Df = 298.6   -2.2 ps  S =  23.9 ps  Cin =  6.1 ff  Cout =  11.5 ff  Cmax = 104.1 ff  G =  183  
+ABC: Path 11 --      98 : 3    3 OAI21_X4 A =   3.46  Df = 337.2  -18.6 ps  S =  23.5 ps  Cin =  6.1 ff  Cout =  10.5 ff  Cmax = 104.1 ff  G =  162  
+ABC: Path 12 --     112 : 3    2 AOI21_X4 A =   3.46  Df = 355.9   -1.9 ps  S =  24.1 ps  Cin =  6.0 ff  Cout =   8.9 ff  Cmax = 101.0 ff  G =  139  
+ABC: Path 13 --     124 : 3    1 OAI21_X4 A =   3.46  Df = 383.5  -13.7 ps  S =  16.1 ps  Cin =  6.1 ff  Cout =   4.5 ff  Cmax = 104.1 ff  G =   72  
+ABC: Path 14 --     125 : 2    1 XOR2_X2  A =   2.39  Df = 448.0  -13.9 ps  S =  37.3 ps  Cin =  4.4 ff  Cout =  10.0 ff  Cmax =  50.5 ff  G =  229  
+ABC: Start-point = pi28 (\a [1]).  End-point = po11 (\rca4.fa2.sum).
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+9.1.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:       10
+ABC RESULTS:           AND3_X1 cells:        4
+ABC RESULTS:          AOI21_X1 cells:        1
+ABC RESULTS:          AOI21_X2 cells:        2
+ABC RESULTS:          AOI21_X4 cells:        5
+ABC RESULTS:          AOI22_X1 cells:        1
+ABC RESULTS:            BUF_X1 cells:        2
+ABC RESULTS:          NAND2_X1 cells:       13
+ABC RESULTS:          NAND3_X2 cells:        1
+ABC RESULTS:           NOR2_X1 cells:        7
+ABC RESULTS:         OAI211_X1 cells:        1
+ABC RESULTS:          OAI21_X1 cells:        1
+ABC RESULTS:          OAI21_X2 cells:        1
+ABC RESULTS:          OAI21_X4 cells:        6
+ABC RESULTS:         OAI221_X1 cells:        1
+ABC RESULTS:          OAI22_X1 cells:        2
+ABC RESULTS:            OR3_X1 cells:        4
+ABC RESULTS:            OR4_X1 cells:        1
+ABC RESULTS:          XNOR2_X1 cells:       10
+ABC RESULTS:          XNOR2_X2 cells:        1
+ABC RESULTS:           XOR2_X1 cells:        9
+ABC RESULTS:           XOR2_X2 cells:        2
+ABC RESULTS:        internal signals:      101
+ABC RESULTS:           input signals:       32
+ABC RESULTS:          output signals:       17
+Removing temp directory.
+Removing global temp directory.
+Removed 44 unused cells and 371 unused wires.
+
+10. Executing CHECK pass (checking for obvious problems).
+Checking module CSkipA16...
+Found and reported 0 problems.
+
+11. Printing statistics.
+
+=== CSkipA16 ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+       88        - wires
+      133        - wire bits
+       20        - public wires
+       65        - public wire bits
+        4        - ports
+       49        - port bits
+       85  132.734 cells
+       10    10.64   AND2_X1
+        4     5.32   AND3_X1
+        1    1.064   AOI21_X1
+        2    3.724   AOI21_X2
+        5    17.29   AOI21_X4
+        1     1.33   AOI22_X1
+        2    1.596   BUF_X1
+       13   10.374   NAND2_X1
+        1    1.862   NAND3_X2
+        7    5.586   NOR2_X1
+        1     1.33   OAI211_X1
+        1    1.064   OAI21_X1
+        1    1.862   OAI21_X2
+        6   20.748   OAI21_X4
+        1    1.596   OAI221_X1
+        2     2.66   OAI22_X1
+        4     5.32   OR3_X1
+        1    1.596   OR4_X1
+       10    15.96   XNOR2_X1
+        1     2.66   XNOR2_X2
+        9   14.364   XOR2_X1
+        2    4.788   XOR2_X2
+
+   Chip area for module '\CSkipA16': 132.734000
+     of which used for sequential elements: 0.000000 (0.00%)
+
+{
+   "creator": "Yosys 0.66 (git sha1 86f2ddebc-dirty, g++ 16.1.1 -march=x86-64-v3 -mtune=haswell -O3 -fno-plt -fexceptions -fstack-clash-protection -fcf-protection -mpclmul -ffile-prefix-map=/startdir/src=/usr/src/debug/yosys -fPIC -O3) [startdir/yosys at makepkg]",
+   "invocation": "stat -liberty lib/NangateOpenCellLibrary_typical.lib -json ",
+   "modules": {
+      "\\CSkipA16": {
+         "num_wires":         88,
+         "num_wire_bits":     133,
+         "num_pub_wires":     20,
+         "num_pub_wire_bits": 65,
+         "num_ports":         4,
+         "num_port_bits":     49,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         85,
+         "num_submodules":       0,
+         "area":              132.734000,
+         "sequential_area":    0.000000,
+         "num_cells_by_type": {
+            "AND2_X1": 10,
+            "AND3_X1": 4,
+            "AOI21_X1": 1,
+            "AOI21_X2": 2,
+            "AOI21_X4": 5,
+            "AOI22_X1": 1,
+            "BUF_X1": 2,
+            "NAND2_X1": 13,
+            "NAND3_X2": 1,
+            "NOR2_X1": 7,
+            "OAI211_X1": 1,
+            "OAI21_X1": 1,
+            "OAI21_X2": 1,
+            "OAI21_X4": 6,
+            "OAI221_X1": 1,
+            "OAI22_X1": 2,
+            "OR3_X1": 4,
+            "OR4_X1": 1,
+            "XNOR2_X1": 10,
+            "XNOR2_X2": 1,
+            "XOR2_X1": 9,
+            "XOR2_X2": 2
+         }
+      }
+   },
+      "design": {
+         "num_wires":         88,
+         "num_wire_bits":     133,
+         "num_pub_wires":     20,
+         "num_pub_wire_bits": 65,
+         "num_ports":         4,
+         "num_port_bits":     49,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         85,
+         "num_submodules":       0,
+         "area":              132.734000,
+         "sequential_area":    0.000000,
+         "num_cells_by_type": {
+            "AND2_X1": 10,
+            "AND3_X1": 4,
+            "AOI21_X1": 1,
+            "AOI21_X2": 2,
+            "AOI21_X4": 5,
+            "AOI22_X1": 1,
+            "BUF_X1": 2,
+            "NAND2_X1": 13,
+            "NAND3_X2": 1,
+            "NOR2_X1": 7,
+            "OAI211_X1": 1,
+            "OAI21_X1": 1,
+            "OAI21_X2": 1,
+            "OAI21_X4": 6,
+            "OAI221_X1": 1,
+            "OAI22_X1": 2,
+            "OR3_X1": 4,
+            "OR4_X1": 1,
+            "XNOR2_X1": 10,
+            "XNOR2_X2": 1,
+            "XOR2_X1": 9,
+            "XOR2_X2": 2
+         }
+      }
+}
+
+12. Executing Verilog backend.
+
+12.1. Executing BMUXMAP pass.
+
+12.2. Executing DEMUXMAP pass.
+Dumping module `\CSkipA16'.
+
+End of script. Logfile hash: f0e573c887, time: 0.11s, user: 0.06s, system: 0.02s, MEM: 45.95 MB peak
+Yosys 0.66 (git sha1 86f2ddebc-dirty, g++ 16.1.1 -march=x86-64-v3 -mtune=haswell -O3 -fno-plt -fexceptions -fstack-clash-protection -fcf-protection -mpclmul -ffile-prefix-map=/startdir/src=/usr/src/debug/yosys -fPIC -O3) [startdir/yosys at makepkg]
+Time spent: 37% 1x abc (0 sec), 29% 2x stat (0 sec), ...

@@ -1,0 +1,42 @@
+
+11. Printing statistics.
+
+=== CSkipA16 ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+       92        - wires
+      137        - wire bits
+       20        - public wires
+       65        - public wire bits
+        4        - ports
+       49        - port bits
+       89  129.276 cells
+        6    6.384   AND2_X1
+        1     1.33   AND2_X2
+        2     2.66   AOI211_X1
+        2    2.128   AOI21_X1
+        3    5.586   AOI21_X2
+        3   10.374   AOI21_X4
+        1    1.596   AOI221_X1
+        2    1.064   INV_X1
+       12    9.576   NAND2_X1
+        1    1.064   NAND3_X1
+       11    8.778   NOR2_X1
+        1     1.33   NOR2_X2
+        1    1.064   NOR3_X1
+        1     1.33   NOR4_X1
+        2    2.128   OAI21_X1
+        3    5.586   OAI21_X2
+        4   13.832   OAI21_X4
+        3    3.192   OR2_X1
+        1     1.33   OR2_X2
+       18   28.728   XNOR2_X1
+        1     2.66   XNOR2_X2
+        8   12.768   XOR2_X1
+        2    4.788   XOR2_X2
+
+   Chip area for module '\CSkipA16': 129.276000
+     of which used for sequential elements: 0.000000 (0.00%)
+

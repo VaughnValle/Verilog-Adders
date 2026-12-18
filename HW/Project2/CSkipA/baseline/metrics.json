@@ -1,0 +1,33 @@
+{
+  "architecture": "CSkipA",
+  "top": "CSkipA16",
+  "A0_um2": 128.478,
+  "D0_ps": 444.88,
+  "cell_count": 77,
+  "cell_mix": {
+    "AND2_X1": 7,
+    "AOI21_X4": 7,
+    "NAND2_X1": 9,
+    "NOR2_X1": 7,
+    "NOR2_X2": 1,
+    "OAI21_X2": 2,
+    "OAI21_X4": 6,
+    "OR2_X1": 6,
+    "OR2_X2": 1,
+    "XNOR2_X1": 21,
+    "XNOR2_X2": 1,
+    "XOR2_X1": 9
+  },
+  "deterministic_two_runs": true,
+  "mapped_netlist_equivalence": "pass",
+  "delay_target_ps": 220,
+  "runs": [
+    "CSkipA/baseline/synth_run1/synth/yosys.log",
+    "CSkipA/baseline/synth_run2/synth/yosys.log"
+  ],
+  "hashes": {
+    "synth_script_template": "7f0464057de50b1c080341e3b7a45e46f23e8347495c277c037c35836531d2e3",
+    "abc_constr": "57947f140a2ab2795e7318aa70cae726825234738d67366df3b0a149660efb22",
+    "liberty": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1"
+  }
+}

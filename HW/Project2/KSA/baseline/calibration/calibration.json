@@ -1,0 +1,58 @@
+{
+  "exit": 0,
+  "script": "KSA/baseline/calibration/synth/synth_run.ys",
+  "log": "KSA/baseline/calibration/synth/yosys.log",
+  "command": "yosys -q -l KSA/baseline/calibration/synth/yosys.log KSA/baseline/calibration/synth/synth_run.ys",
+  "delay_target_ps": null,
+  "hashes": {
+    "synth_script_template": "7f0464057de50b1c080341e3b7a45e46f23e8347495c277c037c35836531d2e3",
+    "abc_constr": "57947f140a2ab2795e7318aa70cae726825234738d67366df3b0a149660efb22",
+    "liberty": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1"
+  },
+  "metrics": {
+    "area": {
+      "value": 119.7,
+      "unit": "um^2 (sum of Liberty cell areas)",
+      "raw": "\"area\": 119.7",
+      "source": "stat -liberty -json"
+    },
+    "delay": {
+      "value": 526.73,
+      "unit": "ps",
+      "raw": "ABC: WireLoad = \"none\"  Gates =     95 (  1.1 %)   Cap =  4.7 ff (  3.7 %)   Area =      119.70 ( 92.6 %)   Delay =   526.73 ps  ( 15.8 %)",
+      "source": "ABC stime -p"
+    },
+    "cell_count": {
+      "value": 95,
+      "unit": "cells",
+      "raw": "\"num_cells\": 95",
+      "source": "stat -json"
+    },
+    "cell_mix": {
+      "AND2_X1": 7,
+      "AOI211_X1": 2,
+      "AOI21_X1": 7,
+      "AOI221_X2": 2,
+      "AOI22_X1": 2,
+      "INV_X1": 1,
+      "NAND2_X1": 13,
+      "NOR2_X1": 14,
+      "NOR3_X1": 1,
+      "NOR3_X2": 1,
+      "OAI211_X1": 4,
+      "OAI21_X1": 4,
+      "OAI221_X2": 1,
+      "OAI22_X1": 1,
+      "OAI22_X2": 1,
+      "OR2_X1": 5,
+      "OR3_X1": 1,
+      "OR3_X2": 1,
+      "XNOR2_X1": 12,
+      "XNOR2_X2": 1,
+      "XOR2_X1": 14
+    },
+    "abc_gates": 95,
+    "abc_area": 119.7
+  },
+  "status": "pass"
+}

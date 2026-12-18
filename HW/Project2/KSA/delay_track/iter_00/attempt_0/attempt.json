@@ -1,0 +1,23 @@
+{
+  "attempt": 0,
+  "kind": "proposal",
+  "prepared": "2026-12-18T01:25:05",
+  "model": "claude-opus-5-5 via Claude Code subagent (general-purpose); no sampling controls exposed",
+  "note": "Course Portkey key expired at end of semester; instructor approved using the student's own LLM. Each prompt is passed verbatim to a fresh subagent instructed to use no tools except writing its answer to response.md.",
+  "responded": "2026-12-18T01:26:30",
+  "hypothesis": "The critical path starts with an XOR2_X1 (b[2] -> XOR2_X1 -> AOI221_X2 -> ...), because the prefix network uses the XOR propagate p = a ^ b. Since the carry-in is 0 and only the group generates are needed, I feed the prefix network with the OR \"transmit\" signal t = a | b instead. This is valid because g_i = 1 forces t_i = 1. OR2/NOR2 is a much faster and smaller first stage than XOR2. The XOR propagate is still computed, but it is only used by the sum XORs, which takes it off the long carry path. The extra logic is about 15 OR-type cells, roughly +16 um^2, which keeps A well under 149.6 um^2.",
+  "change_summary": "Square now also outputs T = Ai | Bi. All level-1 BigCircle instances take Pi/PiPrev from t[] instead of p[]. Every deeper level still takes its group \"propagate\" from the previous level, so it now carries the group-transmit AND of the t[] bits instead of the AND of the p[] bits. The Triangle sum cells still use the XOR p[i], and the prefix topology, the node count (49 BigCircles) and the carry selection are unchanged.",
+  "rtl_sha256": "1c0bed6913ab7b02e922295492f3db0036e00d2fbaab7603f539505394cf4609",
+  "regression": {
+    "compile": "pass",
+    "compile_log": "KSA/delay_track/iter_00/attempt_0/compile.log",
+    "compile_warnings": [],
+    "compile_output": "warning: Some design elements have no explicit time unit and/or\n       : time precision. This may cause confusing timing results.\n       : Affected design elements are:\n       :   -- module BigCircle declared here: KSA/delay_track/iter_00/attempt_0/candidate.v:7\n       :   -- module KSA16 declared here: KSA/delay_track/iter_00/attempt_0/candidate.v:22\n       :   -- module SmallCircle declared here: KSA/delay_track/iter_00/attempt_0/candidate.v:14\n       :   -- module Square declared here: KSA/delay_track/iter_00/attempt_0/candidate.v:1\n       :   -- module Triangle declared here: KSA/delay_track/iter_00/attempt_0/candidate.v:18",
+    "simulation": "pass",
+    "sim_log": "KSA/delay_track/iter_00/attempt_0/sim.log",
+    "vectors_passed": 1044,
+    "vectors_total": 1044,
+    "vectors_failed": 0,
+    "first_mismatches": []
+  }
+}

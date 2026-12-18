@@ -1,0 +1,18 @@
+# Extra check (not required by the PDF): candidate RTL vs its own mapped netlist, using the
+# Liberty cell functions. Proves ABC's mapping preserved the function.
+read_verilog -sv CSkipA/delay_track/iter_01/attempt_0/candidate.v
+prep -flatten -top CSkipA16
+rename -top gold
+design -stash gold_design
+read_liberty -ignore_miss_func lib/NangateOpenCellLibrary_typical.lib
+read_verilog CSkipA/delay_track/iter_01/attempt_0/synth/mapped.v
+prep -flatten -top CSkipA16
+rename -top gate
+design -stash gate_design
+design -copy-from gold_design gold
+design -copy-from gate_design gate
+rename -hide w:* x:* %d
+equiv_make gold gate equiv
+hierarchy -top equiv
+equiv_simple
+equiv_status -assert

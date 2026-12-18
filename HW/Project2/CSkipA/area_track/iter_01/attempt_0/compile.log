@@ -1,0 +1,10 @@
+$ (cd HW/Project2; iverilog -g2012 -Wall -s adder16_tb_regression -o CSkipA/area_track/iter_01/attempt_0/build/regression.vvp CSkipA/area_track/iter_01/attempt_0/candidate.v CSkipA/baseline/regression_tb.v)
+warning: Some design elements have no explicit time unit and/or
+       : time precision. This may cause confusing timing results.
+       : Affected design elements are:
+       :   -- module CSkipA16 declared here: CSkipA/area_track/iter_01/attempt_0/candidate.v:37
+       :   -- module FA declared here: CSkipA/area_track/iter_01/attempt_0/candidate.v:1
+       :   -- module RCA4 declared here: CSkipA/area_track/iter_01/attempt_0/candidate.v:28
+       :   -- module SkipLogic declared here: CSkipA/area_track/iter_01/attempt_0/candidate.v:15
+[exit 0, 0.01s]
+

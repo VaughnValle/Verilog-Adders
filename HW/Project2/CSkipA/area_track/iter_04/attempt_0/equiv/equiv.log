@@ -1,0 +1,448 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.66 (git sha1 86f2ddebc-dirty, g++ 16.1.1 -march=x86-64-v3 -mtune=haswell -O3 -fno-plt -fexceptions -fstack-clash-protection -fcf-protection -mpclmul -ffile-prefix-map=/startdir/src=/usr/src/debug/yosys -fPIC -O3) [startdir/yosys at makepkg]
+
+-- Executing script file `CSkipA/area_track/iter_04/attempt_0/equiv/equiv_run.ys' --
+
+1. Executing Verilog-2005 frontend: CSkipA/baseline/adder16_baseline.v
+Parsing SystemVerilog input from `CSkipA/baseline/adder16_baseline.v' to AST representation.
+Generating RTLIL representation for module `\FA'.
+Generating RTLIL representation for module `\SkipLogic'.
+Generating RTLIL representation for module `\RCA4'.
+Generating RTLIL representation for module `\CSkipA16'.
+Successfully finished Verilog frontend.
+
+2. Executing PREP pass.
+
+2.1. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1.1. Analyzing design hierarchy..
+Top module:  \CSkipA16
+Used module:     \SkipLogic
+Used module:     \RCA4
+Used module:         \FA
+
+2.1.2. Analyzing design hierarchy..
+Top module:  \CSkipA16
+Used module:     \SkipLogic
+Used module:     \RCA4
+Used module:         \FA
+Removed 0 unused modules.
+
+2.2. Executing PROC pass (convert processes to netlists).
+
+2.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+2.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+2.2.4. Executing PROC_INIT pass (extract init attributes).
+
+2.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+2.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+2.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+2.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+2.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSkipA16.
+Optimizing module RCA4.
+Optimizing module SkipLogic.
+Optimizing module FA.
+
+2.3. Executing FLATTEN pass (flatten design).
+Deleting now unused module RCA4.
+Deleting now unused module SkipLogic.
+Deleting now unused module FA.
+<suppressed ~12 debug messages>
+
+2.4. Executing FUTURE pass.
+
+2.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSkipA16.
+<suppressed ~5 debug messages>
+
+2.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSkipA16..
+Removed 0 unused cells and 116 unused wires.
+<suppressed ~1 debug messages>
+
+2.7. Executing CHECK pass (checking for obvious problems).
+Checking module CSkipA16...
+Found and reported 0 problems.
+
+2.8. Executing OPT pass (performing simple optimizations).
+
+2.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSkipA16.
+
+2.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSkipA16'.
+Computing hashes of 143 cells of `\CSkipA16'.
+Finding duplicate cells in `\CSkipA16'.
+Computing hashes of 127 cells of `\CSkipA16'.
+Finding duplicate cells in `\CSkipA16'.
+<suppressed ~48 debug messages>
+Removed a total of 16 cells.
+
+2.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \CSkipA16..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+2.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \CSkipA16.
+Performed a total of 0 changes.
+
+2.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSkipA16'.
+Computing hashes of 127 cells of `\CSkipA16'.
+Finding duplicate cells in `\CSkipA16'.
+Removed a total of 0 cells.
+
+2.8.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSkipA16..
+
+2.8.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSkipA16.
+
+2.8.8. Finished fast OPT passes. (There is nothing left to do.)
+
+2.9. Executing WREDUCE pass (reducing word size of cells).
+
+2.10. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSkipA16..
+
+2.11. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+2.12. Executing OPT pass (performing simple optimizations).
+
+2.12.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSkipA16.
+
+2.12.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSkipA16'.
+Computing hashes of 127 cells of `\CSkipA16'.
+Finding duplicate cells in `\CSkipA16'.
+Removed a total of 0 cells.
+
+2.12.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSkipA16..
+
+2.12.4. Finished fast OPT passes.
+
+2.13. Executing SORT pass.
+
+2.14. Printing statistics.
+
+=== CSkipA16 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      218 wires
+      338 wire bits
+      210 public wires
+      330 public wire bits
+        4 ports
+       49 port bits
+      127 cells
+       50   $and
+        4   $not
+       18   $or
+       24   $scopeinfo
+       31   $xor
+
+2.15. Executing CHECK pass (checking for obvious problems).
+Checking module CSkipA16...
+Found and reported 0 problems.
+Renaming module CSkipA16 to gold.
+
+3. Executing Verilog-2005 frontend: CSkipA/area_track/iter_04/attempt_0/candidate.v
+Parsing SystemVerilog input from `CSkipA/area_track/iter_04/attempt_0/candidate.v' to AST representation.
+Generating RTLIL representation for module `\FA'.
+Generating RTLIL representation for module `\FA_PSel'.
+Generating RTLIL representation for module `\SkipLogic'.
+Generating RTLIL representation for module `\RCA4'.
+Generating RTLIL representation for module `\RCA4_PSel'.
+Generating RTLIL representation for module `\CSkipA16'.
+Successfully finished Verilog frontend.
+
+4. Executing PREP pass.
+
+4.1. Executing HIERARCHY pass (managing design hierarchy).
+
+4.1.1. Analyzing design hierarchy..
+Top module:  \CSkipA16
+Used module:     \SkipLogic
+Used module:     \RCA4_PSel
+Used module:         \FA_PSel
+Used module:     \RCA4
+Used module:         \FA
+
+4.1.2. Analyzing design hierarchy..
+Top module:  \CSkipA16
+Used module:     \SkipLogic
+Used module:     \RCA4_PSel
+Used module:         \FA_PSel
+Used module:     \RCA4
+Used module:         \FA
+Removed 0 unused modules.
+
+4.2. Executing PROC pass (convert processes to netlists).
+
+4.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+4.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+4.2.4. Executing PROC_INIT pass (extract init attributes).
+
+4.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+4.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+4.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+4.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+4.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+4.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+4.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSkipA16.
+Optimizing module RCA4_PSel.
+Optimizing module RCA4.
+Optimizing module SkipLogic.
+Optimizing module FA_PSel.
+Optimizing module FA.
+
+4.3. Executing FLATTEN pass (flatten design).
+Deleting now unused module RCA4_PSel.
+Deleting now unused module RCA4.
+Deleting now unused module SkipLogic.
+Deleting now unused module FA_PSel.
+Deleting now unused module FA.
+<suppressed ~15 debug messages>
+
+4.4. Executing FUTURE pass.
+
+4.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSkipA16.
+<suppressed ~3 debug messages>
+
+4.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSkipA16..
+Removed 0 unused cells and 107 unused wires.
+<suppressed ~1 debug messages>
+
+4.7. Executing CHECK pass (checking for obvious problems).
+Checking module CSkipA16...
+Found and reported 0 problems.
+
+4.8. Executing OPT pass (performing simple optimizations).
+
+4.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSkipA16.
+
+4.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSkipA16'.
+Computing hashes of 141 cells of `\CSkipA16'.
+Finding duplicate cells in `\CSkipA16'.
+Computing hashes of 129 cells of `\CSkipA16'.
+Finding duplicate cells in `\CSkipA16'.
+<suppressed ~36 debug messages>
+Removed a total of 12 cells.
+
+4.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \CSkipA16..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+4.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \CSkipA16.
+Performed a total of 0 changes.
+
+4.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSkipA16'.
+Computing hashes of 129 cells of `\CSkipA16'.
+Finding duplicate cells in `\CSkipA16'.
+Removed a total of 0 cells.
+
+4.8.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSkipA16..
+
+4.8.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSkipA16.
+
+4.8.8. Finished fast OPT passes. (There is nothing left to do.)
+
+4.9. Executing WREDUCE pass (reducing word size of cells).
+
+4.10. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSkipA16..
+
+4.11. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+4.12. Executing OPT pass (performing simple optimizations).
+
+4.12.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSkipA16.
+
+4.12.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSkipA16'.
+Computing hashes of 129 cells of `\CSkipA16'.
+Finding duplicate cells in `\CSkipA16'.
+Removed a total of 0 cells.
+
+4.12.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSkipA16..
+
+4.12.4. Finished fast OPT passes.
+
+4.13. Executing SORT pass.
+
+4.14. Printing statistics.
+
+=== CSkipA16 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      211 wires
+      325 wire bits
+      197 public wires
+      311 public wire bits
+        4 ports
+       49 port bits
+      129 cells
+       46   $and
+       11   $not
+       18   $or
+       23   $scopeinfo
+       31   $xor
+
+4.15. Executing CHECK pass (checking for obvious problems).
+Checking module CSkipA16...
+Found and reported 0 problems.
+Renaming module CSkipA16 to gate.
+
+5. Executing EQUIV_MAKE pass (creating equiv checking module).
+Presumably equivalent wires: a_gold (\a_gold), a_gate (\a_gate) -> a
+Presumably equivalent wires: b_gold (\b_gold), b_gate (\b_gate) -> b
+Presumably equivalent wires: cout_gold (\cout_gold), cout_gate (\cout_gate) -> cout
+Presumably equivalent wires: sum_gold ({ $auto$rename.cc:496:execute$407_gold $auto$rename.cc:496:execute$399_gold $auto$rename.cc:496:execute$391_gold $auto$rename.cc:496:execute$383_gold $auto$rename.cc:496:execute$369_gold $auto$rename.cc:496:execute$361_gold $auto$rename.cc:496:execute$353_gold $auto$rename.cc:496:execute$345_gold $auto$rename.cc:496:execute$331_gold $auto$rename.cc:496:execute$323_gold $auto$rename.cc:496:execute$315_gold $auto$rename.cc:496:execute$307_gold $auto$rename.cc:496:execute$293_gold $auto$rename.cc:496:execute$285_gold $auto$rename.cc:496:execute$277_gold $auto$rename.cc:496:execute$422_gold }), sum_gate ({ $auto$rename.cc:496:execute$217_gate $auto$rename.cc:496:execute$209_gate $auto$rename.cc:496:execute$201_gate $auto$rename.cc:496:execute$193_gate $auto$rename.cc:496:execute$179_gate $auto$rename.cc:496:execute$171_gate $auto$rename.cc:496:execute$163_gate $auto$rename.cc:496:execute$155_gate $auto$rename.cc:496:execute$138_gate $auto$rename.cc:496:execute$130_gate $auto$rename.cc:496:execute$122_gate $auto$rename.cc:496:execute$114_gate $auto$rename.cc:496:execute$100_gate $auto$rename.cc:496:execute$92_gate $auto$rename.cc:496:execute$84_gate $auto$rename.cc:496:execute$76_gate }) -> sum
+Changing input A of cell $flatten\skip0.$and$CSkipA/baseline/adder16_baseline.v:18$10_gold ($and): $auto$rename.cc:496:execute$422_gold -> \sum [0]
+Presumably equivalent cells: rca0_gold rca0_gate ($scopeinfo) -> rca0
+Presumably equivalent cells: rca0.fa0_gold rca0.fa0_gate ($scopeinfo) -> rca0.fa0
+Presumably equivalent cells: rca0.fa1_gold rca0.fa1_gate ($scopeinfo) -> rca0.fa1
+Presumably equivalent cells: rca0.fa2_gold rca0.fa2_gate ($scopeinfo) -> rca0.fa2
+Presumably equivalent cells: rca0.fa3_gold rca0.fa3_gate ($scopeinfo) -> rca0.fa3
+Presumably equivalent cells: rca1_gold rca1_gate ($scopeinfo) -> rca1
+Presumably equivalent cells: rca1.fa0_gold rca1.fa0_gate ($scopeinfo) -> rca1.fa0
+Presumably equivalent cells: rca1.fa1_gold rca1.fa1_gate ($scopeinfo) -> rca1.fa1
+Presumably equivalent cells: rca1.fa2_gold rca1.fa2_gate ($scopeinfo) -> rca1.fa2
+Presumably equivalent cells: rca1.fa3_gold rca1.fa3_gate ($scopeinfo) -> rca1.fa3
+Presumably equivalent cells: rca2_gold rca2_gate ($scopeinfo) -> rca2
+Presumably equivalent cells: rca2.fa0_gold rca2.fa0_gate ($scopeinfo) -> rca2.fa0
+Presumably equivalent cells: rca2.fa1_gold rca2.fa1_gate ($scopeinfo) -> rca2.fa1
+Presumably equivalent cells: rca2.fa2_gold rca2.fa2_gate ($scopeinfo) -> rca2.fa2
+Presumably equivalent cells: rca2.fa3_gold rca2.fa3_gate ($scopeinfo) -> rca2.fa3
+Presumably equivalent cells: rca3_gold rca3_gate ($scopeinfo) -> rca3
+Presumably equivalent cells: rca3.fa0_gold rca3.fa0_gate ($scopeinfo) -> rca3.fa0
+Presumably equivalent cells: rca3.fa1_gold rca3.fa1_gate ($scopeinfo) -> rca3.fa1
+Presumably equivalent cells: rca3.fa2_gold rca3.fa2_gate ($scopeinfo) -> rca3.fa2
+Presumably equivalent cells: rca3.fa3_gold rca3.fa3_gate ($scopeinfo) -> rca3.fa3
+Presumably equivalent cells: skip1_gold skip1_gate ($scopeinfo) -> skip1
+Presumably equivalent cells: skip2_gold skip2_gate ($scopeinfo) -> skip2
+Presumably equivalent cells: skip3_gold skip3_gate ($scopeinfo) -> skip3
+
+6. Executing HIERARCHY pass (managing design hierarchy).
+
+6.1. Analyzing design hierarchy..
+Top module:  \equiv
+
+6.2. Analyzing design hierarchy..
+Top module:  \equiv
+Removing unused module `\gate'.
+Removing unused module `\gold'.
+Removed 2 unused modules.
+
+7. Executing EQUIV_SIMPLE pass.
+Found 17 unproven $equiv cells (2 groups) in equiv:
+ Grouping SAT models for \sum:
+  Trying to prove $equiv for \sum [0]:ezsat
+ success!
+  Trying to prove $equiv for \sum [1]:ezsat
+ success!
+  Trying to prove $equiv for \sum [2]:ezsat
+ success!
+  Trying to prove $equiv for \sum [3]:ezsat
+ success!
+  Trying to prove $equiv for \sum [4]:ezsat
+ success!
+  Trying to prove $equiv for \sum [5]:ezsat
+ success!
+  Trying to prove $equiv for \sum [6]:ezsat
+ success!
+  Trying to prove $equiv for \sum [7]:ezsat
+ success!
+  Trying to prove $equiv for \sum [8]:ezsat
+ success!
+  Trying to prove $equiv for \sum [9]:ezsat
+ success!
+  Trying to prove $equiv for \sum [10]:ezsat
+ success!
+  Trying to prove $equiv for \sum [11]:ezsat
+ success!
+  Trying to prove $equiv for \sum [12]:ezsat
+ success!
+  Trying to prove $equiv for \sum [13]:ezsat
+ success!
+  Trying to prove $equiv for \sum [14]:ezsat
+ success!
+  Trying to prove $equiv for \sum [15]:ezsat
+ success!
+  Trying to prove $equiv for \cout:ezsat
+ success!
+Proved 17 previously unproven $equiv cells.
+
+8. Executing EQUIV_STATUS pass.
+Found 17 $equiv cells in equiv:
+  Of those cells 17 are proven and 0 are unproven.
+  Equivalence successfully proven!
+
+End of script. Logfile hash: e2544208c5, time: 0.03s, user: 0.02s, system: 0.00s, MEM: 30.60 MB peak
+Yosys 0.66 (git sha1 86f2ddebc-dirty, g++ 16.1.1 -march=x86-64-v3 -mtune=haswell -O3 -fno-plt -fexceptions -fstack-clash-protection -fcf-protection -mpclmul -ffile-prefix-map=/startdir/src=/usr/src/debug/yosys -fPIC -O3) [startdir/yosys at makepkg]
+Time spent: 28% 1x equiv_simple (0 sec), 13% 8x opt_clean (0 sec), ...
+
+# command: (cd HW/Project2; yosys -q -l CSkipA/area_track/iter_04/attempt_0/equiv/equiv.log CSkipA/area_track/iter_04/attempt_0/equiv/equiv_run.ys)  exit 0

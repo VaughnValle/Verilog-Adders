@@ -1,0 +1,126 @@
+{
+  "architecture": "CSkipA",
+  "track": "delay",
+  "iteration": 4,
+  "parent": "iter_03",
+  "timestamp": "2026-12-18T01:30:49",
+  "final_attempt": "attempt_0",
+  "attempts": 1,
+  "syntax_retries": 0,
+  "llm": {
+    "model": "claude-opus-5-5 via Claude Code subagent (general-purpose); no sampling controls exposed",
+    "note": "Course Portkey key expired at end of semester; instructor approved using the student's own LLM. Each prompt is passed verbatim to a fresh subagent instructed to use no tools except writing its answer to response.md."
+  },
+  "llm_hypothesis": "Now that every skipped block's generate is computed independently of its carry-in (iter_03), crossing a block costs only one AND-OR level, so the critical path is set by the first block's full ripple (b[1] -> c4) plus the ripple inside the block that receives the late carry (sum[11]/sum[15]). Earlier variable sizing (iter_02) failed only because its parent still had carry-in-dependent skip muxes. Repartitioning into five blocks 2-3-4-4-3 (short ripple at both ends, one extra one-level skip in the middle) should cut the worst path from about 10 to about 8 logic levels. The cost is one extra Gen/Skip pair, roughly 5-8 um^2, which keeps A well under 160.6 um^2.",
+  "llm_change_summary": "Replaced the fixed 4-bit RCA4/RCA4Gen/SkipLogic modules with parameterised RCA #(N), RCAGen #(N) and SkipLogic #(N) built from the same FA cell. Changed the partition from 4-4-4-4 to 5 blocks of 2-3-4-4-3 bits: [1:0], [4:2], [8:5], [12:9], [15:13]. Block 0 (carry-in constant 0) still has no skip unit, and its ripple carry-out drives block 1 directly. Blocks 1-4 each keep a cin-independent generate (RCAGen with cin = 0) and a skip mux `P ? cin : G`. The FA equations and the skip mux form are unchanged.",
+  "student_explanation": "The first two bits ripple directly into the next block. The remaining 3-4-4-3 bits use independent generates and four skips. This combination shortened the path to 11 cells and gave the lowest area and delay.",
+  "hashes": {
+    "rtl": "e15a49f8cf1af744cbd23b6e0e1f98e611e5045f8883d890afd61667ddfeb030",
+    "baseline": "7517db3d61ec4f260cece69971bdb35a9088b1b517aad71cb79c44a338680f01",
+    "synth_script_template": "7f0464057de50b1c080341e3b7a45e46f23e8347495c277c037c35836531d2e3",
+    "abc_constr": "57947f140a2ab2795e7318aa70cae726825234738d67366df3b0a149660efb22",
+    "liberty": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1"
+  },
+  "compile": "pass",
+  "compile_warnings": [],
+  "simulation": "pass",
+  "regression": {
+    "vectors_passed": 1043,
+    "vectors_total": 1043,
+    "vectors_failed": 0,
+    "first_mismatches": [],
+    "compile_log": "CSkipA/delay_track/iter_04/attempt_0/compile.log",
+    "sim_log": "CSkipA/delay_track/iter_04/attempt_0/sim.log"
+  },
+  "equivalence": {
+    "status": "pass",
+    "exit": 0,
+    "equiv_cells": 17,
+    "unproven": 0,
+    "script": "CSkipA/delay_track/iter_04/attempt_0/equiv/equiv_run.ys",
+    "log": "CSkipA/delay_track/iter_04/attempt_0/equiv/equiv.log",
+    "unproven_examples": [],
+    "pdf_original_template": {
+      "status": "fail",
+      "exit": 1,
+      "equiv_cells": 86,
+      "unproven": 62,
+      "unproven_examples": [
+        "\\sum_gold [7]",
+        "\\sum_gold [6]",
+        "\\sum_gold [5]",
+        "\\skip3.cout_gold \\skip3.cout_gate",
+        "\\skip3.b_gold [3]",
+        "\\skip3.b_gold [2]"
+      ],
+      "log": "CSkipA/delay_track/iter_04/attempt_0/equiv/equiv_pdf_original.log"
+    }
+  },
+  "arch_guard": {
+    "status": "pass",
+    "problems": [],
+    "instance_counts": {
+      "FA": 2,
+      "RCA": 5,
+      "RCAGen": 4,
+      "SkipLogic": 4
+    }
+  },
+  "synthesis": {
+    "exit": 0,
+    "script": "CSkipA/delay_track/iter_04/attempt_0/synth/synth_run.ys",
+    "log": "CSkipA/delay_track/iter_04/attempt_0/synth/yosys.log",
+    "command": "yosys -q -l CSkipA/delay_track/iter_04/attempt_0/synth/yosys.log CSkipA/delay_track/iter_04/attempt_0/synth/synth_run.ys",
+    "delay_target_ps": 220,
+    "hashes": {
+      "synth_script_template": "7f0464057de50b1c080341e3b7a45e46f23e8347495c277c037c35836531d2e3",
+      "abc_constr": "57947f140a2ab2795e7318aa70cae726825234738d67366df3b0a149660efb22",
+      "liberty": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1"
+    },
+    "status": "pass"
+  },
+  "metrics": {
+    "area": 126.084,
+    "area_unit": "um^2 (sum of Liberty cell areas)",
+    "area_raw": "\"area\": 126.084",
+    "delay_ps": 373.14,
+    "delay_raw": "ABC: WireLoad = \"none\"  Gates =     88 (  0.0 %)   Cap =  5.3 ff (  8.9 %)   Area =      126.08 ( 79.5 %)   Delay =   373.14 ps  ( 21.6 %)",
+    "cell_count": 88,
+    "cell_mix": {
+      "AND2_X1": 7,
+      "AND3_X1": 3,
+      "AOI21_X1": 4,
+      "AOI21_X2": 4,
+      "AOI21_X4": 1,
+      "AOI221_X1": 1,
+      "AOI22_X1": 1,
+      "NAND2_X1": 9,
+      "NAND2_X2": 2,
+      "NAND3_X1": 1,
+      "NOR2_X1": 10,
+      "NOR2_X2": 1,
+      "NOR4_X1": 1,
+      "NOR4_X4": 1,
+      "OAI211_X1": 2,
+      "OAI211_X2": 1,
+      "OAI21_X1": 4,
+      "OAI21_X2": 2,
+      "OAI21_X4": 2,
+      "OAI22_X1": 2,
+      "OR2_X1": 2,
+      "OR3_X1": 2,
+      "XNOR2_X1": 13,
+      "XNOR2_X2": 2,
+      "XOR2_X1": 9,
+      "XOR2_X2": 1
+    }
+  },
+  "normalized": {
+    "area": 0.9814,
+    "delay": 0.8387
+  },
+  "gates_passed": true,
+  "gl_equivalence": "pass",
+  "classification": "accepted",
+  "reason": "passed every gate, meets the track constraint, not dominated by any valid design so far"
+}

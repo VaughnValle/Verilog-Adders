@@ -1,0 +1,77 @@
+{
+   "creator": "Yosys 0.66 (git sha1 86f2ddebc-dirty, g++ 16.1.1 -march=x86-64-v3 -mtune=haswell -O3 -fno-plt -fexceptions -fstack-clash-protection -fcf-protection -mpclmul -ffile-prefix-map=/startdir/src=/usr/src/debug/yosys -fPIC -O3) [startdir/yosys at makepkg]",
+   "invocation": "stat -liberty lib/NangateOpenCellLibrary_typical.lib -json ",
+   "modules": {
+      "\\KSA16": {
+         "num_wires":         80,
+         "num_wire_bits":     125,
+         "num_pub_wires":     20,
+         "num_pub_wire_bits": 65,
+         "num_ports":         4,
+         "num_port_bits":     49,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         77,
+         "num_submodules":       0,
+         "area":              123.690000,
+         "sequential_area":    0.000000,
+         "num_cells_by_type": {
+            "AND2_X1": 7,
+            "AND2_X4": 2,
+            "AOI211_X2": 1,
+            "AOI21_X1": 1,
+            "AOI21_X2": 1,
+            "AOI21_X4": 3,
+            "NAND2_X1": 10,
+            "NOR2_X1": 6,
+            "NOR2_X2": 1,
+            "OAI211_X2": 1,
+            "OAI21_X1": 1,
+            "OAI21_X2": 1,
+            "OAI21_X4": 6,
+            "OR2_X1": 5,
+            "OR3_X1": 1,
+            "XNOR2_X1": 19,
+            "XNOR2_X2": 1,
+            "XOR2_X1": 10
+         }
+      }
+   },
+      "design": {
+         "num_wires":         80,
+         "num_wire_bits":     125,
+         "num_pub_wires":     20,
+         "num_pub_wire_bits": 65,
+         "num_ports":         4,
+         "num_port_bits":     49,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         77,
+         "num_submodules":       0,
+         "area":              123.690000,
+         "sequential_area":    0.000000,
+         "num_cells_by_type": {
+            "AND2_X1": 7,
+            "AND2_X4": 2,
+            "AOI211_X2": 1,
+            "AOI21_X1": 1,
+            "AOI21_X2": 1,
+            "AOI21_X4": 3,
+            "NAND2_X1": 10,
+            "NOR2_X1": 6,
+            "NOR2_X2": 1,
+            "OAI211_X2": 1,
+            "OAI21_X1": 1,
+            "OAI21_X2": 1,
+            "OAI21_X4": 6,
+            "OR2_X1": 5,
+            "OR3_X1": 1,
+            "XNOR2_X1": 19,
+            "XNOR2_X2": 1,
+            "XOR2_X1": 10
+         }
+      }
+}
+

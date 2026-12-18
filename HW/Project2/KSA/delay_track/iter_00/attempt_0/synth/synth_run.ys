@@ -1,0 +1,18 @@
+# Project 2 synthesis script (PDF Phase II template + one documented addition, see environment.md):
+# `read_liberty -lib` declares the library cells as blackboxes so `check` knows their pin
+# directions. Without it, `check` reports every mapped output as "used but has no driver",
+# which the PDF requires us to treat as a synthesis failure.
+read_liberty -lib lib/NangateOpenCellLibrary_typical.lib
+read_verilog -sv KSA/delay_track/iter_00/attempt_0/candidate.v
+hierarchy -check -top KSA16
+flatten
+proc
+opt
+techmap
+opt
+abc -liberty lib/NangateOpenCellLibrary_typical.lib -constr common/abc.constr -D 220
+clean -purge
+check
+tee -o KSA/delay_track/iter_00/attempt_0/synth/stat.txt stat -liberty lib/NangateOpenCellLibrary_typical.lib
+tee -o KSA/delay_track/iter_00/attempt_0/synth/stat.json stat -liberty lib/NangateOpenCellLibrary_typical.lib -json
+write_verilog -noattr KSA/delay_track/iter_00/attempt_0/synth/mapped.v

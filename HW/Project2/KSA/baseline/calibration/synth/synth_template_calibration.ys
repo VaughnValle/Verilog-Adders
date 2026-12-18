@@ -1,0 +1,18 @@
+# Project 2 synthesis script (PDF Phase II template + one documented addition, see environment.md):
+# `read_liberty -lib` declares the library cells as blackboxes so `check` knows their pin
+# directions. Without it, `check` reports every mapped output as "used but has no driver",
+# which the PDF requires us to treat as a synthesis failure.
+read_liberty -lib @LIB@
+read_verilog -sv @RTL@
+hierarchy -check -top @TOP@
+flatten
+proc
+opt
+techmap
+opt
+abc -liberty @LIB@ -constr @ABC_CONSTR@
+clean -purge
+check
+tee -o @STAT_TXT@ stat -liberty @LIB@
+tee -o @STAT_JSON@ stat -liberty @LIB@ -json
+write_verilog -noattr @MAPPED_NETLIST@

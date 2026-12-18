@@ -1,0 +1,9 @@
+{
+  "result": "PASS",
+  "passed": 31,
+  "total": 31,
+  "failed": 0,
+  "first_mismatch": null,
+  "mismatches": [],
+  "log": "logs/final_sim.log"
+}

@@ -1,0 +1,1186 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.66 (git sha1 86f2ddebc-dirty, g++ 16.1.1 -march=x86-64-v3 -mtune=haswell -O3 -fno-plt -fexceptions -fstack-clash-protection -fcf-protection -mpclmul -ffile-prefix-map=/startdir/src=/usr/src/debug/yosys -fPIC -O3) [startdir/yosys at makepkg]
+
+-- Executing script file `CSkipA/area_track/iter_02/attempt_0/equiv/equiv_run_pdf_original.ys' --
+
+1. Executing Verilog-2005 frontend: CSkipA/baseline/adder16_baseline.v
+Parsing SystemVerilog input from `CSkipA/baseline/adder16_baseline.v' to AST representation.
+Generating RTLIL representation for module `\FA'.
+Generating RTLIL representation for module `\SkipLogic'.
+Generating RTLIL representation for module `\RCA4'.
+Generating RTLIL representation for module `\CSkipA16'.
+Successfully finished Verilog frontend.
+
+2. Executing PREP pass.
+
+2.1. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1.1. Analyzing design hierarchy..
+Top module:  \CSkipA16
+Used module:     \SkipLogic
+Used module:     \RCA4
+Used module:         \FA
+
+2.1.2. Analyzing design hierarchy..
+Top module:  \CSkipA16
+Used module:     \SkipLogic
+Used module:     \RCA4
+Used module:         \FA
+Removed 0 unused modules.
+
+2.2. Executing PROC pass (convert processes to netlists).
+
+2.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+2.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+2.2.4. Executing PROC_INIT pass (extract init attributes).
+
+2.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+2.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+2.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+2.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+2.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSkipA16.
+Optimizing module RCA4.
+Optimizing module SkipLogic.
+Optimizing module FA.
+
+2.3. Executing FLATTEN pass (flatten design).
+Deleting now unused module RCA4.
+Deleting now unused module SkipLogic.
+Deleting now unused module FA.
+<suppressed ~12 debug messages>
+
+2.4. Executing FUTURE pass.
+
+2.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSkipA16.
+<suppressed ~5 debug messages>
+
+2.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSkipA16..
+Removed 0 unused cells and 116 unused wires.
+<suppressed ~1 debug messages>
+
+2.7. Executing CHECK pass (checking for obvious problems).
+Checking module CSkipA16...
+Found and reported 0 problems.
+
+2.8. Executing OPT pass (performing simple optimizations).
+
+2.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSkipA16.
+
+2.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSkipA16'.
+Computing hashes of 143 cells of `\CSkipA16'.
+Finding duplicate cells in `\CSkipA16'.
+Computing hashes of 127 cells of `\CSkipA16'.
+Finding duplicate cells in `\CSkipA16'.
+<suppressed ~48 debug messages>
+Removed a total of 16 cells.
+
+2.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \CSkipA16..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+2.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \CSkipA16.
+Performed a total of 0 changes.
+
+2.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSkipA16'.
+Computing hashes of 127 cells of `\CSkipA16'.
+Finding duplicate cells in `\CSkipA16'.
+Removed a total of 0 cells.
+
+2.8.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSkipA16..
+
+2.8.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSkipA16.
+
+2.8.8. Finished fast OPT passes. (There is nothing left to do.)
+
+2.9. Executing WREDUCE pass (reducing word size of cells).
+
+2.10. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSkipA16..
+
+2.11. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+2.12. Executing OPT pass (performing simple optimizations).
+
+2.12.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSkipA16.
+
+2.12.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSkipA16'.
+Computing hashes of 127 cells of `\CSkipA16'.
+Finding duplicate cells in `\CSkipA16'.
+Removed a total of 0 cells.
+
+2.12.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSkipA16..
+
+2.12.4. Finished fast OPT passes.
+
+2.13. Executing SORT pass.
+
+2.14. Printing statistics.
+
+=== CSkipA16 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      218 wires
+      338 wire bits
+      210 public wires
+      330 public wire bits
+        4 ports
+       49 port bits
+      127 cells
+       50   $and
+        4   $not
+       18   $or
+       24   $scopeinfo
+       31   $xor
+
+2.15. Executing CHECK pass (checking for obvious problems).
+Checking module CSkipA16...
+Found and reported 0 problems.
+Renaming module CSkipA16 to gold.
+
+3. Executing Verilog-2005 frontend: CSkipA/area_track/iter_02/attempt_0/candidate.v
+Parsing SystemVerilog input from `CSkipA/area_track/iter_02/attempt_0/candidate.v' to AST representation.
+Generating RTLIL representation for module `\FA'.
+Generating RTLIL representation for module `\SkipLogic'.
+Generating RTLIL representation for module `\RCA4'.
+Generating RTLIL representation for module `\RCA8'.
+Generating RTLIL representation for module `\CSkipA16'.
+Successfully finished Verilog frontend.
+
+4. Executing PREP pass.
+
+4.1. Executing HIERARCHY pass (managing design hierarchy).
+
+4.1.1. Analyzing design hierarchy..
+Top module:  \CSkipA16
+Used module:     \SkipLogic
+Used module:     \RCA4
+Used module:         \FA
+Used module:     \RCA8
+
+4.1.2. Analyzing design hierarchy..
+Top module:  \CSkipA16
+Used module:     \SkipLogic
+Used module:     \RCA4
+Used module:         \FA
+Used module:     \RCA8
+Removed 0 unused modules.
+
+4.2. Executing PROC pass (convert processes to netlists).
+
+4.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+4.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+4.2.4. Executing PROC_INIT pass (extract init attributes).
+
+4.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+4.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+4.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+4.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+4.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+4.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+4.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSkipA16.
+Optimizing module RCA8.
+Optimizing module RCA4.
+Optimizing module SkipLogic.
+Optimizing module FA.
+
+4.3. Executing FLATTEN pass (flatten design).
+Deleting now unused module RCA8.
+Deleting now unused module RCA4.
+Deleting now unused module SkipLogic.
+Deleting now unused module FA.
+<suppressed ~17 debug messages>
+
+4.4. Executing FUTURE pass.
+
+4.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSkipA16.
+<suppressed ~3 debug messages>
+
+4.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSkipA16..
+Removed 0 unused cells and 98 unused wires.
+<suppressed ~1 debug messages>
+
+4.7. Executing CHECK pass (checking for obvious problems).
+Checking module CSkipA16...
+Found and reported 0 problems.
+
+4.8. Executing OPT pass (performing simple optimizations).
+
+4.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSkipA16.
+
+4.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSkipA16'.
+Computing hashes of 120 cells of `\CSkipA16'.
+Finding duplicate cells in `\CSkipA16'.
+Computing hashes of 112 cells of `\CSkipA16'.
+Finding duplicate cells in `\CSkipA16'.
+<suppressed ~24 debug messages>
+Removed a total of 8 cells.
+
+4.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \CSkipA16..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+4.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \CSkipA16.
+Performed a total of 0 changes.
+
+4.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSkipA16'.
+Computing hashes of 112 cells of `\CSkipA16'.
+Finding duplicate cells in `\CSkipA16'.
+Removed a total of 0 cells.
+
+4.8.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSkipA16..
+
+4.8.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSkipA16.
+
+4.8.8. Finished fast OPT passes. (There is nothing left to do.)
+
+4.9. Executing WREDUCE pass (reducing word size of cells).
+
+4.10. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSkipA16..
+
+4.11. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+4.12. Executing OPT pass (performing simple optimizations).
+
+4.12.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSkipA16.
+
+4.12.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSkipA16'.
+Computing hashes of 112 cells of `\CSkipA16'.
+Finding duplicate cells in `\CSkipA16'.
+Removed a total of 0 cells.
+
+4.12.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSkipA16..
+
+4.12.4. Finished fast OPT passes.
+
+4.13. Executing SORT pass.
+
+4.14. Printing statistics.
+
+=== CSkipA16 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      182 wires
+      292 wire bits
+      178 public wires
+      288 public wire bits
+        4 ports
+       49 port bits
+      112 cells
+       41   $and
+        2   $not
+       17   $or
+       21   $scopeinfo
+       31   $xor
+
+4.15. Executing CHECK pass (checking for obvious problems).
+Checking module CSkipA16...
+Found and reported 0 problems.
+Renaming module CSkipA16 to gate.
+
+5. Executing EQUIV_MAKE pass (creating equiv checking module).
+Presumably equivalent wires: a_gold (\a_gold), a_gate (\a_gate) -> a
+Presumably equivalent wires: b_gold (\b_gold), b_gate (\b_gate) -> b
+Presumably equivalent wires: cout_gold (\cout_gold), cout_gate (\cout_gate) -> cout
+Presumably equivalent wires: rca0.cin_gold (1'0), rca0.cin_gate (1'0) -> rca0.cin
+Presumably equivalent wires: rca0.cout_gold (\skip0.cout_gold), rca0.cout_gate (\rca1.fa0.cin_gate) -> rca0.cout
+Presumably equivalent wires: rca0.fa0.a_gold (\a_gold [0]), rca0.fa0.a_gate (\a_gate [0]) -> rca0.fa0.a
+Presumably equivalent wires: rca0.fa0.b_gold (\b_gold [0]), rca0.fa0.b_gate (\b_gate [0]) -> rca0.fa0.b
+Presumably equivalent wires: rca0.fa0.cin_gold (1'0), rca0.fa0.cin_gate (1'0) -> rca0.fa0.cin
+Presumably equivalent wires: rca0.fa0.cout_gold (\rca0.fa1.cin_gold), rca0.fa0.cout_gate (\rca0.fa1.cin_gate) -> rca0.fa0.cout
+Presumably equivalent wires: rca0.fa0.sum_gold (\skip0.p0_gold), rca0.fa0.sum_gate (\rca0.fa0.sum_gate) -> rca0.fa0.sum
+Presumably equivalent wires: rca0.fa0.w0_gold (\skip0.p0_gold), rca0.fa0.w0_gate (\rca0.fa0.sum_gate) -> rca0.fa0.w0
+Presumably equivalent wires: rca0.fa0.w1_gold (1'0), rca0.fa0.w1_gate (1'0) -> rca0.fa0.w1
+Presumably equivalent wires: rca0.fa0.w2_gold (\rca0.fa1.cin_gold), rca0.fa0.w2_gate (\rca0.fa1.cin_gate) -> rca0.fa0.w2
+Presumably equivalent wires: rca0.fa1.a_gold (\a_gold [1]), rca0.fa1.a_gate (\a_gate [1]) -> rca0.fa1.a
+Presumably equivalent wires: rca0.fa1.b_gold (\b_gold [1]), rca0.fa1.b_gate (\b_gate [1]) -> rca0.fa1.b
+Presumably equivalent wires: rca0.fa1.cin_gold (\rca0.fa1.cin_gold), rca0.fa1.cin_gate (\rca0.fa1.cin_gate) -> rca0.fa1.cin
+Presumably equivalent wires: rca0.fa1.cout_gold (\rca0.fa2.cin_gold), rca0.fa1.cout_gate (\rca0.fa2.cin_gate) -> rca0.fa1.cout
+Presumably equivalent wires: rca0.fa1.sum_gold (\rca0.fa1.sum_gold), rca0.fa1.sum_gate (\rca0.fa1.sum_gate) -> rca0.fa1.sum
+Presumably equivalent wires: rca0.fa1.w0_gold (\rca0.fa1.w0_gold), rca0.fa1.w0_gate (\rca0.fa1.w0_gate) -> rca0.fa1.w0
+Presumably equivalent wires: rca0.fa1.w1_gold (\rca0.fa1.w1_gold), rca0.fa1.w1_gate (\rca0.fa1.w1_gate) -> rca0.fa1.w1
+Presumably equivalent wires: rca0.fa1.w2_gold (\rca0.fa1.w2_gold), rca0.fa1.w2_gate (\rca0.fa1.w2_gate) -> rca0.fa1.w2
+Presumably equivalent wires: rca0.fa2.a_gold (\a_gold [2]), rca0.fa2.a_gate (\a_gate [2]) -> rca0.fa2.a
+Presumably equivalent wires: rca0.fa2.b_gold (\b_gold [2]), rca0.fa2.b_gate (\b_gate [2]) -> rca0.fa2.b
+Presumably equivalent wires: rca0.fa2.cin_gold (\rca0.fa2.cin_gold), rca0.fa2.cin_gate (\rca0.fa2.cin_gate) -> rca0.fa2.cin
+Presumably equivalent wires: rca0.fa2.cout_gold (\rca0.fa3.cin_gold), rca0.fa2.cout_gate (\rca0.fa3.cin_gate) -> rca0.fa2.cout
+Presumably equivalent wires: rca0.fa2.sum_gold (\rca0.fa2.sum_gold), rca0.fa2.sum_gate (\rca0.fa2.sum_gate) -> rca0.fa2.sum
+Presumably equivalent wires: rca0.fa2.w0_gold (\rca0.fa2.w0_gold), rca0.fa2.w0_gate (\rca0.fa2.w0_gate) -> rca0.fa2.w0
+Presumably equivalent wires: rca0.fa2.w1_gold (\rca0.fa2.w1_gold), rca0.fa2.w1_gate (\rca0.fa2.w1_gate) -> rca0.fa2.w1
+Presumably equivalent wires: rca0.fa2.w2_gold (\rca0.fa2.w2_gold), rca0.fa2.w2_gate (\rca0.fa2.w2_gate) -> rca0.fa2.w2
+Presumably equivalent wires: rca0.fa3.a_gold (\a_gold [3]), rca0.fa3.a_gate (\a_gate [3]) -> rca0.fa3.a
+Presumably equivalent wires: rca0.fa3.b_gold (\b_gold [3]), rca0.fa3.b_gate (\b_gate [3]) -> rca0.fa3.b
+Presumably equivalent wires: rca0.fa3.cin_gold (\rca0.fa3.cin_gold), rca0.fa3.cin_gate (\rca0.fa3.cin_gate) -> rca0.fa3.cin
+Presumably equivalent wires: rca0.fa3.cout_gold (\skip0.cout_gold), rca0.fa3.cout_gate (\rca0.fa4.cin_gate) -> rca0.fa3.cout
+Presumably equivalent wires: rca0.fa3.sum_gold (\rca0.fa3.sum_gold), rca0.fa3.sum_gate (\rca0.fa3.sum_gate) -> rca0.fa3.sum
+Presumably equivalent wires: rca0.fa3.w0_gold (\rca0.fa3.w0_gold), rca0.fa3.w0_gate (\rca0.fa3.w0_gate) -> rca0.fa3.w0
+Presumably equivalent wires: rca0.fa3.w1_gold (\rca0.fa3.w1_gold), rca0.fa3.w1_gate (\rca0.fa3.w1_gate) -> rca0.fa3.w1
+Presumably equivalent wires: rca0.fa3.w2_gold (\rca0.fa3.w2_gold), rca0.fa3.w2_gate (\rca0.fa3.w2_gate) -> rca0.fa3.w2
+Presumably equivalent wires: rca1.a_gold (\a_gold [7:4]), rca1.a_gate (\a_gate [11:8]) -> rca1.a
+Presumably equivalent wires: rca1.b_gold (\b_gold [7:4]), rca1.b_gate (\b_gate [11:8]) -> rca1.b
+Presumably equivalent wires: rca1.c_gold ({ \rca1.fa3.cin_gold \rca1.fa2.cin_gold \rca1.fa1.cin_gold }), rca1.c_gate ({ \rca1.fa3.cin_gate \rca1.fa2.cin_gate \rca1.fa1.cin_gate }) -> rca1.c
+Presumably equivalent wires: rca1.cin_gold (\rca1.fa0.cin_gold), rca1.cin_gate (\rca1.fa0.cin_gate) -> rca1.cin
+Presumably equivalent wires: rca1.cout_gold (\skip1.cout_gold), rca1.cout_gate (\skip1.cout_gate) -> rca1.cout
+Presumably equivalent wires: rca1.fa0.a_gold (\a_gold [4]), rca1.fa0.a_gate (\a_gate [8]) -> rca1.fa0.a
+Presumably equivalent wires: rca1.fa0.b_gold (\b_gold [4]), rca1.fa0.b_gate (\b_gate [8]) -> rca1.fa0.b
+Presumably equivalent wires: rca1.fa0.cin_gold (\rca1.fa0.cin_gold), rca1.fa0.cin_gate (\rca1.fa0.cin_gate) -> rca1.fa0.cin
+Presumably equivalent wires: rca1.fa0.cout_gold (\rca1.fa1.cin_gold), rca1.fa0.cout_gate (\rca1.fa1.cin_gate) -> rca1.fa0.cout
+Presumably equivalent wires: rca1.fa0.sum_gold (\rca1.fa0.sum_gold), rca1.fa0.sum_gate (\rca1.fa0.sum_gate) -> rca1.fa0.sum
+Presumably equivalent wires: rca1.fa0.w0_gold (\rca1.fa0.w0_gold), rca1.fa0.w0_gate (\rca1.fa0.w0_gate) -> rca1.fa0.w0
+Presumably equivalent wires: rca1.fa0.w1_gold (\rca1.fa0.w1_gold), rca1.fa0.w1_gate (\rca1.fa0.w1_gate) -> rca1.fa0.w1
+Presumably equivalent wires: rca1.fa0.w2_gold (\rca1.fa0.w2_gold), rca1.fa0.w2_gate (\rca1.fa0.w2_gate) -> rca1.fa0.w2
+Presumably equivalent wires: rca1.fa1.a_gold (\a_gold [5]), rca1.fa1.a_gate (\a_gate [9]) -> rca1.fa1.a
+Presumably equivalent wires: rca1.fa1.b_gold (\b_gold [5]), rca1.fa1.b_gate (\b_gate [9]) -> rca1.fa1.b
+Presumably equivalent wires: rca1.fa1.cin_gold (\rca1.fa1.cin_gold), rca1.fa1.cin_gate (\rca1.fa1.cin_gate) -> rca1.fa1.cin
+Presumably equivalent wires: rca1.fa1.cout_gold (\rca1.fa2.cin_gold), rca1.fa1.cout_gate (\rca1.fa2.cin_gate) -> rca1.fa1.cout
+Presumably equivalent wires: rca1.fa1.sum_gold (\rca1.fa1.sum_gold), rca1.fa1.sum_gate (\rca1.fa1.sum_gate) -> rca1.fa1.sum
+Presumably equivalent wires: rca1.fa1.w0_gold (\rca1.fa1.w0_gold), rca1.fa1.w0_gate (\rca1.fa1.w0_gate) -> rca1.fa1.w0
+Presumably equivalent wires: rca1.fa1.w1_gold (\rca1.fa1.w1_gold), rca1.fa1.w1_gate (\rca1.fa1.w1_gate) -> rca1.fa1.w1
+Presumably equivalent wires: rca1.fa1.w2_gold (\rca1.fa1.w2_gold), rca1.fa1.w2_gate (\rca1.fa1.w2_gate) -> rca1.fa1.w2
+Presumably equivalent wires: rca1.fa2.a_gold (\a_gold [6]), rca1.fa2.a_gate (\a_gate [10]) -> rca1.fa2.a
+Presumably equivalent wires: rca1.fa2.b_gold (\b_gold [6]), rca1.fa2.b_gate (\b_gate [10]) -> rca1.fa2.b
+Presumably equivalent wires: rca1.fa2.cin_gold (\rca1.fa2.cin_gold), rca1.fa2.cin_gate (\rca1.fa2.cin_gate) -> rca1.fa2.cin
+Presumably equivalent wires: rca1.fa2.cout_gold (\rca1.fa3.cin_gold), rca1.fa2.cout_gate (\rca1.fa3.cin_gate) -> rca1.fa2.cout
+Presumably equivalent wires: rca1.fa2.sum_gold (\rca1.fa2.sum_gold), rca1.fa2.sum_gate (\rca1.fa2.sum_gate) -> rca1.fa2.sum
+Presumably equivalent wires: rca1.fa2.w0_gold (\rca1.fa2.w0_gold), rca1.fa2.w0_gate (\rca1.fa2.w0_gate) -> rca1.fa2.w0
+Presumably equivalent wires: rca1.fa2.w1_gold (\rca1.fa2.w1_gold), rca1.fa2.w1_gate (\rca1.fa2.w1_gate) -> rca1.fa2.w1
+Presumably equivalent wires: rca1.fa2.w2_gold (\rca1.fa2.w2_gold), rca1.fa2.w2_gate (\rca1.fa2.w2_gate) -> rca1.fa2.w2
+Presumably equivalent wires: rca1.fa3.a_gold (\a_gold [7]), rca1.fa3.a_gate (\a_gate [11]) -> rca1.fa3.a
+Presumably equivalent wires: rca1.fa3.b_gold (\b_gold [7]), rca1.fa3.b_gate (\b_gate [11]) -> rca1.fa3.b
+Presumably equivalent wires: rca1.fa3.cin_gold (\rca1.fa3.cin_gold), rca1.fa3.cin_gate (\rca1.fa3.cin_gate) -> rca1.fa3.cin
+Presumably equivalent wires: rca1.fa3.cout_gold (\skip1.cout_gold), rca1.fa3.cout_gate (\skip1.cout_gate) -> rca1.fa3.cout
+Presumably equivalent wires: rca1.fa3.sum_gold (\rca1.fa3.sum_gold), rca1.fa3.sum_gate (\rca1.fa3.sum_gate) -> rca1.fa3.sum
+Presumably equivalent wires: rca1.fa3.w0_gold (\rca1.fa3.w0_gold), rca1.fa3.w0_gate (\rca1.fa3.w0_gate) -> rca1.fa3.w0
+Presumably equivalent wires: rca1.fa3.w1_gold (\rca1.fa3.w1_gold), rca1.fa3.w1_gate (\rca1.fa3.w1_gate) -> rca1.fa3.w1
+Presumably equivalent wires: rca1.fa3.w2_gold (\rca1.fa3.w2_gold), rca1.fa3.w2_gate (\rca1.fa3.w2_gate) -> rca1.fa3.w2
+Presumably equivalent wires: rca1.sum_gold ({ \rca1.fa3.sum_gold \rca1.fa2.sum_gold \rca1.fa1.sum_gold \rca1.fa0.sum_gold }), rca1.sum_gate ({ \rca1.fa3.sum_gate \rca1.fa2.sum_gate \rca1.fa1.sum_gate \rca1.fa0.sum_gate }) -> rca1.sum
+Presumably equivalent wires: rca2.a_gold (\a_gold [11:8]), rca2.a_gate (\a_gate [15:12]) -> rca2.a
+Presumably equivalent wires: rca2.b_gold (\b_gold [11:8]), rca2.b_gate (\b_gate [15:12]) -> rca2.b
+Presumably equivalent wires: rca2.c_gold ({ \rca2.fa3.cin_gold \rca2.fa2.cin_gold \rca2.fa1.cin_gold }), rca2.c_gate ({ \rca2.fa3.cin_gate \rca2.fa2.cin_gate \rca2.fa1.cin_gate }) -> rca2.c
+Presumably equivalent wires: rca2.cin_gold (\rca2.fa0.cin_gold), rca2.cin_gate (\rca2.fa0.cin_gate) -> rca2.cin
+Presumably equivalent wires: rca2.cout_gold (\skip2.cout_gold), rca2.cout_gate (\skip2.cout_gate) -> rca2.cout
+Presumably equivalent wires: rca2.fa0.a_gold (\a_gold [8]), rca2.fa0.a_gate (\a_gate [12]) -> rca2.fa0.a
+Presumably equivalent wires: rca2.fa0.b_gold (\b_gold [8]), rca2.fa0.b_gate (\b_gate [12]) -> rca2.fa0.b
+Presumably equivalent wires: rca2.fa0.cin_gold (\rca2.fa0.cin_gold), rca2.fa0.cin_gate (\rca2.fa0.cin_gate) -> rca2.fa0.cin
+Presumably equivalent wires: rca2.fa0.cout_gold (\rca2.fa1.cin_gold), rca2.fa0.cout_gate (\rca2.fa1.cin_gate) -> rca2.fa0.cout
+Presumably equivalent wires: rca2.fa0.sum_gold (\rca2.fa0.sum_gold), rca2.fa0.sum_gate (\rca2.fa0.sum_gate) -> rca2.fa0.sum
+Presumably equivalent wires: rca2.fa0.w0_gold (\rca2.fa0.w0_gold), rca2.fa0.w0_gate (\rca2.fa0.w0_gate) -> rca2.fa0.w0
+Presumably equivalent wires: rca2.fa0.w1_gold (\rca2.fa0.w1_gold), rca2.fa0.w1_gate (\rca2.fa0.w1_gate) -> rca2.fa0.w1
+Presumably equivalent wires: rca2.fa0.w2_gold (\rca2.fa0.w2_gold), rca2.fa0.w2_gate (\rca2.fa0.w2_gate) -> rca2.fa0.w2
+Presumably equivalent wires: rca2.fa1.a_gold (\a_gold [9]), rca2.fa1.a_gate (\a_gate [13]) -> rca2.fa1.a
+Presumably equivalent wires: rca2.fa1.b_gold (\b_gold [9]), rca2.fa1.b_gate (\b_gate [13]) -> rca2.fa1.b
+Presumably equivalent wires: rca2.fa1.cin_gold (\rca2.fa1.cin_gold), rca2.fa1.cin_gate (\rca2.fa1.cin_gate) -> rca2.fa1.cin
+Presumably equivalent wires: rca2.fa1.cout_gold (\rca2.fa2.cin_gold), rca2.fa1.cout_gate (\rca2.fa2.cin_gate) -> rca2.fa1.cout
+Presumably equivalent wires: rca2.fa1.sum_gold (\rca2.fa1.sum_gold), rca2.fa1.sum_gate (\rca2.fa1.sum_gate) -> rca2.fa1.sum
+Presumably equivalent wires: rca2.fa1.w0_gold (\rca2.fa1.w0_gold), rca2.fa1.w0_gate (\rca2.fa1.w0_gate) -> rca2.fa1.w0
+Presumably equivalent wires: rca2.fa1.w1_gold (\rca2.fa1.w1_gold), rca2.fa1.w1_gate (\rca2.fa1.w1_gate) -> rca2.fa1.w1
+Presumably equivalent wires: rca2.fa1.w2_gold (\rca2.fa1.w2_gold), rca2.fa1.w2_gate (\rca2.fa1.w2_gate) -> rca2.fa1.w2
+Presumably equivalent wires: rca2.fa2.a_gold (\a_gold [10]), rca2.fa2.a_gate (\a_gate [14]) -> rca2.fa2.a
+Presumably equivalent wires: rca2.fa2.b_gold (\b_gold [10]), rca2.fa2.b_gate (\b_gate [14]) -> rca2.fa2.b
+Presumably equivalent wires: rca2.fa2.cin_gold (\rca2.fa2.cin_gold), rca2.fa2.cin_gate (\rca2.fa2.cin_gate) -> rca2.fa2.cin
+Presumably equivalent wires: rca2.fa2.cout_gold (\rca2.fa3.cin_gold), rca2.fa2.cout_gate (\rca2.fa3.cin_gate) -> rca2.fa2.cout
+Presumably equivalent wires: rca2.fa2.sum_gold (\rca2.fa2.sum_gold), rca2.fa2.sum_gate (\rca2.fa2.sum_gate) -> rca2.fa2.sum
+Presumably equivalent wires: rca2.fa2.w0_gold (\rca2.fa2.w0_gold), rca2.fa2.w0_gate (\rca2.fa2.w0_gate) -> rca2.fa2.w0
+Presumably equivalent wires: rca2.fa2.w1_gold (\rca2.fa2.w1_gold), rca2.fa2.w1_gate (\rca2.fa2.w1_gate) -> rca2.fa2.w1
+Presumably equivalent wires: rca2.fa2.w2_gold (\rca2.fa2.w2_gold), rca2.fa2.w2_gate (\rca2.fa2.w2_gate) -> rca2.fa2.w2
+Presumably equivalent wires: rca2.fa3.a_gold (\a_gold [11]), rca2.fa3.a_gate (\a_gate [15]) -> rca2.fa3.a
+Presumably equivalent wires: rca2.fa3.b_gold (\b_gold [11]), rca2.fa3.b_gate (\b_gate [15]) -> rca2.fa3.b
+Presumably equivalent wires: rca2.fa3.cin_gold (\rca2.fa3.cin_gold), rca2.fa3.cin_gate (\rca2.fa3.cin_gate) -> rca2.fa3.cin
+Presumably equivalent wires: rca2.fa3.cout_gold (\skip2.cout_gold), rca2.fa3.cout_gate (\skip2.cout_gate) -> rca2.fa3.cout
+Presumably equivalent wires: rca2.fa3.sum_gold (\rca2.fa3.sum_gold), rca2.fa3.sum_gate (\rca2.fa3.sum_gate) -> rca2.fa3.sum
+Presumably equivalent wires: rca2.fa3.w0_gold (\rca2.fa3.w0_gold), rca2.fa3.w0_gate (\rca2.fa3.w0_gate) -> rca2.fa3.w0
+Presumably equivalent wires: rca2.fa3.w1_gold (\rca2.fa3.w1_gold), rca2.fa3.w1_gate (\rca2.fa3.w1_gate) -> rca2.fa3.w1
+Presumably equivalent wires: rca2.fa3.w2_gold (\rca2.fa3.w2_gold), rca2.fa3.w2_gate (\rca2.fa3.w2_gate) -> rca2.fa3.w2
+Presumably equivalent wires: rca2.sum_gold ({ \rca2.fa3.sum_gold \rca2.fa2.sum_gold \rca2.fa1.sum_gold \rca2.fa0.sum_gold }), rca2.sum_gate ({ \rca2.fa3.sum_gate \rca2.fa2.sum_gate \rca2.fa1.sum_gate \rca2.fa0.sum_gate }) -> rca2.sum
+Presumably equivalent wires: skip1.P_gold (\skip1.P_gold), skip1.P_gate (\skip1.P_gate) -> skip1.P
+Presumably equivalent wires: skip1.P0Cout_gold (\skip1.P0Cout_gold), skip1.P0Cout_gate (\skip1.P0Cout_gate) -> skip1.P0Cout
+Presumably equivalent wires: skip1.P1Cout_gold (\skip1.P1Cout_gold), skip1.P1Cout_gate (\skip1.P1Cout_gate) -> skip1.P1Cout
+Presumably equivalent wires: skip1.a_gold (\a_gold [7:4]), skip1.a_gate (\a_gate [11:8]) -> skip1.a
+Presumably equivalent wires: skip1.b_gold (\b_gold [7:4]), skip1.b_gate (\b_gate [11:8]) -> skip1.b
+Presumably equivalent wires: skip1.cin_gold (\rca1.fa0.cin_gold), skip1.cin_gate (\rca1.fa0.cin_gate) -> skip1.cin
+Presumably equivalent wires: skip1.cin_next_gold (\rca2.fa0.cin_gold), skip1.cin_next_gate (\rca2.fa0.cin_gate) -> skip1.cin_next
+Presumably equivalent wires: skip1.cout_gold (\skip1.cout_gold), skip1.cout_gate (\skip1.cout_gate) -> skip1.cout
+Presumably equivalent wires: skip1.nP_gold (\skip1.nP_gold), skip1.nP_gate (\skip1.nP_gate) -> skip1.nP
+Presumably equivalent wires: skip1.p0_gold (\rca1.fa0.w0_gold), skip1.p0_gate (\rca1.fa0.w0_gate) -> skip1.p0
+Presumably equivalent wires: skip1.p1_gold (\rca1.fa1.w0_gold), skip1.p1_gate (\rca1.fa1.w0_gate) -> skip1.p1
+Presumably equivalent wires: skip1.p2_gold (\rca1.fa2.w0_gold), skip1.p2_gate (\rca1.fa2.w0_gate) -> skip1.p2
+Presumably equivalent wires: skip1.p3_gold (\rca1.fa3.w0_gold), skip1.p3_gate (\rca1.fa3.w0_gate) -> skip1.p3
+Presumably equivalent wires: skip2.P_gold (\skip2.P_gold), skip2.P_gate (\skip2.P_gate) -> skip2.P
+Presumably equivalent wires: skip2.P0Cout_gold (\skip2.P0Cout_gold), skip2.P0Cout_gate (\skip2.P0Cout_gate) -> skip2.P0Cout
+Presumably equivalent wires: skip2.P1Cout_gold (\skip2.P1Cout_gold), skip2.P1Cout_gate (\skip2.P1Cout_gate) -> skip2.P1Cout
+Presumably equivalent wires: skip2.a_gold (\a_gold [11:8]), skip2.a_gate (\a_gate [15:12]) -> skip2.a
+Presumably equivalent wires: skip2.b_gold (\b_gold [11:8]), skip2.b_gate (\b_gate [15:12]) -> skip2.b
+Presumably equivalent wires: skip2.cin_gold (\rca2.fa0.cin_gold), skip2.cin_gate (\rca2.fa0.cin_gate) -> skip2.cin
+Presumably equivalent wires: skip2.cin_next_gold (\rca3.fa0.cin_gold), skip2.cin_next_gate (\cout_gate) -> skip2.cin_next
+Presumably equivalent wires: skip2.cout_gold (\skip2.cout_gold), skip2.cout_gate (\skip2.cout_gate) -> skip2.cout
+Presumably equivalent wires: skip2.nP_gold (\skip2.nP_gold), skip2.nP_gate (\skip2.nP_gate) -> skip2.nP
+Presumably equivalent wires: skip2.p0_gold (\rca2.fa0.w0_gold), skip2.p0_gate (\rca2.fa0.w0_gate) -> skip2.p0
+Presumably equivalent wires: skip2.p1_gold (\rca2.fa1.w0_gold), skip2.p1_gate (\rca2.fa1.w0_gate) -> skip2.p1
+Presumably equivalent wires: skip2.p2_gold (\rca2.fa2.w0_gold), skip2.p2_gate (\rca2.fa2.w0_gate) -> skip2.p2
+Presumably equivalent wires: skip2.p3_gold (\rca2.fa3.w0_gold), skip2.p3_gate (\rca2.fa3.w0_gate) -> skip2.p3
+Presumably equivalent wires: sum_gold ({ \rca3.fa3.sum_gold \rca3.fa2.sum_gold \rca3.fa1.sum_gold \rca3.fa0.sum_gold \rca2.fa3.sum_gold \rca2.fa2.sum_gold \rca2.fa1.sum_gold \rca2.fa0.sum_gold \rca1.fa3.sum_gold \rca1.fa2.sum_gold \rca1.fa1.sum_gold \rca1.fa0.sum_gold \rca0.fa3.sum_gold \rca0.fa2.sum_gold \rca0.fa1.sum_gold \skip0.p0_gold }), sum_gate ({ \rca2.fa3.sum_gate \rca2.fa2.sum_gate \rca2.fa1.sum_gate \rca2.fa0.sum_gate \rca1.fa3.sum_gate \rca1.fa2.sum_gate \rca1.fa1.sum_gate \rca1.fa0.sum_gate \rca0.fa7.sum_gate \rca0.fa6.sum_gate \rca0.fa5.sum_gate \rca0.fa4.sum_gate \rca0.fa3.sum_gate \rca0.fa2.sum_gate \rca0.fa1.sum_gate \rca0.fa0.sum_gate }) -> sum
+Changing input A of cell $flatten\rca0.\fa1.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:6$31_gate ($and): \rca0.fa1.w0_gate -> \rca0.fa1.w0
+Changing input B of cell $flatten\rca0.\fa1.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:6$31_gate ($and): \rca0.fa1.cin_gate -> \rca0.fa1.cin
+Changing input A of cell $flatten\rca0.\fa1.$or$CSkipA/area_track/iter_02/attempt_0/candidate.v:8$33_gate ($or): \rca0.fa1.w1_gate -> \rca0.fa1.w1
+Changing input B of cell $flatten\rca0.\fa1.$or$CSkipA/area_track/iter_02/attempt_0/candidate.v:8$33_gate ($or): \rca0.fa1.w2_gate -> \rca0.fa1.w2
+Changing input A of cell $flatten\rca0.\fa1.$xor$CSkipA/area_track/iter_02/attempt_0/candidate.v:5$30_gate ($xor): \rca0.fa1.w0_gate -> \rca0.fa1.w0
+Changing input B of cell $flatten\rca0.\fa1.$xor$CSkipA/area_track/iter_02/attempt_0/candidate.v:5$30_gate ($xor): \rca0.fa1.cin_gate -> \rca0.fa1.cin
+Changing input A of cell $flatten\rca0.\fa2.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:6$31_gate ($and): \rca0.fa2.w0_gate -> \rca0.fa2.w0
+Changing input B of cell $flatten\rca0.\fa2.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:6$31_gate ($and): \rca0.fa2.cin_gate -> \rca0.fa2.cin
+Changing input A of cell $flatten\rca0.\fa2.$or$CSkipA/area_track/iter_02/attempt_0/candidate.v:8$33_gate ($or): \rca0.fa2.w1_gate -> \rca0.fa2.w1
+Changing input B of cell $flatten\rca0.\fa2.$or$CSkipA/area_track/iter_02/attempt_0/candidate.v:8$33_gate ($or): \rca0.fa2.w2_gate -> \rca0.fa2.w2
+Changing input A of cell $flatten\rca0.\fa2.$xor$CSkipA/area_track/iter_02/attempt_0/candidate.v:5$30_gate ($xor): \rca0.fa2.w0_gate -> \rca0.fa2.w0
+Changing input B of cell $flatten\rca0.\fa2.$xor$CSkipA/area_track/iter_02/attempt_0/candidate.v:5$30_gate ($xor): \rca0.fa2.cin_gate -> \rca0.fa2.cin
+Changing input A of cell $flatten\rca0.\fa3.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:6$31_gate ($and): \rca0.fa3.w0_gate -> \rca0.fa3.w0
+Changing input B of cell $flatten\rca0.\fa3.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:6$31_gate ($and): \rca0.fa3.cin_gate -> \rca0.fa3.cin
+Changing input A of cell $flatten\rca0.\fa3.$or$CSkipA/area_track/iter_02/attempt_0/candidate.v:8$33_gate ($or): \rca0.fa3.w1_gate -> \rca0.fa3.w1
+Changing input B of cell $flatten\rca0.\fa3.$or$CSkipA/area_track/iter_02/attempt_0/candidate.v:8$33_gate ($or): \rca0.fa3.w2_gate -> \rca0.fa3.w2
+Changing input A of cell $flatten\rca0.\fa3.$xor$CSkipA/area_track/iter_02/attempt_0/candidate.v:5$30_gate ($xor): \rca0.fa3.w0_gate -> \rca0.fa3.w0
+Changing input B of cell $flatten\rca0.\fa3.$xor$CSkipA/area_track/iter_02/attempt_0/candidate.v:5$30_gate ($xor): \rca0.fa3.cin_gate -> \rca0.fa3.cin
+Changing input A of cell $flatten\rca1.\fa0.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:6$31_gate ($and): \rca1.fa0.w0_gate -> \rca1.fa0.w0
+Changing input B of cell $flatten\rca1.\fa0.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:6$31_gate ($and): \rca1.fa0.cin_gate -> \rca1.fa0.cin
+Changing input A of cell $flatten\rca1.\fa0.$or$CSkipA/area_track/iter_02/attempt_0/candidate.v:8$33_gate ($or): \rca1.fa0.w1_gate -> \rca1.fa0.w1
+Changing input B of cell $flatten\rca1.\fa0.$or$CSkipA/area_track/iter_02/attempt_0/candidate.v:8$33_gate ($or): \rca1.fa0.w2_gate -> \rca1.fa0.w2
+Changing input A of cell $flatten\rca1.\fa0.$xor$CSkipA/area_track/iter_02/attempt_0/candidate.v:5$30_gate ($xor): \rca1.fa0.w0_gate -> \rca1.fa0.w0
+Changing input B of cell $flatten\rca1.\fa0.$xor$CSkipA/area_track/iter_02/attempt_0/candidate.v:5$30_gate ($xor): \rca1.fa0.cin_gate -> \rca1.fa0.cin
+Changing input A of cell $flatten\rca1.\fa1.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:6$31_gate ($and): \rca1.fa1.w0_gate -> \rca1.fa1.w0
+Changing input B of cell $flatten\rca1.\fa1.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:6$31_gate ($and): \rca1.fa1.cin_gate -> \rca1.fa1.cin
+Changing input A of cell $flatten\rca1.\fa1.$or$CSkipA/area_track/iter_02/attempt_0/candidate.v:8$33_gate ($or): \rca1.fa1.w1_gate -> \rca1.fa1.w1
+Changing input B of cell $flatten\rca1.\fa1.$or$CSkipA/area_track/iter_02/attempt_0/candidate.v:8$33_gate ($or): \rca1.fa1.w2_gate -> \rca1.fa1.w2
+Changing input A of cell $flatten\rca1.\fa1.$xor$CSkipA/area_track/iter_02/attempt_0/candidate.v:5$30_gate ($xor): \rca1.fa1.w0_gate -> \rca1.fa1.w0
+Changing input B of cell $flatten\rca1.\fa1.$xor$CSkipA/area_track/iter_02/attempt_0/candidate.v:5$30_gate ($xor): \rca1.fa1.cin_gate -> \rca1.fa1.cin
+Changing input A of cell $flatten\rca1.\fa2.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:6$31_gate ($and): \rca1.fa2.w0_gate -> \rca1.fa2.w0
+Changing input B of cell $flatten\rca1.\fa2.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:6$31_gate ($and): \rca1.fa2.cin_gate -> \rca1.fa2.cin
+Changing input A of cell $flatten\rca1.\fa2.$or$CSkipA/area_track/iter_02/attempt_0/candidate.v:8$33_gate ($or): \rca1.fa2.w1_gate -> \rca1.fa2.w1
+Changing input B of cell $flatten\rca1.\fa2.$or$CSkipA/area_track/iter_02/attempt_0/candidate.v:8$33_gate ($or): \rca1.fa2.w2_gate -> \rca1.fa2.w2
+Changing input A of cell $flatten\rca1.\fa2.$xor$CSkipA/area_track/iter_02/attempt_0/candidate.v:5$30_gate ($xor): \rca1.fa2.w0_gate -> \rca1.fa2.w0
+Changing input B of cell $flatten\rca1.\fa2.$xor$CSkipA/area_track/iter_02/attempt_0/candidate.v:5$30_gate ($xor): \rca1.fa2.cin_gate -> \rca1.fa2.cin
+Changing input A of cell $flatten\rca1.\fa3.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:6$31_gate ($and): \rca1.fa3.w0_gate -> \rca1.fa3.w0
+Changing input B of cell $flatten\rca1.\fa3.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:6$31_gate ($and): \rca1.fa3.cin_gate -> \rca1.fa3.cin
+Changing input A of cell $flatten\rca1.\fa3.$or$CSkipA/area_track/iter_02/attempt_0/candidate.v:8$33_gate ($or): \rca1.fa3.w1_gate -> \rca1.fa3.w1
+Changing input B of cell $flatten\rca1.\fa3.$or$CSkipA/area_track/iter_02/attempt_0/candidate.v:8$33_gate ($or): \rca1.fa3.w2_gate -> \rca1.fa3.w2
+Changing input A of cell $flatten\rca1.\fa3.$xor$CSkipA/area_track/iter_02/attempt_0/candidate.v:5$30_gate ($xor): \rca1.fa3.w0_gate -> \rca1.fa3.w0
+Changing input B of cell $flatten\rca1.\fa3.$xor$CSkipA/area_track/iter_02/attempt_0/candidate.v:5$30_gate ($xor): \rca1.fa3.cin_gate -> \rca1.fa3.cin
+Changing input A of cell $flatten\rca2.\fa0.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:6$31_gate ($and): \rca2.fa0.w0_gate -> \rca2.fa0.w0
+Changing input B of cell $flatten\rca2.\fa0.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:6$31_gate ($and): \rca2.fa0.cin_gate -> \rca2.fa0.cin
+Changing input A of cell $flatten\rca2.\fa0.$or$CSkipA/area_track/iter_02/attempt_0/candidate.v:8$33_gate ($or): \rca2.fa0.w1_gate -> \rca2.fa0.w1
+Changing input B of cell $flatten\rca2.\fa0.$or$CSkipA/area_track/iter_02/attempt_0/candidate.v:8$33_gate ($or): \rca2.fa0.w2_gate -> \rca2.fa0.w2
+Changing input A of cell $flatten\rca2.\fa0.$xor$CSkipA/area_track/iter_02/attempt_0/candidate.v:5$30_gate ($xor): \rca2.fa0.w0_gate -> \rca2.fa0.w0
+Changing input B of cell $flatten\rca2.\fa0.$xor$CSkipA/area_track/iter_02/attempt_0/candidate.v:5$30_gate ($xor): \rca2.fa0.cin_gate -> \rca2.fa0.cin
+Changing input A of cell $flatten\rca2.\fa1.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:6$31_gate ($and): \rca2.fa1.w0_gate -> \rca2.fa1.w0
+Changing input B of cell $flatten\rca2.\fa1.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:6$31_gate ($and): \rca2.fa1.cin_gate -> \rca2.fa1.cin
+Changing input A of cell $flatten\rca2.\fa1.$or$CSkipA/area_track/iter_02/attempt_0/candidate.v:8$33_gate ($or): \rca2.fa1.w1_gate -> \rca2.fa1.w1
+Changing input B of cell $flatten\rca2.\fa1.$or$CSkipA/area_track/iter_02/attempt_0/candidate.v:8$33_gate ($or): \rca2.fa1.w2_gate -> \rca2.fa1.w2
+Changing input A of cell $flatten\rca2.\fa1.$xor$CSkipA/area_track/iter_02/attempt_0/candidate.v:5$30_gate ($xor): \rca2.fa1.w0_gate -> \rca2.fa1.w0
+Changing input B of cell $flatten\rca2.\fa1.$xor$CSkipA/area_track/iter_02/attempt_0/candidate.v:5$30_gate ($xor): \rca2.fa1.cin_gate -> \rca2.fa1.cin
+Changing input A of cell $flatten\rca2.\fa2.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:6$31_gate ($and): \rca2.fa2.w0_gate -> \rca2.fa2.w0
+Changing input B of cell $flatten\rca2.\fa2.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:6$31_gate ($and): \rca2.fa2.cin_gate -> \rca2.fa2.cin
+Changing input A of cell $flatten\rca2.\fa2.$or$CSkipA/area_track/iter_02/attempt_0/candidate.v:8$33_gate ($or): \rca2.fa2.w1_gate -> \rca2.fa2.w1
+Changing input B of cell $flatten\rca2.\fa2.$or$CSkipA/area_track/iter_02/attempt_0/candidate.v:8$33_gate ($or): \rca2.fa2.w2_gate -> \rca2.fa2.w2
+Changing input A of cell $flatten\rca2.\fa2.$xor$CSkipA/area_track/iter_02/attempt_0/candidate.v:5$30_gate ($xor): \rca2.fa2.w0_gate -> \rca2.fa2.w0
+Changing input B of cell $flatten\rca2.\fa2.$xor$CSkipA/area_track/iter_02/attempt_0/candidate.v:5$30_gate ($xor): \rca2.fa2.cin_gate -> \rca2.fa2.cin
+Changing input A of cell $flatten\rca2.\fa3.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:6$31_gate ($and): \rca2.fa3.w0_gate -> \rca2.fa3.w0
+Changing input B of cell $flatten\rca2.\fa3.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:6$31_gate ($and): \rca2.fa3.cin_gate -> \rca2.fa3.cin
+Changing input A of cell $flatten\rca2.\fa3.$or$CSkipA/area_track/iter_02/attempt_0/candidate.v:8$33_gate ($or): \rca2.fa3.w1_gate -> \rca2.fa3.w1
+Changing input B of cell $flatten\rca2.\fa3.$or$CSkipA/area_track/iter_02/attempt_0/candidate.v:8$33_gate ($or): \rca2.fa3.w2_gate -> \rca2.fa3.w2
+Changing input A of cell $flatten\rca2.\fa3.$xor$CSkipA/area_track/iter_02/attempt_0/candidate.v:5$30_gate ($xor): \rca2.fa3.w0_gate -> \rca2.fa3.w0
+Changing input B of cell $flatten\rca2.\fa3.$xor$CSkipA/area_track/iter_02/attempt_0/candidate.v:5$30_gate ($xor): \rca2.fa3.cin_gate -> \rca2.fa3.cin
+Changing input A of cell $flatten\skip1.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:18$38_gate ($and): \rca1.fa0.w0_gate -> \rca1.fa0.w0
+Changing input B of cell $flatten\skip1.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:18$38_gate ($and): \rca1.fa1.w0_gate -> \rca1.fa1.w0
+Changing input B of cell $flatten\skip1.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:18$39_gate ($and): \rca1.fa2.w0_gate -> \rca1.fa2.w0
+Changing input B of cell $flatten\skip1.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:18$40_gate ($and): \rca1.fa3.w0_gate -> \rca1.fa3.w0
+Changing input A of cell $flatten\skip1.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:21$42_gate ($and): \skip1.P_gate -> \skip1.P
+Changing input B of cell $flatten\skip1.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:21$42_gate ($and): \rca1.fa0.cin_gate -> \rca1.fa0.cin
+Changing input A of cell $flatten\skip1.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:22$43_gate ($and): \skip1.nP_gate -> \skip1.nP
+Changing input B of cell $flatten\skip1.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:22$43_gate ($and): \skip1.cout_gate -> \skip1.cout
+Changing input A of cell $flatten\skip1.$not$CSkipA/area_track/iter_02/attempt_0/candidate.v:20$41_gate ($not): \skip1.P_gate -> \skip1.P
+Changing input A of cell $flatten\skip1.$or$CSkipA/area_track/iter_02/attempt_0/candidate.v:23$44_gate ($or): \skip1.P1Cout_gate -> \skip1.P1Cout
+Changing input B of cell $flatten\skip1.$or$CSkipA/area_track/iter_02/attempt_0/candidate.v:23$44_gate ($or): \skip1.P0Cout_gate -> \skip1.P0Cout
+Changing input A of cell $flatten\skip2.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:18$38_gate ($and): \rca2.fa0.w0_gate -> \rca2.fa0.w0
+Changing input B of cell $flatten\skip2.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:18$38_gate ($and): \rca2.fa1.w0_gate -> \rca2.fa1.w0
+Changing input B of cell $flatten\skip2.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:18$39_gate ($and): \rca2.fa2.w0_gate -> \rca2.fa2.w0
+Changing input B of cell $flatten\skip2.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:18$40_gate ($and): \rca2.fa3.w0_gate -> \rca2.fa3.w0
+Changing input A of cell $flatten\skip2.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:21$42_gate ($and): \skip2.P_gate -> \skip2.P
+Changing input B of cell $flatten\skip2.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:21$42_gate ($and): \rca2.fa0.cin_gate -> \rca2.fa0.cin
+Changing input A of cell $flatten\skip2.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:22$43_gate ($and): \skip2.nP_gate -> \skip2.nP
+Changing input B of cell $flatten\skip2.$and$CSkipA/area_track/iter_02/attempt_0/candidate.v:22$43_gate ($and): \skip2.cout_gate -> \skip2.cout
+Changing input A of cell $flatten\skip2.$not$CSkipA/area_track/iter_02/attempt_0/candidate.v:20$41_gate ($not): \skip2.P_gate -> \skip2.P
+Changing input A of cell $flatten\skip2.$or$CSkipA/area_track/iter_02/attempt_0/candidate.v:23$44_gate ($or): \skip2.P1Cout_gate -> \skip2.P1Cout
+Changing input B of cell $flatten\skip2.$or$CSkipA/area_track/iter_02/attempt_0/candidate.v:23$44_gate ($or): \skip2.P0Cout_gate -> \skip2.P0Cout
+Changing input A of cell $flatten\rca0.\fa1.$and$CSkipA/baseline/adder16_baseline.v:6$3_gold ($and): \rca0.fa1.w0_gold -> \rca0.fa1.w0
+Changing input B of cell $flatten\rca0.\fa1.$and$CSkipA/baseline/adder16_baseline.v:6$3_gold ($and): \rca0.fa1.cin_gold -> \rca0.fa1.cin
+Changing input A of cell $flatten\rca0.\fa1.$or$CSkipA/baseline/adder16_baseline.v:8$5_gold ($or): \rca0.fa1.w1_gold -> \rca0.fa1.w1
+Changing input B of cell $flatten\rca0.\fa1.$or$CSkipA/baseline/adder16_baseline.v:8$5_gold ($or): \rca0.fa1.w2_gold -> \rca0.fa1.w2
+Changing input A of cell $flatten\rca0.\fa1.$xor$CSkipA/baseline/adder16_baseline.v:5$2_gold ($xor): \rca0.fa1.w0_gold -> \rca0.fa1.w0
+Changing input B of cell $flatten\rca0.\fa1.$xor$CSkipA/baseline/adder16_baseline.v:5$2_gold ($xor): \rca0.fa1.cin_gold -> \rca0.fa1.cin
+Changing input A of cell $flatten\rca0.\fa2.$and$CSkipA/baseline/adder16_baseline.v:6$3_gold ($and): \rca0.fa2.w0_gold -> \rca0.fa2.w0
+Changing input B of cell $flatten\rca0.\fa2.$and$CSkipA/baseline/adder16_baseline.v:6$3_gold ($and): \rca0.fa2.cin_gold -> \rca0.fa2.cin
+Changing input A of cell $flatten\rca0.\fa2.$or$CSkipA/baseline/adder16_baseline.v:8$5_gold ($or): \rca0.fa2.w1_gold -> \rca0.fa2.w1
+Changing input B of cell $flatten\rca0.\fa2.$or$CSkipA/baseline/adder16_baseline.v:8$5_gold ($or): \rca0.fa2.w2_gold -> \rca0.fa2.w2
+Changing input A of cell $flatten\rca0.\fa2.$xor$CSkipA/baseline/adder16_baseline.v:5$2_gold ($xor): \rca0.fa2.w0_gold -> \rca0.fa2.w0
+Changing input B of cell $flatten\rca0.\fa2.$xor$CSkipA/baseline/adder16_baseline.v:5$2_gold ($xor): \rca0.fa2.cin_gold -> \rca0.fa2.cin
+Changing input A of cell $flatten\rca0.\fa3.$and$CSkipA/baseline/adder16_baseline.v:6$3_gold ($and): \rca0.fa3.w0_gold -> \rca0.fa3.w0
+Changing input B of cell $flatten\rca0.\fa3.$and$CSkipA/baseline/adder16_baseline.v:6$3_gold ($and): \rca0.fa3.cin_gold -> \rca0.fa3.cin
+Changing input A of cell $flatten\rca0.\fa3.$or$CSkipA/baseline/adder16_baseline.v:8$5_gold ($or): \rca0.fa3.w1_gold -> \rca0.fa3.w1
+Changing input B of cell $flatten\rca0.\fa3.$or$CSkipA/baseline/adder16_baseline.v:8$5_gold ($or): \rca0.fa3.w2_gold -> \rca0.fa3.w2
+Changing input A of cell $flatten\rca0.\fa3.$xor$CSkipA/baseline/adder16_baseline.v:5$2_gold ($xor): \rca0.fa3.w0_gold -> \rca0.fa3.w0
+Changing input B of cell $flatten\rca0.\fa3.$xor$CSkipA/baseline/adder16_baseline.v:5$2_gold ($xor): \rca0.fa3.cin_gold -> \rca0.fa3.cin
+Changing input A of cell $flatten\rca1.\fa0.$and$CSkipA/baseline/adder16_baseline.v:6$3_gold ($and): \rca1.fa0.w0_gold -> \rca1.fa0.w0
+Changing input B of cell $flatten\rca1.\fa0.$and$CSkipA/baseline/adder16_baseline.v:6$3_gold ($and): \rca1.fa0.cin_gold -> \rca1.fa0.cin
+Changing input A of cell $flatten\rca1.\fa0.$or$CSkipA/baseline/adder16_baseline.v:8$5_gold ($or): \rca1.fa0.w1_gold -> \rca1.fa0.w1
+Changing input B of cell $flatten\rca1.\fa0.$or$CSkipA/baseline/adder16_baseline.v:8$5_gold ($or): \rca1.fa0.w2_gold -> \rca1.fa0.w2
+Changing input A of cell $flatten\rca1.\fa0.$xor$CSkipA/baseline/adder16_baseline.v:5$2_gold ($xor): \rca1.fa0.w0_gold -> \rca1.fa0.w0
+Changing input B of cell $flatten\rca1.\fa0.$xor$CSkipA/baseline/adder16_baseline.v:5$2_gold ($xor): \rca1.fa0.cin_gold -> \rca1.fa0.cin
+Changing input A of cell $flatten\rca1.\fa1.$and$CSkipA/baseline/adder16_baseline.v:6$3_gold ($and): \rca1.fa1.w0_gold -> \rca1.fa1.w0
+Changing input B of cell $flatten\rca1.\fa1.$and$CSkipA/baseline/adder16_baseline.v:6$3_gold ($and): \rca1.fa1.cin_gold -> \rca1.fa1.cin
+Changing input A of cell $flatten\rca1.\fa1.$or$CSkipA/baseline/adder16_baseline.v:8$5_gold ($or): \rca1.fa1.w1_gold -> \rca1.fa1.w1
+Changing input B of cell $flatten\rca1.\fa1.$or$CSkipA/baseline/adder16_baseline.v:8$5_gold ($or): \rca1.fa1.w2_gold -> \rca1.fa1.w2
+Changing input A of cell $flatten\rca1.\fa1.$xor$CSkipA/baseline/adder16_baseline.v:5$2_gold ($xor): \rca1.fa1.w0_gold -> \rca1.fa1.w0
+Changing input B of cell $flatten\rca1.\fa1.$xor$CSkipA/baseline/adder16_baseline.v:5$2_gold ($xor): \rca1.fa1.cin_gold -> \rca1.fa1.cin
+Changing input A of cell $flatten\rca1.\fa2.$and$CSkipA/baseline/adder16_baseline.v:6$3_gold ($and): \rca1.fa2.w0_gold -> \rca1.fa2.w0
+Changing input B of cell $flatten\rca1.\fa2.$and$CSkipA/baseline/adder16_baseline.v:6$3_gold ($and): \rca1.fa2.cin_gold -> \rca1.fa2.cin
+Changing input A of cell $flatten\rca1.\fa2.$or$CSkipA/baseline/adder16_baseline.v:8$5_gold ($or): \rca1.fa2.w1_gold -> \rca1.fa2.w1
+Changing input B of cell $flatten\rca1.\fa2.$or$CSkipA/baseline/adder16_baseline.v:8$5_gold ($or): \rca1.fa2.w2_gold -> \rca1.fa2.w2
+Changing input A of cell $flatten\rca1.\fa2.$xor$CSkipA/baseline/adder16_baseline.v:5$2_gold ($xor): \rca1.fa2.w0_gold -> \rca1.fa2.w0
+Changing input B of cell $flatten\rca1.\fa2.$xor$CSkipA/baseline/adder16_baseline.v:5$2_gold ($xor): \rca1.fa2.cin_gold -> \rca1.fa2.cin
+Changing input A of cell $flatten\rca1.\fa3.$and$CSkipA/baseline/adder16_baseline.v:6$3_gold ($and): \rca1.fa3.w0_gold -> \rca1.fa3.w0
+Changing input B of cell $flatten\rca1.\fa3.$and$CSkipA/baseline/adder16_baseline.v:6$3_gold ($and): \rca1.fa3.cin_gold -> \rca1.fa3.cin
+Changing input A of cell $flatten\rca1.\fa3.$or$CSkipA/baseline/adder16_baseline.v:8$5_gold ($or): \rca1.fa3.w1_gold -> \rca1.fa3.w1
+Changing input B of cell $flatten\rca1.\fa3.$or$CSkipA/baseline/adder16_baseline.v:8$5_gold ($or): \rca1.fa3.w2_gold -> \rca1.fa3.w2
+Changing input A of cell $flatten\rca1.\fa3.$xor$CSkipA/baseline/adder16_baseline.v:5$2_gold ($xor): \rca1.fa3.w0_gold -> \rca1.fa3.w0
+Changing input B of cell $flatten\rca1.\fa3.$xor$CSkipA/baseline/adder16_baseline.v:5$2_gold ($xor): \rca1.fa3.cin_gold -> \rca1.fa3.cin
+Changing input A of cell $flatten\rca2.\fa0.$and$CSkipA/baseline/adder16_baseline.v:6$3_gold ($and): \rca2.fa0.w0_gold -> \rca2.fa0.w0
+Changing input B of cell $flatten\rca2.\fa0.$and$CSkipA/baseline/adder16_baseline.v:6$3_gold ($and): \rca2.fa0.cin_gold -> \rca2.fa0.cin
+Changing input A of cell $flatten\rca2.\fa0.$or$CSkipA/baseline/adder16_baseline.v:8$5_gold ($or): \rca2.fa0.w1_gold -> \rca2.fa0.w1
+Changing input B of cell $flatten\rca2.\fa0.$or$CSkipA/baseline/adder16_baseline.v:8$5_gold ($or): \rca2.fa0.w2_gold -> \rca2.fa0.w2
+Changing input A of cell $flatten\rca2.\fa0.$xor$CSkipA/baseline/adder16_baseline.v:5$2_gold ($xor): \rca2.fa0.w0_gold -> \rca2.fa0.w0
+Changing input B of cell $flatten\rca2.\fa0.$xor$CSkipA/baseline/adder16_baseline.v:5$2_gold ($xor): \rca2.fa0.cin_gold -> \rca2.fa0.cin
+Changing input A of cell $flatten\rca2.\fa1.$and$CSkipA/baseline/adder16_baseline.v:6$3_gold ($and): \rca2.fa1.w0_gold -> \rca2.fa1.w0
+Changing input B of cell $flatten\rca2.\fa1.$and$CSkipA/baseline/adder16_baseline.v:6$3_gold ($and): \rca2.fa1.cin_gold -> \rca2.fa1.cin
+Changing input A of cell $flatten\rca2.\fa1.$or$CSkipA/baseline/adder16_baseline.v:8$5_gold ($or): \rca2.fa1.w1_gold -> \rca2.fa1.w1
+Changing input B of cell $flatten\rca2.\fa1.$or$CSkipA/baseline/adder16_baseline.v:8$5_gold ($or): \rca2.fa1.w2_gold -> \rca2.fa1.w2
+Changing input A of cell $flatten\rca2.\fa1.$xor$CSkipA/baseline/adder16_baseline.v:5$2_gold ($xor): \rca2.fa1.w0_gold -> \rca2.fa1.w0
+Changing input B of cell $flatten\rca2.\fa1.$xor$CSkipA/baseline/adder16_baseline.v:5$2_gold ($xor): \rca2.fa1.cin_gold -> \rca2.fa1.cin
+Changing input A of cell $flatten\rca2.\fa2.$and$CSkipA/baseline/adder16_baseline.v:6$3_gold ($and): \rca2.fa2.w0_gold -> \rca2.fa2.w0
+Changing input B of cell $flatten\rca2.\fa2.$and$CSkipA/baseline/adder16_baseline.v:6$3_gold ($and): \rca2.fa2.cin_gold -> \rca2.fa2.cin
+Changing input A of cell $flatten\rca2.\fa2.$or$CSkipA/baseline/adder16_baseline.v:8$5_gold ($or): \rca2.fa2.w1_gold -> \rca2.fa2.w1
+Changing input B of cell $flatten\rca2.\fa2.$or$CSkipA/baseline/adder16_baseline.v:8$5_gold ($or): \rca2.fa2.w2_gold -> \rca2.fa2.w2
+Changing input A of cell $flatten\rca2.\fa2.$xor$CSkipA/baseline/adder16_baseline.v:5$2_gold ($xor): \rca2.fa2.w0_gold -> \rca2.fa2.w0
+Changing input B of cell $flatten\rca2.\fa2.$xor$CSkipA/baseline/adder16_baseline.v:5$2_gold ($xor): \rca2.fa2.cin_gold -> \rca2.fa2.cin
+Changing input A of cell $flatten\rca2.\fa3.$and$CSkipA/baseline/adder16_baseline.v:6$3_gold ($and): \rca2.fa3.w0_gold -> \rca2.fa3.w0
+Changing input B of cell $flatten\rca2.\fa3.$and$CSkipA/baseline/adder16_baseline.v:6$3_gold ($and): \rca2.fa3.cin_gold -> \rca2.fa3.cin
+Changing input A of cell $flatten\rca2.\fa3.$or$CSkipA/baseline/adder16_baseline.v:8$5_gold ($or): \rca2.fa3.w1_gold -> \rca2.fa3.w1
+Changing input B of cell $flatten\rca2.\fa3.$or$CSkipA/baseline/adder16_baseline.v:8$5_gold ($or): \rca2.fa3.w2_gold -> \rca2.fa3.w2
+Changing input A of cell $flatten\rca2.\fa3.$xor$CSkipA/baseline/adder16_baseline.v:5$2_gold ($xor): \rca2.fa3.w0_gold -> \rca2.fa3.w0
+Changing input B of cell $flatten\rca2.\fa3.$xor$CSkipA/baseline/adder16_baseline.v:5$2_gold ($xor): \rca2.fa3.cin_gold -> \rca2.fa3.cin
+Changing input A of cell $flatten\skip0.$and$CSkipA/baseline/adder16_baseline.v:18$10_gold ($and): \skip0.p0_gold -> \sum [0]
+Changing input B of cell $flatten\skip0.$and$CSkipA/baseline/adder16_baseline.v:18$10_gold ($and): \rca0.fa1.w0_gold -> \rca0.fa1.w0
+Changing input B of cell $flatten\skip0.$and$CSkipA/baseline/adder16_baseline.v:18$11_gold ($and): \rca0.fa2.w0_gold -> \rca0.fa2.w0
+Changing input B of cell $flatten\skip0.$and$CSkipA/baseline/adder16_baseline.v:18$12_gold ($and): \rca0.fa3.w0_gold -> \rca0.fa3.w0
+Changing input A of cell $flatten\skip1.$and$CSkipA/baseline/adder16_baseline.v:18$10_gold ($and): \rca1.fa0.w0_gold -> \rca1.fa0.w0
+Changing input B of cell $flatten\skip1.$and$CSkipA/baseline/adder16_baseline.v:18$10_gold ($and): \rca1.fa1.w0_gold -> \rca1.fa1.w0
+Changing input B of cell $flatten\skip1.$and$CSkipA/baseline/adder16_baseline.v:18$11_gold ($and): \rca1.fa2.w0_gold -> \rca1.fa2.w0
+Changing input B of cell $flatten\skip1.$and$CSkipA/baseline/adder16_baseline.v:18$12_gold ($and): \rca1.fa3.w0_gold -> \rca1.fa3.w0
+Changing input A of cell $flatten\skip1.$and$CSkipA/baseline/adder16_baseline.v:21$14_gold ($and): \skip1.P_gold -> \skip1.P
+Changing input B of cell $flatten\skip1.$and$CSkipA/baseline/adder16_baseline.v:21$14_gold ($and): \rca1.fa0.cin_gold -> \rca1.fa0.cin
+Changing input A of cell $flatten\skip1.$and$CSkipA/baseline/adder16_baseline.v:22$15_gold ($and): \skip1.nP_gold -> \skip1.nP
+Changing input B of cell $flatten\skip1.$and$CSkipA/baseline/adder16_baseline.v:22$15_gold ($and): \skip1.cout_gold -> \skip1.cout
+Changing input A of cell $flatten\skip1.$not$CSkipA/baseline/adder16_baseline.v:20$13_gold ($not): \skip1.P_gold -> \skip1.P
+Changing input A of cell $flatten\skip1.$or$CSkipA/baseline/adder16_baseline.v:23$16_gold ($or): \skip1.P1Cout_gold -> \skip1.P1Cout
+Changing input B of cell $flatten\skip1.$or$CSkipA/baseline/adder16_baseline.v:23$16_gold ($or): \skip1.P0Cout_gold -> \skip1.P0Cout
+Changing input A of cell $flatten\skip2.$and$CSkipA/baseline/adder16_baseline.v:18$10_gold ($and): \rca2.fa0.w0_gold -> \rca2.fa0.w0
+Changing input B of cell $flatten\skip2.$and$CSkipA/baseline/adder16_baseline.v:18$10_gold ($and): \rca2.fa1.w0_gold -> \rca2.fa1.w0
+Changing input B of cell $flatten\skip2.$and$CSkipA/baseline/adder16_baseline.v:18$11_gold ($and): \rca2.fa2.w0_gold -> \rca2.fa2.w0
+Changing input B of cell $flatten\skip2.$and$CSkipA/baseline/adder16_baseline.v:18$12_gold ($and): \rca2.fa3.w0_gold -> \rca2.fa3.w0
+Changing input A of cell $flatten\skip2.$and$CSkipA/baseline/adder16_baseline.v:21$14_gold ($and): \skip2.P_gold -> \skip2.P
+Changing input B of cell $flatten\skip2.$and$CSkipA/baseline/adder16_baseline.v:21$14_gold ($and): \rca2.fa0.cin_gold -> \rca2.fa0.cin
+Changing input A of cell $flatten\skip2.$and$CSkipA/baseline/adder16_baseline.v:22$15_gold ($and): \skip2.nP_gold -> \skip2.nP
+Changing input B of cell $flatten\skip2.$and$CSkipA/baseline/adder16_baseline.v:22$15_gold ($and): \skip2.cout_gold -> \skip2.cout
+Changing input A of cell $flatten\skip2.$not$CSkipA/baseline/adder16_baseline.v:20$13_gold ($not): \skip2.P_gold -> \skip2.P
+Changing input A of cell $flatten\skip2.$or$CSkipA/baseline/adder16_baseline.v:23$16_gold ($or): \skip2.P1Cout_gold -> \skip2.P1Cout
+Changing input B of cell $flatten\skip2.$or$CSkipA/baseline/adder16_baseline.v:23$16_gold ($or): \skip2.P0Cout_gold -> \skip2.P0Cout
+Presumably equivalent cells: rca0_gold rca0_gate ($scopeinfo) -> rca0
+Presumably equivalent cells: rca0.fa0_gold rca0.fa0_gate ($scopeinfo) -> rca0.fa0
+Presumably equivalent cells: rca0.fa1_gold rca0.fa1_gate ($scopeinfo) -> rca0.fa1
+Presumably equivalent cells: rca0.fa2_gold rca0.fa2_gate ($scopeinfo) -> rca0.fa2
+Presumably equivalent cells: rca0.fa3_gold rca0.fa3_gate ($scopeinfo) -> rca0.fa3
+Presumably equivalent cells: rca1_gold rca1_gate ($scopeinfo) -> rca1
+Presumably equivalent cells: rca1.fa0_gold rca1.fa0_gate ($scopeinfo) -> rca1.fa0
+Presumably equivalent cells: rca1.fa1_gold rca1.fa1_gate ($scopeinfo) -> rca1.fa1
+Presumably equivalent cells: rca1.fa2_gold rca1.fa2_gate ($scopeinfo) -> rca1.fa2
+Presumably equivalent cells: rca1.fa3_gold rca1.fa3_gate ($scopeinfo) -> rca1.fa3
+Presumably equivalent cells: rca2_gold rca2_gate ($scopeinfo) -> rca2
+Presumably equivalent cells: rca2.fa0_gold rca2.fa0_gate ($scopeinfo) -> rca2.fa0
+Presumably equivalent cells: rca2.fa1_gold rca2.fa1_gate ($scopeinfo) -> rca2.fa1
+Presumably equivalent cells: rca2.fa2_gold rca2.fa2_gate ($scopeinfo) -> rca2.fa2
+Presumably equivalent cells: rca2.fa3_gold rca2.fa3_gate ($scopeinfo) -> rca2.fa3
+Presumably equivalent cells: skip1_gold skip1_gate ($scopeinfo) -> skip1
+Presumably equivalent cells: skip2_gold skip2_gate ($scopeinfo) -> skip2
+
+6. Executing HIERARCHY pass (managing design hierarchy).
+
+6.1. Analyzing design hierarchy..
+Top module:  \equiv
+
+6.2. Analyzing design hierarchy..
+Top module:  \equiv
+Removing unused module `\gate'.
+Removing unused module `\gold'.
+Removed 2 unused modules.
+
+7. Executing EQUIV_SIMPLE pass.
+Found 187 unproven $equiv cells (138 groups) in equiv:
+ Grouping SAT models for \sum:
+  Trying to prove $equiv for \sum [0]:ezsat
+ success!
+  Trying to prove $equiv for \sum [1]:ezsat
+ success!
+  Trying to prove $equiv for \sum [2]:ezsat
+ success!
+  Trying to prove $equiv for \sum [3]:ezsat
+ success!
+  Trying to prove $equiv for \sum [4]:ezsat
+ success!
+  Trying to prove $equiv for \sum [5]:ezsat
+ success!
+  Trying to prove $equiv for \sum [6]:ezsat
+ success!
+  Trying to prove $equiv for \sum [7]:ezsat
+ success!
+  Trying to prove $equiv for \sum [8]:ezsat
+ failed.
+  Trying to prove $equiv for \sum [9]:ezsat
+ failed.
+  Trying to prove $equiv for \sum [10]:ezsat
+ failed.
+  Trying to prove $equiv for \sum [11]:ezsat
+ failed.
+  Trying to prove $equiv for \sum [12]:ezsat
+ failed.
+  Trying to prove $equiv for \sum [13]:ezsat
+ failed.
+  Trying to prove $equiv for \sum [14]:ezsat
+ failed.
+  Trying to prove $equiv for \sum [15]:ezsat
+ failed.
+  Trying to prove $equiv for \cout:ezsat
+ failed.
+  Trying to prove $equiv for \rca0.fa3.sum:ezsat
+ success!
+  Trying to prove $equiv for \rca0.fa3.cout:ezsat
+ success!
+  Trying to prove $equiv for \rca0.fa3.a:ezsat
+ success!
+  Trying to prove $equiv for \rca0.fa3.b:ezsat
+ success!
+  Trying to prove $equiv for \rca0.fa3.cin:ezsat
+ success!
+  Trying to prove $equiv for \rca0.fa3.w0:ezsat
+ success!
+  Trying to prove $equiv for \rca0.fa3.w1:ezsat
+ success!
+  Trying to prove $equiv for \rca0.fa3.w2:ezsat
+ success!
+  Trying to prove $equiv for \rca0.fa2.sum:ezsat
+ success!
+  Trying to prove $equiv for \rca0.fa2.cout:ezsat
+ success!
+  Trying to prove $equiv for \rca0.fa2.a:ezsat
+ success!
+  Trying to prove $equiv for \rca0.fa2.b:ezsat
+ success!
+  Trying to prove $equiv for \rca0.fa2.cin:ezsat
+ success!
+  Trying to prove $equiv for \rca0.fa2.w0:ezsat
+ success!
+  Trying to prove $equiv for \rca0.fa2.w1:ezsat
+ success!
+  Trying to prove $equiv for \rca0.fa2.w2:ezsat
+ success!
+  Trying to prove $equiv for \rca0.fa1.sum:ezsat
+ success!
+  Trying to prove $equiv for \rca0.fa1.cout:ezsat
+ success!
+  Trying to prove $equiv for \rca0.fa1.a:ezsat
+ success!
+  Trying to prove $equiv for \rca0.fa1.b:ezsat
+ success!
+  Trying to prove $equiv for \rca0.fa1.cin:ezsat
+ success!
+  Trying to prove $equiv for \rca0.fa1.w0:ezsat
+ success!
+  Trying to prove $equiv for \rca0.fa1.w1:ezsat
+ success!
+  Trying to prove $equiv for \rca0.fa1.w2:ezsat
+ success!
+  Trying to prove $equiv for \rca0.fa0.sum:ezsat
+ success!
+  Trying to prove $equiv for \rca0.fa0.cout:ezsat
+ success!
+  Trying to prove $equiv for \rca0.fa0.a:ezsat
+ success!
+  Trying to prove $equiv for \rca0.fa0.b:ezsat
+ success!
+  Trying to prove $equiv for \rca0.fa0.cin:ezsat
+ success!
+  Trying to prove $equiv for \rca0.fa0.w0:ezsat
+ success!
+  Trying to prove $equiv for \rca0.fa0.w1:ezsat
+ success!
+  Trying to prove $equiv for \rca0.fa0.w2:ezsat
+ success!
+  Trying to prove $equiv for \rca0.cin:ezsat
+ success!
+  Trying to prove $equiv for \rca0.cout:ezsat
+ failed.
+  Trying to prove $equiv for \rca1.fa3.sum:ezsat
+ success!
+  Trying to prove $equiv for \rca1.fa3.cout:ezsat
+ success!
+  Trying to prove $equiv for \rca1.fa3.a:ezsat
+ failed.
+  Trying to prove $equiv for \rca1.fa3.b:ezsat
+ failed.
+  Trying to prove $equiv for \rca1.fa3.cin:ezsat
+ success!
+  Trying to prove $equiv for \rca1.fa3.w0:ezsat
+ failed.
+  Trying to prove $equiv for \rca1.fa3.w1:ezsat
+ success!
+  Trying to prove $equiv for \rca1.fa3.w2:ezsat
+ failed.
+  Trying to prove $equiv for \rca1.fa2.sum:ezsat
+ success!
+  Trying to prove $equiv for \rca1.fa2.cout:ezsat
+ success!
+  Trying to prove $equiv for \rca1.fa2.a:ezsat
+ failed.
+  Trying to prove $equiv for \rca1.fa2.b:ezsat
+ failed.
+  Trying to prove $equiv for \rca1.fa2.cin:ezsat
+ success!
+  Trying to prove $equiv for \rca1.fa2.w0:ezsat
+ failed.
+  Trying to prove $equiv for \rca1.fa2.w1:ezsat
+ success!
+  Trying to prove $equiv for \rca1.fa2.w2:ezsat
+ failed.
+  Trying to prove $equiv for \rca1.fa1.sum:ezsat
+ success!
+  Trying to prove $equiv for \rca1.fa1.cout:ezsat
+ success!
+  Trying to prove $equiv for \rca1.fa1.a:ezsat
+ failed.
+  Trying to prove $equiv for \rca1.fa1.b:ezsat
+ failed.
+  Trying to prove $equiv for \rca1.fa1.cin:ezsat
+ success!
+  Trying to prove $equiv for \rca1.fa1.w0:ezsat
+ failed.
+  Trying to prove $equiv for \rca1.fa1.w1:ezsat
+ success!
+  Trying to prove $equiv for \rca1.fa1.w2:ezsat
+ failed.
+  Trying to prove $equiv for \rca1.fa0.sum:ezsat
+ success!
+  Trying to prove $equiv for \rca1.fa0.cout:ezsat
+ success!
+  Trying to prove $equiv for \rca1.fa0.a:ezsat
+ failed.
+  Trying to prove $equiv for \rca1.fa0.b:ezsat
+ failed.
+  Trying to prove $equiv for \rca1.fa0.cin:ezsat
+ failed.
+  Trying to prove $equiv for \rca1.fa0.w0:ezsat
+ failed.
+  Trying to prove $equiv for \rca1.fa0.w1:ezsat
+ success!
+  Trying to prove $equiv for \rca1.fa0.w2:ezsat
+ failed.
+ Grouping SAT models for \rca1.c:
+  Trying to prove $equiv for \rca1.c [0]:ezsat
+ success!
+  Trying to prove $equiv for \rca1.c [1]:ezsat
+ success!
+  Trying to prove $equiv for \rca1.c [2]:ezsat
+ success!
+  Trying to prove $equiv for \rca1.cin:ezsat
+ failed.
+ Grouping SAT models for \rca1.b:
+  Trying to prove $equiv for \rca1.b [0]:ezsat
+ failed.
+  Trying to prove $equiv for \rca1.b [1]:ezsat
+ failed.
+  Trying to prove $equiv for \rca1.b [2]:ezsat
+ failed.
+  Trying to prove $equiv for \rca1.b [3]:ezsat
+ failed.
+ Grouping SAT models for \rca1.a:
+  Trying to prove $equiv for \rca1.a [0]:ezsat
+ failed.
+  Trying to prove $equiv for \rca1.a [1]:ezsat
+ failed.
+  Trying to prove $equiv for \rca1.a [2]:ezsat
+ failed.
+  Trying to prove $equiv for \rca1.a [3]:ezsat
+ failed.
+  Trying to prove $equiv for \rca1.cout:ezsat
+ success!
+ Grouping SAT models for \rca1.sum:
+  Trying to prove $equiv for \rca1.sum [0]:ezsat
+ success!
+  Trying to prove $equiv for \rca1.sum [1]:ezsat
+ success!
+  Trying to prove $equiv for \rca1.sum [2]:ezsat
+ success!
+  Trying to prove $equiv for \rca1.sum [3]:ezsat
+ success!
+  Trying to prove $equiv for \skip1.P0Cout:ezsat
+ success!
+  Trying to prove $equiv for \skip1.P1Cout:ezsat
+ success!
+  Trying to prove $equiv for \skip1.nP:ezsat
+ success!
+  Trying to prove $equiv for \skip1.P:ezsat
+ success!
+  Trying to prove $equiv for \skip1.p3:ezsat
+ failed.
+  Trying to prove $equiv for \skip1.p2:ezsat
+ failed.
+  Trying to prove $equiv for \skip1.p1:ezsat
+ failed.
+  Trying to prove $equiv for \skip1.p0:ezsat
+ failed.
+  Trying to prove $equiv for \skip1.cout:ezsat
+ success!
+  Trying to prove $equiv for \skip1.cin:ezsat
+ failed.
+ Grouping SAT models for \skip1.b:
+  Trying to prove $equiv for \skip1.b [0]:ezsat
+ failed.
+  Trying to prove $equiv for \skip1.b [1]:ezsat
+ failed.
+  Trying to prove $equiv for \skip1.b [2]:ezsat
+ failed.
+  Trying to prove $equiv for \skip1.b [3]:ezsat
+ failed.
+ Grouping SAT models for \skip1.a:
+  Trying to prove $equiv for \skip1.a [0]:ezsat
+ failed.
+  Trying to prove $equiv for \skip1.a [1]:ezsat
+ failed.
+  Trying to prove $equiv for \skip1.a [2]:ezsat
+ failed.
+  Trying to prove $equiv for \skip1.a [3]:ezsat
+ failed.
+  Trying to prove $equiv for \skip1.cin_next:ezsat
+ success!
+  Trying to prove $equiv for \rca2.fa3.sum:ezsat
+ success!
+  Trying to prove $equiv for \rca2.fa3.cout:ezsat
+ success!
+  Trying to prove $equiv for \rca2.fa3.a:ezsat
+ failed.
+  Trying to prove $equiv for \rca2.fa3.b:ezsat
+ failed.
+  Trying to prove $equiv for \rca2.fa3.cin:ezsat
+ success!
+  Trying to prove $equiv for \rca2.fa3.w0:ezsat
+ failed.
+  Trying to prove $equiv for \rca2.fa3.w1:ezsat
+ success!
+  Trying to prove $equiv for \rca2.fa3.w2:ezsat
+ failed.
+  Trying to prove $equiv for \rca2.fa2.sum:ezsat
+ success!
+  Trying to prove $equiv for \rca2.fa2.cout:ezsat
+ success!
+  Trying to prove $equiv for \rca2.fa2.a:ezsat
+ failed.
+  Trying to prove $equiv for \rca2.fa2.b:ezsat
+ failed.
+  Trying to prove $equiv for \rca2.fa2.cin:ezsat
+ success!
+  Trying to prove $equiv for \rca2.fa2.w0:ezsat
+ failed.
+  Trying to prove $equiv for \rca2.fa2.w1:ezsat
+ success!
+  Trying to prove $equiv for \rca2.fa2.w2:ezsat
+ failed.
+  Trying to prove $equiv for \rca2.fa1.sum:ezsat
+ success!
+  Trying to prove $equiv for \rca2.fa1.cout:ezsat
+ success!
+  Trying to prove $equiv for \rca2.fa1.a:ezsat
+ failed.
+  Trying to prove $equiv for \rca2.fa1.b:ezsat
+ failed.
+  Trying to prove $equiv for \rca2.fa1.cin:ezsat
+ success!
+  Trying to prove $equiv for \rca2.fa1.w0:ezsat
+ failed.
+  Trying to prove $equiv for \rca2.fa1.w1:ezsat
+ success!
+  Trying to prove $equiv for \rca2.fa1.w2:ezsat
+ failed.
+  Trying to prove $equiv for \rca2.fa0.sum:ezsat
+ success!
+  Trying to prove $equiv for \rca2.fa0.cout:ezsat
+ success!
+  Trying to prove $equiv for \rca2.fa0.a:ezsat
+ failed.
+  Trying to prove $equiv for \rca2.fa0.b:ezsat
+ failed.
+  Trying to prove $equiv for \rca2.fa0.cin:ezsat
+ success!
+  Trying to prove $equiv for \rca2.fa0.w0:ezsat
+ failed.
+  Trying to prove $equiv for \rca2.fa0.w1:ezsat
+ success!
+  Trying to prove $equiv for \rca2.fa0.w2:ezsat
+ failed.
+ Grouping SAT models for \rca2.c:
+  Trying to prove $equiv for \rca2.c [0]:ezsat
+ success!
+  Trying to prove $equiv for \rca2.c [1]:ezsat
+ success!
+  Trying to prove $equiv for \rca2.c [2]:ezsat
+ success!
+  Trying to prove $equiv for \rca2.cin:ezsat
+ success!
+ Grouping SAT models for \rca2.b:
+  Trying to prove $equiv for \rca2.b [0]:ezsat
+ failed.
+  Trying to prove $equiv for \rca2.b [1]:ezsat
+ failed.
+  Trying to prove $equiv for \rca2.b [2]:ezsat
+ failed.
+  Trying to prove $equiv for \rca2.b [3]:ezsat
+ failed.
+ Grouping SAT models for \rca2.a:
+  Trying to prove $equiv for \rca2.a [0]:ezsat
+ failed.
+  Trying to prove $equiv for \rca2.a [1]:ezsat
+ failed.
+  Trying to prove $equiv for \rca2.a [2]:ezsat
+ failed.
+  Trying to prove $equiv for \rca2.a [3]:ezsat
+ failed.
+  Trying to prove $equiv for \rca2.cout:ezsat
+ success!
+ Grouping SAT models for \rca2.sum:
+  Trying to prove $equiv for \rca2.sum [0]:ezsat
+ success!
+  Trying to prove $equiv for \rca2.sum [1]:ezsat
+ success!
+  Trying to prove $equiv for \rca2.sum [2]:ezsat
+ success!
+  Trying to prove $equiv for \rca2.sum [3]:ezsat
+ success!
+  Trying to prove $equiv for \skip2.P0Cout:ezsat
+ success!
+  Trying to prove $equiv for \skip2.P1Cout:ezsat
+ success!
+  Trying to prove $equiv for \skip2.nP:ezsat
+ success!
+  Trying to prove $equiv for \skip2.P:ezsat
+ success!
+  Trying to prove $equiv for \skip2.p3:ezsat
+ failed.
+  Trying to prove $equiv for \skip2.p2:ezsat
+ failed.
+  Trying to prove $equiv for \skip2.p1:ezsat
+ failed.
+  Trying to prove $equiv for \skip2.p0:ezsat
+ failed.
+  Trying to prove $equiv for \skip2.cout:ezsat
+ success!
+  Trying to prove $equiv for \skip2.cin:ezsat
+ success!
+ Grouping SAT models for \skip2.b:
+  Trying to prove $equiv for \skip2.b [0]:ezsat
+ failed.
+  Trying to prove $equiv for \skip2.b [1]:ezsat
+ failed.
+  Trying to prove $equiv for \skip2.b [2]:ezsat
+ failed.
+  Trying to prove $equiv for \skip2.b [3]:ezsat
+ failed.
+ Grouping SAT models for \skip2.a:
+  Trying to prove $equiv for \skip2.a [0]:ezsat
+ failed.
+  Trying to prove $equiv for \skip2.a [1]:ezsat
+ failed.
+  Trying to prove $equiv for \skip2.a [2]:ezsat
+ failed.
+  Trying to prove $equiv for \skip2.a [3]:ezsat
+ failed.
+  Trying to prove $equiv for \skip2.cin_next:ezsat
+ success!
+Proved 102 previously unproven $equiv cells.
+
+8. Executing EQUIV_STATUS pass.
+Found 187 $equiv cells in equiv:
+  Of those cells 102 are proven and 85 are unproven.
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$230: \skip2.p1_gold \skip2.p1_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$229: \skip2.p0_gold \skip2.p0_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$224: \skip2.b_gold [3] \skip2.b_gate [3]
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$223: \skip2.b_gold [2] \skip2.b_gate [2]
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$222: \skip2.b_gold [1] \skip2.b_gate [1]
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$221: \skip2.b_gold [0] \skip2.b_gate [0]
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$220: \skip2.a_gold [3] \skip2.a_gate [3]
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$219: \skip2.a_gold [2] \skip2.a_gate [2]
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$218: \skip2.a_gold [1] \skip2.a_gate [1]
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$217: \skip2.a_gold [0] \skip2.a_gate [0]
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$213: \skip1.p3_gold \skip1.p3_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$212: \skip1.p2_gold \skip1.p2_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$211: \skip1.p1_gold \skip1.p1_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$210: \skip1.p0_gold \skip1.p0_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$206: \skip1.cin_gold \skip1.cin_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$205: \skip1.b_gold [3] \skip1.b_gate [3]
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$204: \skip1.b_gold [2] \skip1.b_gate [2]
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$203: \skip1.b_gold [1] \skip1.b_gate [1]
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$202: \skip1.b_gold [0] \skip1.b_gate [0]
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$201: \skip1.a_gold [3] \skip1.a_gate [3]
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$200: \skip1.a_gold [2] \skip1.a_gate [2]
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$199: \skip1.a_gold [1] \skip1.a_gate [1]
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$198: \skip1.a_gold [0] \skip1.a_gate [0]
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$190: \rca2.fa3.w2_gold \rca2.fa3.w2_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$188: \rca2.fa3.w0_gold \rca2.fa3.w0_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$184: \rca2.fa3.b_gold \rca2.fa3.b_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$183: \rca2.fa3.a_gold \rca2.fa3.a_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$182: \rca2.fa2.w2_gold \rca2.fa2.w2_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$180: \rca2.fa2.w0_gold \rca2.fa2.w0_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$176: \rca2.fa2.b_gold \rca2.fa2.b_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$175: \rca2.fa2.a_gold \rca2.fa2.a_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$174: \rca2.fa1.w2_gold \rca2.fa1.w2_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$172: \rca2.fa1.w0_gold \rca2.fa1.w0_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$168: \rca2.fa1.b_gold \rca2.fa1.b_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$167: \rca2.fa1.a_gold \rca2.fa1.a_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$166: \rca2.fa0.w2_gold \rca2.fa0.w2_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$164: \rca2.fa0.w0_gold \rca2.fa0.w0_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$160: \rca2.fa0.b_gold \rca2.fa0.b_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$159: \rca2.fa0.a_gold \rca2.fa0.a_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$153: \rca2.b_gold [3] \rca2.b_gate [3]
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$152: \rca2.b_gold [2] \rca2.b_gate [2]
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$151: \rca2.b_gold [1] \rca2.b_gate [1]
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$150: \rca2.b_gold [0] \rca2.b_gate [0]
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$149: \rca2.a_gold [3] \rca2.a_gate [3]
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$148: \rca2.a_gold [2] \rca2.a_gate [2]
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$147: \rca2.a_gold [1] \rca2.a_gate [1]
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$146: \rca2.a_gold [0] \rca2.a_gate [0]
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$141: \rca1.fa3.w2_gold \rca1.fa3.w2_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$139: \rca1.fa3.w0_gold \rca1.fa3.w0_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$135: \rca1.fa3.b_gold \rca1.fa3.b_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$134: \rca1.fa3.a_gold \rca1.fa3.a_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$133: \rca1.fa2.w2_gold \rca1.fa2.w2_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$131: \rca1.fa2.w0_gold \rca1.fa2.w0_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$127: \rca1.fa2.b_gold \rca1.fa2.b_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$126: \rca1.fa2.a_gold \rca1.fa2.a_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$125: \rca1.fa1.w2_gold \rca1.fa1.w2_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$123: \rca1.fa1.w0_gold \rca1.fa1.w0_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$119: \rca1.fa1.b_gold \rca1.fa1.b_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$118: \rca1.fa1.a_gold \rca1.fa1.a_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$117: \rca1.fa0.w2_gold \rca1.fa0.w2_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$115: \rca1.fa0.w0_gold \rca1.fa0.w0_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$112: \rca1.fa0.cin_gold \rca1.fa0.cin_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$111: \rca1.fa0.b_gold \rca1.fa0.b_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$110: \rca1.fa0.a_gold \rca1.fa0.a_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$108: \rca1.cin_gold \rca1.cin_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$104: \rca1.b_gold [3] \rca1.b_gate [3]
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$103: \rca1.b_gold [2] \rca1.b_gate [2]
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$102: \rca1.b_gold [1] \rca1.b_gate [1]
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$101: \rca1.b_gold [0] \rca1.b_gate [0]
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$100: \rca1.a_gold [3] \rca1.a_gate [3]
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$99: \rca1.a_gold [2] \rca1.a_gate [2]
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$98: \rca1.a_gold [1] \rca1.a_gate [1]
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$97: \rca1.a_gold [0] \rca1.a_gate [0]
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$64: \rca0.cout_gold \rca0.cout_gate
+  Unproven $equiv $auto$equiv_make.cc:258:find_same_wires$62: \cout_gold \cout_gate
+  Unproven $equiv $auto$equiv_make.cc:258:find_same_wires$248: \sum_gold [15] \sum_gate [15]
+  Unproven $equiv $auto$equiv_make.cc:258:find_same_wires$247: \sum_gold [14] \sum_gate [14]
+  Unproven $equiv $auto$equiv_make.cc:258:find_same_wires$246: \sum_gold [13] \sum_gate [13]
+  Unproven $equiv $auto$equiv_make.cc:258:find_same_wires$245: \sum_gold [12] \sum_gate [12]
+  Unproven $equiv $auto$equiv_make.cc:258:find_same_wires$244: \sum_gold [11] \sum_gate [11]
+  Unproven $equiv $auto$equiv_make.cc:258:find_same_wires$243: \sum_gold [10] \sum_gate [10]
+  Unproven $equiv $auto$equiv_make.cc:258:find_same_wires$242: \sum_gold [9] \sum_gate [9]
+  Unproven $equiv $auto$equiv_make.cc:258:find_same_wires$241: \sum_gold [8] \sum_gate [8]
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$232: \skip2.p3_gold \skip2.p3_gate
+  Unproven $equiv $auto$equiv_make.cc:295:find_same_wires$231: \skip2.p2_gold \skip2.p2_gate
+Found a total of 85 unproven $equiv cells.
+ERROR: Found 85 unproven $equiv cells in 'equiv_status -assert'.
+
+# command: (cd HW/Project2; yosys -q -l CSkipA/area_track/iter_02/attempt_0/equiv/equiv_pdf_original.log CSkipA/area_track/iter_02/attempt_0/equiv/equiv_run_pdf_original.ys)  exit 1

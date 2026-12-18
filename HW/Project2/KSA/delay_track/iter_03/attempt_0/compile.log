@@ -1,0 +1,14 @@
+$ (cd HW/Project2; iverilog -g2012 -Wall -s adder16_tb_regression -o KSA/delay_track/iter_03/attempt_0/build/regression.vvp KSA/delay_track/iter_03/attempt_0/candidate.v KSA/baseline/regression_tb.v)
+warning: Some design elements have no explicit time unit and/or
+       : time precision. This may cause confusing timing results.
+       : Affected design elements are:
+       :   -- module BigCircle declared here: KSA/delay_track/iter_03/attempt_0/candidate.v:7
+       :   -- module GrayCircle declared here: KSA/delay_track/iter_03/attempt_0/candidate.v:15
+       :   -- module GrayCircle3 declared here: KSA/delay_track/iter_03/attempt_0/candidate.v:21
+       :   -- module GrayCircle4 declared here: KSA/delay_track/iter_03/attempt_0/candidate.v:27
+       :   -- module KSA16 declared here: KSA/delay_track/iter_03/attempt_0/candidate.v:39
+       :   -- module SmallCircle declared here: KSA/delay_track/iter_03/attempt_0/candidate.v:31
+       :   -- module Square declared here: KSA/delay_track/iter_03/attempt_0/candidate.v:1
+       :   -- module Triangle declared here: KSA/delay_track/iter_03/attempt_0/candidate.v:35
+[exit 0, 0.01s]
+

@@ -1,0 +1,125 @@
+{
+  "architecture": "KSA",
+  "track": "delay",
+  "iteration": 1,
+  "parent": "iter_00",
+  "timestamp": "2026-12-18T01:28:14",
+  "final_attempt": "attempt_0",
+  "attempts": 1,
+  "syntax_retries": 0,
+  "llm": {
+    "model": "claude-opus-5-5 via Claude Code subagent (general-purpose); no sampling controls exposed",
+    "note": "Course Portkey key expired at end of semester; instructor approved using the student's own LLM. Each prompt is passed verbatim to a fresh subagent instructed to use no tools except writing its answer to response.md."
+  },
+  "llm_hypothesis": "Convert the Kogge-Stone network to a Ling-style prefix: it computes pseudo-carries H[i:0] = g[i] | c[i-1], using the shifted transmit q[i] = t[i-1] as the propagate. Because g[i-1] implies t[i-1], the whole first prefix level becomes a plain OR (g[i] | g[i-1]) instead of an AND-OR. That should remove about one complex-gate stage from the 11-stage critical path (b[1] -> ... -> sum[15]). The real carry c[i] = t[i] & H[i] is taken off the prefix path, next to the sum XOR, where ABC can merge it into the final XNOR/AOI stage. The few extra AND2 cells should stay well inside the 149.6 um^2 area limit.",
+  "llm_change_summary": "Square is unchanged. The prefix network now runs on (g[i], q[i] = t[i-1]) leaves, with q[0] = 0 (allowed because cin = 0). The 15 level-1 BigCircles are replaced by a new prefix cell `LingBlack`, with G = Gi | GiPrev and P = Pi & PiPrev. Levels 2-4 keep the same BigCircle Kogge-Stone wiring and node placement, but now carry pseudo-carries; leaf bit 0 uses (g[0], q[0]) instead of (g[0], t[0]). SmallCircle now takes the true carry from the pseudo-carry with c[i] = t[i] & H[i]. The Triangle XOR post-processing sum[i] = p[i] ^ c[i-1] and cout = c[15] are unchanged. The design still has 49 prefix-operator instances.",
+  "student_explanation": "The Ling variant ORs adjacent generates, propagates pseudo-carries with shifted transmit bits and recovers each carry as t[i] & H[i]. The mapped path grew from 11 cells to 12 and took 27.89 ps longer than D0.",
+  "hashes": {
+    "rtl": "a0bd45f64c1dfc8e43dcb7c96088944a5c927858b8ec539d112af815e20503a9",
+    "baseline": "5bee9906dd8759199545b531e1cb676935ef711a11c00850694154d2a1e7493f",
+    "synth_script_template": "7f0464057de50b1c080341e3b7a45e46f23e8347495c277c037c35836531d2e3",
+    "abc_constr": "57947f140a2ab2795e7318aa70cae726825234738d67366df3b0a149660efb22",
+    "liberty": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1"
+  },
+  "compile": "pass",
+  "compile_warnings": [],
+  "simulation": "pass",
+  "regression": {
+    "vectors_passed": 1044,
+    "vectors_total": 1044,
+    "vectors_failed": 0,
+    "first_mismatches": [],
+    "compile_log": "KSA/delay_track/iter_01/attempt_0/compile.log",
+    "sim_log": "KSA/delay_track/iter_01/attempt_0/sim.log"
+  },
+  "equivalence": {
+    "status": "pass",
+    "exit": 0,
+    "equiv_cells": 17,
+    "unproven": 0,
+    "script": "KSA/delay_track/iter_01/attempt_0/equiv/equiv_run.ys",
+    "log": "KSA/delay_track/iter_01/attempt_0/equiv/equiv.log",
+    "unproven_examples": [],
+    "pdf_original_template": {
+      "status": "fail",
+      "exit": 1,
+      "equiv_cells": 423,
+      "unproven": 59,
+      "unproven_examples": [
+        "\\sc1.Gi_gold \\sc1.Gi_gate",
+        "\\bc4_9.GiPrev_gold \\bc4_9.GiPrev_gate",
+        "\\bc4_8.PiPrev_gold \\bc4_8.PiPrev_gate",
+        "\\bc3_5.GiPrev_gold \\bc3_5.GiPrev_gate",
+        "\\bc3_4.PiPrev_gold \\bc3_4.PiPrev_gate",
+        "\\bc2_9.PiPrev_gold \\bc2_9.PiPrev_gate"
+      ],
+      "log": "KSA/delay_track/iter_01/attempt_0/equiv/equiv_pdf_original.log"
+    }
+  },
+  "arch_guard": {
+    "status": "pass",
+    "problems": [],
+    "instance_counts": {
+      "Square": 16,
+      "LingBlack": 15,
+      "BigCircle": 34,
+      "SmallCircle": 16,
+      "Triangle": 16
+    }
+  },
+  "synthesis": {
+    "exit": 0,
+    "script": "KSA/delay_track/iter_01/attempt_0/synth/synth_run.ys",
+    "log": "KSA/delay_track/iter_01/attempt_0/synth/yosys.log",
+    "command": "yosys -q -l KSA/delay_track/iter_01/attempt_0/synth/yosys.log KSA/delay_track/iter_01/attempt_0/synth/synth_run.ys",
+    "delay_target_ps": 220,
+    "hashes": {
+      "synth_script_template": "7f0464057de50b1c080341e3b7a45e46f23e8347495c277c037c35836531d2e3",
+      "abc_constr": "57947f140a2ab2795e7318aa70cae726825234738d67366df3b0a149660efb22",
+      "liberty": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1"
+    },
+    "status": "pass"
+  },
+  "metrics": {
+    "area": 129.276,
+    "area_unit": "um^2 (sum of Liberty cell areas)",
+    "area_raw": "\"area\": 129.276",
+    "delay_ps": 466.25,
+    "delay_raw": "ABC: WireLoad = \"none\"  Gates =     91 (  7.7 %)   Cap =  5.3 ff (  9.3 %)   Area =      129.28 ( 78.0 %)   Delay =   466.25 ps  ( 23.1 %)",
+    "cell_count": 91,
+    "cell_mix": {
+      "AND2_X1": 5,
+      "AOI211_X2": 1,
+      "AOI21_X1": 4,
+      "AOI21_X2": 1,
+      "AOI21_X4": 3,
+      "AOI22_X1": 4,
+      "AOI22_X4": 1,
+      "BUF_X1": 6,
+      "INV_X1": 1,
+      "NAND2_X1": 10,
+      "NOR2_X1": 11,
+      "NOR2_X2": 1,
+      "OAI21_X1": 3,
+      "OAI21_X2": 1,
+      "OAI21_X4": 1,
+      "OAI221_X2": 1,
+      "OAI222_X2": 1,
+      "OAI22_X1": 3,
+      "OR2_X1": 3,
+      "OR2_X2": 1,
+      "OR2_X4": 1,
+      "XNOR2_X1": 21,
+      "XNOR2_X2": 1,
+      "XOR2_X1": 6
+    }
+  },
+  "normalized": {
+    "area": 1.08,
+    "delay": 0.8852
+  },
+  "gates_passed": true,
+  "gl_equivalence": "pass",
+  "classification": "dominated",
+  "reason": "valid and within the constraint, but no better than area iter_01, delay iter_00 in either area or delay"
+}

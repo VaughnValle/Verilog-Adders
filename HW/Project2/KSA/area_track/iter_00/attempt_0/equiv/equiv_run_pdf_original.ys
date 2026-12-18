@@ -1,0 +1,14 @@
+read_verilog -sv KSA/baseline/adder16_baseline.v
+prep -flatten -top KSA16
+rename -top gold
+design -stash gold_design
+read_verilog -sv KSA/area_track/iter_00/attempt_0/candidate.v
+prep -flatten -top KSA16
+rename -top gate
+design -stash gate_design
+design -copy-from gold_design gold
+design -copy-from gate_design gate
+equiv_make gold gate equiv
+hierarchy -top equiv
+equiv_simple
+equiv_status -assert

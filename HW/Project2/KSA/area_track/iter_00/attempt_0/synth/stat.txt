@@ -1,0 +1,37 @@
+
+11. Printing statistics.
+
+=== KSA16 ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+       79        - wires
+      124        - wire bits
+       20        - public wires
+       65        - public wire bits
+        4        - ports
+       49        - port bits
+       76  121.828 cells
+        5     5.32   AND2_X1
+        1    2.394   AND2_X4
+        2    4.788   AOI211_X2
+        2    2.128   AOI21_X1
+        3    5.586   AOI21_X2
+        2    6.916   AOI21_X4
+       10     7.98   NAND2_X1
+        6    4.788   NOR2_X1
+        1     1.33   NOR2_X2
+        2    9.044   OAI211_X4
+        2    2.128   OAI21_X1
+        1    1.862   OAI21_X2
+        3   10.374   OAI21_X4
+        4    4.256   OR2_X1
+        1    2.394   OR2_X4
+       21   33.516   XNOR2_X1
+        1     2.66   XNOR2_X2
+        9   14.364   XOR2_X1
+
+   Chip area for module '\KSA16': 121.828000
+     of which used for sequential elements: 0.000000 (0.00%)
+
